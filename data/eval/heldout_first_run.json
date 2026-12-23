@@ -1,0 +1,205 @@
+{
+ "spelling": {
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "sentence_accuracy": 1.0,
+  "cases": 32,
+  "clean_cases": 12,
+  "errors": []
+ },
+ "roles": {
+  "precision": 1.0,
+  "recall": 0.9655,
+  "f1": 0.9825,
+  "cases": 10,
+  "errors": [
+   {
+    "text": "ქირურგმა, რომელმაც პაციენტი შეამოწმა, ოპერაცია დანიშნა.",
+    "missed": [
+     [
+      "Agent",
+      "რომელმაც"
+     ]
+    ],
+    "spurious": []
+   }
+  ]
+ },
+ "word_order": {
+  "accuracy": 1.0,
+  "variants": 9
+ },
+ "polypersonal": {
+  "first_reading_accuracy": 0.5,
+  "any_reading_accuracy": 0.5,
+  "cases": 8,
+  "errors": [
+   "გვამოწმებენ",
+   "სწავლობს",
+   "ვიცავთ",
+   "გვაქვს"
+  ]
+ },
+ "questions": {
+  "evidence": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "answerability_accuracy": 1.0,
+  "cases": 10,
+  "errors": [
+   {
+    "question": "რას კრძალავს კანონი სპეციალური ნებართვის გარეშე?",
+    "gold": [
+     "LEG-029"
+    ],
+    "predicted": [
+     "LEG-029"
+    ],
+    "gold_answer": "არარეგისტრირებული პრეპარატის გამოყენებას",
+    "answer": "კანონი კრძალავს არარეგისტრირებული პრეპარატის გამოყენებას სპეციალური ნებართვის გარეშე"
+   }
+  ],
+  "exact_match": 0.9,
+  "token_f1": 0.9546
+ },
+ "claims": {
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "cases": 10,
+  "majority_baseline": 0.5,
+  "errors": []
+ },
+ "fol": {
+  "exact": 1.0,
+  "logically_equivalent": 1.0,
+  "cases": 8,
+  "errors": []
+ },
+ "entailment": {
+  "accuracy": 1.0,
+  "cases": 5,
+  "errors": []
+ },
+ "translation": {
+  "bleu": 0.7173,
+  "chrf": 0.8984,
+  "cases": 12,
+  "samples": [
+   {
+    "source": "მოსამართლემ იურისტს დოკუმენტი გადასცა.",
+    "output": "The judge gave the lawyer the document.",
+    "reference": "The judge gave the document to the lawyer."
+   },
+   {
+    "source": "ექიმი ამოწმებს პაციენტის დიაგნოზს.",
+    "output": "The doctor verifies the diagnosis of the patient.",
+    "reference": "The doctor verifies the diagnosis of the patient."
+   },
+   {
+    "source": "კომისიამ შეაფასა ახალი მეთოდი.",
+    "output": "The commission evaluated a new method.",
+    "reference": "The commission evaluated the new method."
+   },
+   {
+    "source": "ყველა პაციენტი იღებს წამალს.",
+    "output": "Every patient receives the medicine.",
+    "reference": "Every patient receives the medicine."
+   },
+   {
+    "source": "ვაქცინამ შეამცირა ინფექციის რისკი.",
+    "output": "The vaccine reduced the infection risk.",
+    "reference": "The vaccine reduced the risk of the infection."
+   },
+   {
+    "source": "იურისტი არ იცავს კლინიკას.",
+    "output": "The lawyer does not protect the clinic.",
+    "reference": "The lawyer does not protect the clinic."
+   },
+   {
+    "source": "მკვლევარებმა დაადასტურეს პრეპარატის ეფექტურობა.",
+    "output": "Researchers confirmed drug efficacy.",
+    "reference": "The researchers confirmed the efficacy of the drug."
+   },
+   {
+    "source": "ექიმი ვალდებულია დაიცვას კანონი.",
+    "output": "The doctor is obligated to protect the law.",
+    "reference": "The doctor is obligated to protect the law."
+   },
+   {
+    "source": "თუ პრეპარატი იწვევს ალერგიას, ექიმი აჩერებს მკურნალობას.",
+    "output": "If a drug causes the allergy, the doctor halts treatment.",
+    "reference": "If the drug causes the allergy, the doctor halts the treatment."
+   },
+   {
+    "source": "ლაბორატორიაში ინახება სისხლის ნიმუშები.",
+    "output": "Blood samples are stored in the laboratory.",
+    "reference": "The blood samples are stored in the laboratory."
+   },
+   {
+    "source": "პაციენტს სჭირდება გადაუდებელი ოპერაცია.",
+    "output": "The patient needs emergency surgery.",
+    "reference": "The patient needs an emergency surgery."
+   },
+   {
+    "source": "სასამართლომ დააკისრა საავადმყოფოს მაღალი ჯარიმა.",
+    "output": "The court imposed a high fine on the hospital.",
+    "reference": "The court imposed a high fine on the hospital."
+   }
+  ]
+ },
+ "summaries": {
+  "rouge1": 0.3674,
+  "rougeL": 0.2788,
+  "lead_rouge1": 0.4225,
+  "lead_rougeL": 0.326,
+  "cases": 3
+ },
+ "retrieval": {
+  "bm25": {
+   "recall_at_5": 1.0,
+   "mrr": 1.0
+  },
+  "tfidf": {
+   "recall_at_5": 1.0,
+   "mrr": 1.0
+  },
+  "lsa": {
+   "recall_at_5": 1.0,
+   "mrr": 1.0
+  },
+  "bm25+tfidf": {
+   "recall_at_5": 1.0,
+   "mrr": 1.0
+  },
+  "bm25+tfidf+lsa": {
+   "recall_at_5": 1.0,
+   "mrr": 1.0
+  }
+ },
+ "oov": {
+  "tokens": 245,
+  "oov_rate": 0.0,
+  "oov_words": []
+ },
+ "asr": {
+  "vocabulary": 90,
+  "sentences": 12,
+  "speech": "synthetic",
+  "test_voice": "C",
+  "clean": {
+   "wer": 0.0385,
+   "cer": 0.0075
+  },
+  "snr20": {
+   "wer": 0.0962,
+   "cer": 0.0176
+  },
+  "snr10": {
+   "wer": 0.1731,
+   "cer": 0.0377
+  }
+ }
+}

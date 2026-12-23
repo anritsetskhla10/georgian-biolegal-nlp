@@ -1,0 +1,1960 @@
+# sent_id = SCI-001
+# genre = scientific
+# text = მესამე ფაზის რანდომიზებულმა კლინიკურმა კვლევამ დაადასტურა ახალი ონკოლოგიური პრეპარატის მაღალი ეფექტურობა.
+# syntax = automatic
+1	მესამე	მესამე	ADJ	_	Case=Gen|NumType=Ord	2	amod	_	_
+2	ფაზის	ფაზა	NOUN	_	Case=Gen|Number=Sing	5	nmod	_	_
+3	რანდომიზებულმა	რანდომიზებული	ADJ	_	Case=Erg	5	amod	_	_
+4	კლინიკურმა	კლინიკური	ADJ	_	Case=Erg	5	amod	_	_
+5	კვლევამ	კვლევა	NOUN	_	Case=Erg|Number=Sing	6	nsubj	_	_
+6	დაადასტურა	დადასტურება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+7	ახალი	ახალი	ADJ	_	Case=Gen	9	amod	_	_
+8	ონკოლოგიური	ონკოლოგიური	ADJ	_	Case=Gen	9	amod	_	_
+9	პრეპარატის	პრეპარატი	NOUN	_	Case=Gen|Number=Sing	11	nmod	_	_
+10	მაღალი	მაღალი	ADJ	_	Case=Nom	11	amod	_	_
+11	ეფექტურობა	ეფექტურობა	NOUN	_	Case=Nom|Number=Sing	6	obj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = SCI-002
+# genre = scientific
+# text = კარდიოპრო პრეპარატი ამცირებს არტერიულ წნევას და აუმჯობესებს გულის კუნთის სისხლის მიმოქცევას.
+# syntax = automatic
+1	კარდიოპრო	კარდიოპრო	PROPN	_	Case=Nom|Number=Sing	2	appos	_	_
+2	პრეპარატი	პრეპარატი	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+3	ამცირებს	შემცირება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	არტერიულ	არტერიული	ADJ	_	Case=Dat	5	amod	_	_
+5	წნევას	წნევა	NOUN	_	Case=Dat|Number=Sing	3	obj	_	_
+6	და	და	CCONJ	_	_	7	cc	_	_
+7	აუმჯობესებს	გაუმჯობესება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	3	conj	_	_
+8	გულის	გული	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	კუნთის	კუნთი	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+10	სისხლის	სისხლი	NOUN	_	Case=Gen|Number=Sing	11	nmod	_	_
+11	მიმოქცევას	მიმოქცევა	NOUN	_	Case=Dat|Number=Sing	7	obj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-003
+# genre = scientific
+# text = ორმაგად ბრმა კვლევაში პაციენტების საკონტროლო ჯგუფმა მიიღო პლაცებო, ხოლო ძირითადმა ჯგუფმა მიიღო იმუნოვექსი.
+# syntax = automatic
+1	ორმაგად	ორმაგად	ADV	_	_	7	advmod	_	_
+2	ბრმა	ბრმა	ADJ	_	Case=Dat	3	amod	_	_
+3	კვლევაში	კვლევა	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	7	obl	_	_
+4	პაციენტების	პაციენტი	NOUN	_	Case=Gen|Number=Plur	6	nmod	_	_
+5	საკონტროლო	საკონტროლო	ADJ	_	Case=Erg	6	amod	_	_
+6	ჯგუფმა	ჯგუფი	NOUN	_	Case=Erg|Number=Sing	7	nsubj	_	_
+7	მიიღო	მიღება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+8	პლაცებო	პლაცებო	NOUN	_	Case=Nom|Number=Sing	7	obj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	7	punct	_	_
+10	ხოლო	ხოლო	CCONJ	_	_	13	cc	_	_
+11	ძირითადმა	ძირითადი	ADJ	_	Case=Erg	12	amod	_	_
+12	ჯგუფმა	ჯგუფი	NOUN	_	Case=Erg|Number=Sing	13	nsubj	_	_
+13	მიიღო	მიღება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	7	conj	_	_
+14	იმუნოვექსი	იმუნოვექსი	PROPN	_	Case=Nom|Number=Sing	13	obj	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = SCI-004
+# genre = scientific
+# text = იმუნოვექსი იწვევს ღვიძლის ფერმენტების მომატებას და მძიმე გვერდით რეაქციას პაციენტების ხუთ პროცენტში.
+# syntax = automatic
+1	იმუნოვექსი	იმუნოვექსი	PROPN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	იწვევს	გამოწვევა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	ღვიძლის	ღვიძლი	NOUN	_	Case=Gen|Number=Sing	4	nmod	_	_
+4	ფერმენტების	ფერმენტი	NOUN	_	Case=Gen|Number=Plur	5	nmod	_	_
+5	მომატებას	მომატება	NOUN	_	Case=Dat|Number=Sing	2	obj	_	_
+6	და	და	CCONJ	_	_	9	cc	_	_
+7	მძიმე	მძიმე	ADJ	_	Case=Dat	9	amod	_	_
+8	გვერდით	გვერდითი	ADJ	_	Case=Dat	9	amod	_	_
+9	რეაქციას	რეაქცია	NOUN	_	Case=Dat|Number=Sing	5	conj	_	_
+10	პაციენტების	პაციენტი	NOUN	_	Case=Gen|Number=Plur	12	nmod	_	_
+11	ხუთ	ხუთი	NUM	_	Case=Dat	12	nummod	_	_
+12	პროცენტში	პროცენტი	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	2	obl	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = SCI-005
+# genre = scientific
+# text = ლაბორატორიამ სისხლის ბიოქიმიური ანალიზით დაადგინა თირკმლის მწვავე უკმარისობის დიაგნოზი.
+# syntax = automatic
+1	ლაბორატორიამ	ლაბორატორია	NOUN	_	Case=Erg|Number=Sing	5	nsubj	_	_
+2	სისხლის	სისხლი	NOUN	_	Case=Gen|Number=Sing	4	nmod	_	_
+3	ბიოქიმიური	ბიოქიმიური	ADJ	_	Case=Ins	4	amod	_	_
+4	ანალიზით	ანალიზი	NOUN	_	Case=Ins|Number=Sing	5	obl	_	_
+5	დაადგინა	დადგენა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+6	თირკმლის	თირკმელი	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+7	მწვავე	მწვავე	ADJ	_	Case=Gen	8	amod	_	_
+8	უკმარისობის	უკმარისობა	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	დიაგნოზი	დიაგნოზი	NOUN	_	Case=Nom|Number=Sing	5	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = SCI-006
+# genre = scientific
+# text = მოლეკულურმა ტესტმა აღმოაჩინა გენეტიკური ბიომარკერი, რომელიც პროგნოზირებს სიმსივნის განვითარების მაღალ რისკს.
+# syntax = automatic
+1	მოლეკულურმა	მოლეკულური	ADJ	_	Case=Erg	2	amod	_	_
+2	ტესტმა	ტესტი	NOUN	_	Case=Erg|Number=Sing	3	nsubj	_	_
+3	აღმოაჩინა	აღმოჩენა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+4	გენეტიკური	გენეტიკური	ADJ	_	Case=Nom	5	amod	_	_
+5	ბიომარკერი	ბიომარკერი	NOUN	_	Case=Nom|Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	3	punct	_	_
+7	რომელიც	რომელიც	PRON	_	Case=Nom|Number=Sing	8	nsubj	_	_
+8	პროგნოზირებს	პროგნოზირება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	5	acl:relcl	_	_
+9	სიმსივნის	სიმსივნე	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+10	განვითარების	განვითარება	NOUN	_	Case=Gen|Number=Sing	12	nmod	_	_
+11	მაღალ	მაღალი	ADJ	_	Case=Dat	12	amod	_	_
+12	რისკს	რისკი	NOUN	_	Case=Dat|Number=Sing	8	obj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-007
+# genre = scientific
+# text = კლინიკურმა კვლევამ აჩვენა, რომ ანტიბიოტიკი ცეფაქსინი ეფექტურად თრგუნავს ბაქტერიულ ინფექციას.
+# syntax = automatic
+1	კლინიკურმა	კლინიკური	ADJ	_	Case=Erg	2	amod	_	_
+2	კვლევამ	კვლევა	NOUN	_	Case=Erg|Number=Sing	3	nsubj	_	_
+3	აჩვენა	ჩვენება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	რომ	რომ	SCONJ	_	_	9	mark	_	_
+6	ანტიბიოტიკი	ანტიბიოტიკი	NOUN	_	Case=Nom|Number=Sing	9	nsubj	_	_
+7	ცეფაქსინი	ცეფაქსინი	PROPN	_	Case=Nom|Number=Sing	6	appos	_	_
+8	ეფექტურად	ეფექტურად	ADV	_	_	9	advmod	_	_
+9	თრგუნავს	დათრგუნვა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	3	ccomp	_	_
+10	ბაქტერიულ	ბაქტერიული	ADJ	_	Case=Dat	11	amod	_	_
+11	ინფექციას	ინფექცია	NOUN	_	Case=Dat|Number=Sing	9	obj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-008
+# genre = scientific
+# text = მაღალმა დოზამ გამოიწვია სისტემური ალერგიული რეაქცია და პაციენტის ჰოსპიტალიზაცია.
+# syntax = automatic
+1	მაღალმა	მაღალი	ADJ	_	Case=Erg	2	amod	_	_
+2	დოზამ	დოზა	NOUN	_	Case=Erg|Number=Sing	3	nsubj	_	_
+3	გამოიწვია	გამოწვევა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+4	სისტემური	სისტემური	ADJ	_	Case=Nom	6	amod	_	_
+5	ალერგიული	ალერგიული	ADJ	_	Case=Nom	6	amod	_	_
+6	რეაქცია	რეაქცია	NOUN	_	Case=Nom|Number=Sing	3	obj	_	_
+7	და	და	CCONJ	_	_	9	cc	_	_
+8	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	ჰოსპიტალიზაცია	ჰოსპიტალიზაცია	NOUN	_	Case=Nom|Number=Sing	6	conj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-009
+# genre = scientific
+# text = ფარმაკოვიგილანსის ცენტრი უწყვეტად აკვირდება ახალი ვაქცინის უსაფრთხოებას და გვერდით მოვლენებს.
+# syntax = automatic
+1	ფარმაკოვიგილანსის	ფარმაკოვიგილანსი	NOUN	_	Case=Gen|Number=Sing	2	nmod	_	_
+2	ცენტრი	ცენტრი	NOUN	_	Case=Nom|Number=Sing	4	nsubj	_	_
+3	უწყვეტად	უწყვეტად	ADV	_	_	4	advmod	_	_
+4	აკვირდება	დაკვირვება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	ახალი	ახალი	ADJ	_	Case=Gen	6	amod	_	_
+6	ვაქცინის	ვაქცინა	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+7	უსაფრთხოებას	უსაფრთხოება	NOUN	_	Case=Dat|Number=Sing	4	iobj	_	_
+8	და	და	CCONJ	_	_	10	cc	_	_
+9	გვერდით	გვერდითი	ADJ	_	Case=Dat	10	amod	_	_
+10	მოვლენებს	მოვლენა	NOUN	_	Case=Dat|Number=Plur	7	conj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = SCI-010
+# genre = scientific
+# text = ვაქცინამ ვიროგარდმა გაზარდა ანტისხეულების კონცენტრაცია და გააძლიერა პაციენტების იმუნიტეტი.
+# syntax = automatic
+1	ვაქცინამ	ვაქცინა	NOUN	_	Case=Erg|Number=Sing	3	nsubj	_	_
+2	ვიროგარდმა	ვიროგარდი	PROPN	_	Case=Erg|Number=Sing	1	appos	_	_
+3	გაზარდა	გაზრდა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+4	ანტისხეულების	ანტისხეული	NOUN	_	Case=Gen|Number=Plur	5	nmod	_	_
+5	კონცენტრაცია	კონცენტრაცია	NOUN	_	Case=Nom|Number=Sing	3	obj	_	_
+6	და	და	CCONJ	_	_	7	cc	_	_
+7	გააძლიერა	გაძლიერება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	3	conj	_	_
+8	პაციენტების	პაციენტი	NOUN	_	Case=Gen|Number=Plur	9	nmod	_	_
+9	იმუნიტეტი	იმუნიტეტი	NOUN	_	Case=Nom|Number=Sing	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-011
+# genre = scientific
+# text = კომპიუტერული ტომოგრაფია ზუსტად აფასებს სიმსივნური ქსოვილის ზომას და მდებარეობას.
+# syntax = automatic
+1	კომპიუტერული	კომპიუტერული	ADJ	_	Case=Nom	2	amod	_	_
+2	ტომოგრაფია	ტომოგრაფია	NOUN	_	Case=Nom|Number=Sing	4	nsubj	_	_
+3	ზუსტად	ზუსტად	ADV	_	_	4	advmod	_	_
+4	აფასებს	შეფასება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	სიმსივნური	სიმსივნური	ADJ	_	Case=Gen	6	amod	_	_
+6	ქსოვილის	ქსოვილი	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+7	ზომას	ზომა	NOUN	_	Case=Dat|Number=Sing	4	obj	_	_
+8	და	და	CCONJ	_	_	9	cc	_	_
+9	მდებარეობას	მდებარეობა	NOUN	_	Case=Dat|Number=Sing	7	conj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = SCI-012
+# genre = scientific
+# text = ქირურგმა ბიოფსიის ნიმუში გააგზავნა პათოლოგიურ ლაბორატორიაში ჰისტოლოგიური კვლევისთვის.
+# syntax = automatic
+1	ქირურგმა	ქირურგი	NOUN	_	Case=Erg|Number=Sing	4	nsubj	_	_
+2	ბიოფსიის	ბიოფსია	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+3	ნიმუში	ნიმუში	NOUN	_	Case=Nom|Number=Sing	4	obj	_	_
+4	გააგზავნა	გაგზავნა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+5	პათოლოგიურ	პათოლოგიური	ADJ	_	Case=Dat	6	amod	_	_
+6	ლაბორატორიაში	ლაბორატორია	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	4	obl	_	_
+7	ჰისტოლოგიური	ჰისტოლოგიური	ADJ	_	Case=Gen	8	amod	_	_
+8	კვლევისთვის	კვლევა	NOUN	_	Case=Gen|Number=Sing|Postposition=თვის	4	obl	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = SCI-013
+# genre = scientific
+# text = პრეპარატის ტოქსიკურობა შემოწმდა პირველი ფაზის კვლევაში ჯანმრთელ მოხალისეებზე.
+# syntax = automatic
+1	პრეპარატის	პრეპარატი	NOUN	_	Case=Gen|Number=Sing	2	nmod	_	_
+2	ტოქსიკურობა	ტოქსიკურობა	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+3	შემოწმდა	შემოწმება	VERB	_	Number=Sing|Person=3|Screeve=Aorist|Tense=Past	0	root	_	_
+4	პირველი	პირველი	ADJ	_	Case=Gen|NumType=Ord	5	amod	_	_
+5	ფაზის	ფაზა	NOUN	_	Case=Gen|Number=Sing	6	nmod	_	_
+6	კვლევაში	კვლევა	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	3	obl	_	_
+7	ჯანმრთელ	ჯანმრთელი	ADJ	_	Case=Dat	8	amod	_	_
+8	მოხალისეებზე	მოხალისე	NOUN	_	Case=Dat|Number=Plur|Postposition=ზე	3	obl	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-014
+# genre = scientific
+# text = სტატისტიკურმა ანალიზმა დაადასტურა მნიშვნელოვანი განსხვავება თერაპიულ ჯგუფსა და პლაცებოს ჯგუფს შორის.
+# syntax = automatic
+1	სტატისტიკურმა	სტატისტიკური	ADJ	_	Case=Erg	2	amod	_	_
+2	ანალიზმა	ანალიზი	NOUN	_	Case=Erg|Number=Sing	3	nsubj	_	_
+3	დაადასტურა	დადასტურება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+4	მნიშვნელოვანი	მნიშვნელოვანი	ADJ	_	Case=Nom	5	amod	_	_
+5	განსხვავება	განსხვავება	NOUN	_	Case=Nom|Number=Sing	3	obj	_	_
+6	თერაპიულ	თერაპიული	ADJ	_	Case=Dat	7	amod	_	_
+7	ჯგუფსა	ჯგუფი	NOUN	_	Case=Dat|Number=Sing	3	obl	_	_
+8	და	და	CCONJ	_	_	10	cc	_	_
+9	პლაცებოს	პლაცებო	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+10	ჯგუფს	ჯგუფი	NOUN	_	Case=Dat|Number=Sing	7	conj	_	_
+11	შორის	შორის	ADP	_	_	7	case	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-015
+# genre = scientific
+# text = მკვლევარებმა შეაფასეს მედიკამენტის ფარმაკოკინეტიკა ღვიძლის ქრონიკული დაავადების მქონე პაციენტებში.
+# syntax = automatic
+1	მკვლევარებმა	მკვლევარი	NOUN	_	Case=Erg|Number=Plur	2	nsubj	_	_
+2	შეაფასეს	შეფასება	VERB	_	Number=Plur|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	მედიკამენტის	მედიკამენტი	NOUN	_	Case=Gen|Number=Sing	4	nmod	_	_
+4	ფარმაკოკინეტიკა	ფარმაკოკინეტიკა	NOUN	_	Case=Nom|Number=Sing	2	obj	_	_
+5	ღვიძლის	ღვიძლი	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+6	ქრონიკული	ქრონიკული	ADJ	_	Case=Gen	7	amod	_	_
+7	დაავადების	დაავადება	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+8	მქონე	მქონე	ADJ	_	Case=Dat	9	amod	_	_
+9	პაციენტებში	პაციენტი	NOUN	_	Case=Dat|Number=Plur|Postposition=ში	2	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = SCI-016
+# genre = scientific
+# text = დროული დიაგნოსტიკა მნიშვნელოვნად ამცირებს ონკოლოგიური დაავადების გართულების რისკს.
+# syntax = automatic
+1	დროული	დროული	ADJ	_	Case=Nom	2	amod	_	_
+2	დიაგნოსტიკა	დიაგნოსტიკა	NOUN	_	Case=Nom|Number=Sing	4	nsubj	_	_
+3	მნიშვნელოვნად	მნიშვნელოვნად	ADV	_	_	4	advmod	_	_
+4	ამცირებს	შემცირება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	ონკოლოგიური	ონკოლოგიური	ADJ	_	Case=Gen	6	amod	_	_
+6	დაავადების	დაავადება	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+7	გართულების	გართულება	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+8	რისკს	რისკი	NOUN	_	Case=Dat|Number=Sing	4	obj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = SCI-017
+# genre = scientific
+# text = იმუნოთერაპიამ შეაჩერა ავთვისებიანი უჯრედების ზრდა და გააუმჯობესა კლინიკური პროგნოზი.
+# syntax = automatic
+1	იმუნოთერაპიამ	იმუნოთერაპია	NOUN	_	Case=Erg|Number=Sing	2	nsubj	_	_
+2	შეაჩერა	შეჩერება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	ავთვისებიანი	ავთვისებიანი	ADJ	_	Case=Gen	4	amod	_	_
+4	უჯრედების	უჯრედი	NOUN	_	Case=Gen|Number=Plur	5	nmod	_	_
+5	ზრდა	ზრდა	NOUN	_	Case=Nom|Number=Sing	2	obj	_	_
+6	და	და	CCONJ	_	_	7	cc	_	_
+7	გააუმჯობესა	გაუმჯობესება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	2	conj	_	_
+8	კლინიკური	კლინიკური	ADJ	_	Case=Nom	9	amod	_	_
+9	პროგნოზი	პროგნოზი	NOUN	_	Case=Nom|Number=Sing	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = SCI-018
+# genre = scientific
+# text = ფარმაცევტმა შეამოწმა წამლის დოზა, რადგან ორი პრეპარატის კომბინაცია ზრდის ტოქსიკურობას.
+# syntax = automatic
+1	ფარმაცევტმა	ფარმაცევტი	NOUN	_	Case=Erg|Number=Sing	2	nsubj	_	_
+2	შეამოწმა	შემოწმება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	წამლის	წამალი	NOUN	_	Case=Gen|Number=Sing	4	nmod	_	_
+4	დოზა	დოზა	NOUN	_	Case=Nom|Number=Sing	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	რადგან	რადგან	SCONJ	_	_	10	mark	_	_
+7	ორი	ორი	NUM	_	Case=Gen	8	nummod	_	_
+8	პრეპარატის	პრეპარატი	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	კომბინაცია	კომბინაცია	NOUN	_	Case=Nom|Number=Sing	10	nsubj	_	_
+10	ზრდის	გაზრდა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	2	advcl	_	_
+11	ტოქსიკურობას	ტოქსიკურობა	NOUN	_	Case=Dat|Number=Sing	10	obj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = SCI-019
+# genre = scientific
+# text = ექსპერიმენტულმა მკურნალობამ შეამცირა ქრონიკული ტკივილი, თუმცა დაფიქსირდა მსუბუქი თავბრუსხვევა.
+# syntax = automatic
+1	ექსპერიმენტულმა	ექსპერიმენტული	ADJ	_	Case=Erg	2	amod	_	_
+2	მკურნალობამ	მკურნალობა	NOUN	_	Case=Erg|Number=Sing	3	nsubj	_	_
+3	შეამცირა	შემცირება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+4	ქრონიკული	ქრონიკული	ADJ	_	Case=Nom	5	amod	_	_
+5	ტკივილი	ტკივილი	NOUN	_	Case=Nom|Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	3	punct	_	_
+7	თუმცა	თუმცა	CCONJ	_	_	8	cc	_	_
+8	დაფიქსირდა	დაფიქსირება	VERB	_	Number=Sing|Person=3|Screeve=Aorist|Tense=Past	3	conj	_	_
+9	მსუბუქი	მსუბუქი	ADJ	_	Case=Nom	10	amod	_	_
+10	თავბრუსხვევა	თავბრუსხვევა	NOUN	_	Case=Nom|Number=Sing	8	nsubj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-020
+# genre = scientific
+# text = ბიომარკერის მაღალი დონე სისხლში მიუთითებს გულის კუნთის მწვავე დაზიანებაზე.
+# syntax = automatic
+1	ბიომარკერის	ბიომარკერი	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+2	მაღალი	მაღალი	ADJ	_	Case=Nom	3	amod	_	_
+3	დონე	დონე	NOUN	_	Case=Nom|Number=Sing	5	nsubj	_	_
+4	სისხლში	სისხლი	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	5	obl	_	_
+5	მიუთითებს	მითითება	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+6	გულის	გული	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+7	კუნთის	კუნთი	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+8	მწვავე	მწვავე	ADJ	_	Case=Dat	9	amod	_	_
+9	დაზიანებაზე	დაზიანება	NOUN	_	Case=Dat|Number=Sing|Postposition=ზე	5	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = SCI-021
+# genre = scientific
+# text = მეორე ფაზის კლინიკური კვლევა განსაზღვრავს ახალი პრეპარატის ოპტიმალურ თერაპიულ დოზას.
+# syntax = automatic
+1	მეორე	მეორე	ADJ	_	Case=Gen|NumType=Ord	2	amod	_	_
+2	ფაზის	ფაზა	NOUN	_	Case=Gen|Number=Sing	4	nmod	_	_
+3	კლინიკური	კლინიკური	ADJ	_	Case=Nom	4	amod	_	_
+4	კვლევა	კვლევა	NOUN	_	Case=Nom|Number=Sing	5	nsubj	_	_
+5	განსაზღვრავს	განსაზღვრა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+6	ახალი	ახალი	ADJ	_	Case=Gen	7	amod	_	_
+7	პრეპარატის	პრეპარატი	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+8	ოპტიმალურ	ოპტიმალური	ADJ	_	Case=Dat	10	amod	_	_
+9	თერაპიულ	თერაპიული	ADJ	_	Case=Dat	10	amod	_	_
+10	დოზას	დოზა	NOUN	_	Case=Dat|Number=Sing	5	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = SCI-022
+# genre = scientific
+# text = მკვლევარმა მოამზადა საბოლოო ანგარიში კლინიკური კვლევის შედეგებისა და უსაფრთხოების შესახებ.
+# syntax = automatic
+1	მკვლევარმა	მკვლევარი	NOUN	_	Case=Erg|Number=Sing	2	nsubj	_	_
+2	მოამზადა	მომზადება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	საბოლოო	საბოლოო	ADJ	_	Case=Nom	4	amod	_	_
+4	ანგარიში	ანგარიში	NOUN	_	Case=Nom|Number=Sing	2	obj	_	_
+5	კლინიკური	კლინიკური	ADJ	_	Case=Gen	6	amod	_	_
+6	კვლევის	კვლევა	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+7	შედეგებისა	შედეგი	NOUN	_	Case=Gen|Number=Plur	2	obl	_	_
+8	და	და	CCONJ	_	_	9	cc	_	_
+9	უსაფრთხოების	უსაფრთხოება	NOUN	_	Case=Gen|Number=Sing	7	conj	_	_
+10	შესახებ	შესახებ	ADP	_	_	7	case	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = SCI-023
+# genre = scientific
+# text = გენეტიკურმა სკრინინგმა გამოავლინა მემკვიდრეობითი მუტაცია, რომელიც მოითხოვს რეგულარულ მონიტორინგს.
+# syntax = automatic
+1	გენეტიკურმა	გენეტიკური	ADJ	_	Case=Erg	2	amod	_	_
+2	სკრინინგმა	სკრინინგი	NOUN	_	Case=Erg|Number=Sing	3	nsubj	_	_
+3	გამოავლინა	გამოვლენა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+4	მემკვიდრეობითი	მემკვიდრეობითი	ADJ	_	Case=Nom	5	amod	_	_
+5	მუტაცია	მუტაცია	NOUN	_	Case=Nom|Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	3	punct	_	_
+7	რომელიც	რომელიც	PRON	_	Case=Nom|Number=Sing	8	nsubj	_	_
+8	მოითხოვს	მოთხოვნა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	5	acl:relcl	_	_
+9	რეგულარულ	რეგულარული	ADJ	_	Case=Dat	10	amod	_	_
+10	მონიტორინგს	მონიტორინგი	NOUN	_	Case=Dat|Number=Sing	8	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-024
+# genre = scientific
+# text = ვირუსული ინფექციის დიაგნოსტიკისთვის ლაბორატორია იყენებს მაღალი მგრძნობელობის მოლეკულურ ტესტს.
+# syntax = automatic
+1	ვირუსული	ვირუსული	ADJ	_	Case=Gen	2	amod	_	_
+2	ინფექციის	ინფექცია	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+3	დიაგნოსტიკისთვის	დიაგნოსტიკა	NOUN	_	Case=Gen|Number=Sing|Postposition=თვის	5	obl	_	_
+4	ლაბორატორია	ლაბორატორია	NOUN	_	Case=Nom|Number=Sing	5	nsubj	_	_
+5	იყენებს	გამოყენება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+6	მაღალი	მაღალი	ADJ	_	Case=Gen	7	amod	_	_
+7	მგრძნობელობის	მგრძნობელობა	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+8	მოლეკულურ	მოლეკულური	ADJ	_	Case=Dat	9	amod	_	_
+9	ტესტს	ტესტი	NOUN	_	Case=Dat|Number=Sing	5	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = SCI-025
+# genre = scientific
+# text = ქიმიოთერაპიის კურსმა შეამცირა სიმსივნის მოცულობა, მაგრამ გამოიწვია იმუნიტეტის დროებითი დაქვეითება.
+# syntax = automatic
+1	ქიმიოთერაპიის	ქიმიოთერაპია	NOUN	_	Case=Gen|Number=Sing	2	nmod	_	_
+2	კურსმა	კურსი	NOUN	_	Case=Erg|Number=Sing	3	nsubj	_	_
+3	შეამცირა	შემცირება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+4	სიმსივნის	სიმსივნე	NOUN	_	Case=Gen|Number=Sing	5	nmod	_	_
+5	მოცულობა	მოცულობა	NOUN	_	Case=Nom|Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	3	punct	_	_
+7	მაგრამ	მაგრამ	CCONJ	_	_	8	cc	_	_
+8	გამოიწვია	გამოწვევა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	3	conj	_	_
+9	იმუნიტეტის	იმუნიტეტი	NOUN	_	Case=Gen|Number=Sing	11	nmod	_	_
+10	დროებითი	დროებითი	ADJ	_	Case=Nom	11	amod	_	_
+11	დაქვეითება	დაქვეითება	NOUN	_	Case=Nom|Number=Sing	8	obj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-026
+# genre = scientific
+# text = პაციენტის რეაბილიტაცია ოპერაციის შემდეგ მოითხოვს ყოველდღიურ სამედიცინო მონიტორინგს.
+# syntax = automatic
+1	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	2	nmod	_	_
+2	რეაბილიტაცია	რეაბილიტაცია	NOUN	_	Case=Nom|Number=Sing	5	nsubj	_	_
+3	ოპერაციის	ოპერაცია	NOUN	_	Case=Gen|Number=Sing	5	obl	_	_
+4	შემდეგ	შემდეგ	ADP	_	_	3	case	_	_
+5	მოითხოვს	მოთხოვნა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+6	ყოველდღიურ	ყოველდღიური	ADJ	_	Case=Dat	8	amod	_	_
+7	სამედიცინო	სამედიცინო	ADJ	_	Case=Dat	8	amod	_	_
+8	მონიტორინგს	მონიტორინგი	NOUN	_	Case=Dat|Number=Sing	5	obj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = SCI-027
+# genre = scientific
+# text = ახალმა დიაგნოსტიკურმა მეთოდმა გაზარდა ადრეული გამოვლენის სიზუსტე ოცდაათი პროცენტით.
+# syntax = automatic
+1	ახალმა	ახალი	ADJ	_	Case=Erg	3	amod	_	_
+2	დიაგნოსტიკურმა	დიაგნოსტიკური	ADJ	_	Case=Erg	3	amod	_	_
+3	მეთოდმა	მეთოდი	NOUN	_	Case=Erg|Number=Sing	4	nsubj	_	_
+4	გაზარდა	გაზრდა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+5	ადრეული	ადრეული	ADJ	_	Case=Gen	6	amod	_	_
+6	გამოვლენის	გამოვლენა	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+7	სიზუსტე	სიზუსტე	NOUN	_	Case=Nom|Number=Sing	4	obj	_	_
+8	ოცდაათი	ოცდაათი	NUM	_	Case=Ins	9	nummod	_	_
+9	პროცენტით	პროცენტი	NOUN	_	Case=Ins|Number=Sing	4	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = SCI-028
+# genre = scientific
+# text = კარდიოლოგიურ კლინიკაში ჩატარდა რანდომიზებული კვლევა ანტიკოაგულანტების უსაფრთხოების შესაფასებლად.
+# syntax = automatic
+1	კარდიოლოგიურ	კარდიოლოგიური	ADJ	_	Case=Dat	2	amod	_	_
+2	კლინიკაში	კლინიკა	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	3	obl	_	_
+3	ჩატარდა	ჩატარება	VERB	_	Number=Sing|Person=3|Screeve=Aorist|Tense=Past	0	root	_	_
+4	რანდომიზებული	რანდომიზებული	ADJ	_	Case=Nom	5	amod	_	_
+5	კვლევა	კვლევა	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+6	ანტიკოაგულანტების	ანტიკოაგულანტი	NOUN	_	Case=Gen|Number=Plur	7	nmod	_	_
+7	უსაფრთხოების	უსაფრთხოება	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+8	შესაფასებლად	შესაფასებლი	ADV	_	_	3	obl	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-029
+# genre = scientific
+# text = არსებობს ბიოლოგიური პრეპარატი, რომელიც ეფექტურად მკურნალობს მძიმე აუტოიმუნურ დაავადებას.
+# syntax = automatic
+1	არსებობს	არსებობა	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+2	ბიოლოგიური	ბიოლოგიური	ADJ	_	Case=Nom	3	amod	_	_
+3	პრეპარატი	პრეპარატი	NOUN	_	Case=Nom|Number=Sing	1	nsubj	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	1	punct	_	_
+5	რომელიც	რომელიც	PRON	_	Case=Nom|Number=Sing	7	nsubj	_	_
+6	ეფექტურად	ეფექტურად	ADV	_	_	7	advmod	_	_
+7	მკურნალობს	მკურნალობა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	3	acl:relcl	_	_
+8	მძიმე	მძიმე	ADJ	_	Case=Dat	10	amod	_	_
+9	აუტოიმუნურ	აუტოიმუნური	ADJ	_	Case=Dat	10	amod	_	_
+10	დაავადებას	დაავადება	NOUN	_	Case=Dat|Number=Sing	7	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = SCI-030
+# genre = scientific
+# text = თუ პრეპარატი იწვევს მძიმე ტოქსიკურ რეაქციას, მაშინ მკვლევარი დაუყოვნებლივ აჩერებს კვლევას.
+# syntax = automatic
+1	თუ	თუ	SCONJ	_	_	3	mark	_	_
+2	პრეპარატი	პრეპარატი	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+3	იწვევს	გამოწვევა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	11	advcl	_	_
+4	მძიმე	მძიმე	ADJ	_	Case=Dat	6	amod	_	_
+5	ტოქსიკურ	ტოქსიკური	ADJ	_	Case=Dat	6	amod	_	_
+6	რეაქციას	რეაქცია	NOUN	_	Case=Dat|Number=Sing	3	obj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	11	punct	_	_
+8	მაშინ	მაშინ	ADV	_	_	11	advmod	_	_
+9	მკვლევარი	მკვლევარი	NOUN	_	Case=Nom|Number=Sing	11	nsubj	_	_
+10	დაუყოვნებლივ	დაუყოვნებლივ	ADV	_	_	11	advmod	_	_
+11	აჩერებს	შეჩერება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+12	კვლევას	კვლევა	NOUN	_	Case=Dat|Number=Sing	11	obj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	11	punct	_	_
+
+# sent_id = SCI-031
+# genre = scientific
+# text = სპეციფიკური ცილის ანალიზი ეხმარება ექიმს ანთებითი პროცესის ზუსტ შეფასებაში.
+# syntax = automatic
+1	სპეციფიკური	სპეციფიკური	ADJ	_	Case=Gen	2	amod	_	_
+2	ცილის	ცილა	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+3	ანალიზი	ანალიზი	NOUN	_	Case=Nom|Number=Sing	4	nsubj	_	_
+4	ეხმარება	დახმარება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	ექიმს	ექიმი	NOUN	_	Case=Dat|Number=Sing	4	iobj	_	_
+6	ანთებითი	ანთებითი	ADJ	_	Case=Gen	7	amod	_	_
+7	პროცესის	პროცესი	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+8	ზუსტ	ზუსტი	ADJ	_	Case=Dat	9	amod	_	_
+9	შეფასებაში	შეფასება	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	4	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = SCI-032
+# genre = scientific
+# text = ექიმმა პაციენტს წინასწარი გამოკვლევის შემდეგ დაუნიშნა ალტერნატიული ანტიბიოტიკი.
+# syntax = automatic
+1	ექიმმა	ექიმი	NOUN	_	Case=Erg|Number=Sing	6	nsubj	_	_
+2	პაციენტს	პაციენტი	NOUN	_	Case=Dat|Number=Sing	6	iobj	_	_
+3	წინასწარი	წინასწარი	ADJ	_	Case=Gen	4	amod	_	_
+4	გამოკვლევის	გამოკვლევა	NOUN	_	Case=Gen|Number=Sing	6	obl	_	_
+5	შემდეგ	შემდეგ	ADP	_	_	4	case	_	_
+6	დაუნიშნა	დანიშვნა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+7	ალტერნატიული	ალტერნატიული	ADJ	_	Case=Nom	8	amod	_	_
+8	ანტიბიოტიკი	ანტიბიოტიკი	NOUN	_	Case=Nom|Number=Sing	6	obj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = SCI-033
+# genre = scientific
+# text = კლინიკურმა მონაცემებმა დაადასტურა, რომ ვაქცინა უსაფრთხოა ასაკოვანი პაციენტებისთვის.
+# syntax = automatic
+1	კლინიკურმა	კლინიკური	ADJ	_	Case=Erg	2	amod	_	_
+2	მონაცემებმა	მონაცემი	NOUN	_	Case=Erg|Number=Plur	3	nsubj	_	_
+3	დაადასტურა	დადასტურება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	რომ	რომ	SCONJ	_	_	7	mark	_	_
+6	ვაქცინა	ვაქცინა	NOUN	_	Case=Nom|Number=Sing	7	nsubj	_	_
+7	უსაფრთხოა	უსაფრთხო	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	3	ccomp	_	_
+8	ასაკოვანი	ასაკოვანი	ADJ	_	Case=Gen	9	amod	_	_
+9	პაციენტებისთვის	პაციენტი	NOUN	_	Case=Gen|Number=Plur|Postposition=თვის	7	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-034
+# genre = scientific
+# text = ლაბორატორიულმა ტესტმა არ დაადასტურა ბაქტერიული ინფექცია პაციენტის სისხლის ნიმუშში.
+# syntax = automatic
+1	ლაბორატორიულმა	ლაბორატორიული	ADJ	_	Case=Erg	2	amod	_	_
+2	ტესტმა	ტესტი	NOUN	_	Case=Erg|Number=Sing	4	nsubj	_	_
+3	არ	არ	PART	_	Polarity=Neg	4	advmod:neg	_	_
+4	დაადასტურა	დადასტურება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+5	ბაქტერიული	ბაქტერიული	ADJ	_	Case=Nom	6	amod	_	_
+6	ინფექცია	ინფექცია	NOUN	_	Case=Nom|Number=Sing	4	obj	_	_
+7	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+8	სისხლის	სისხლი	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	ნიმუშში	ნიმუში	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	4	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = SCI-035
+# genre = scientific
+# text = ორგანოს ტრანსპლანტაციის შემდეგ პაციენტი იღებს იმუნოსუპრესიულ მედიკამენტებს მთელი სიცოცხლის განმავლობაში.
+# syntax = automatic
+1	ორგანოს	ორგანო	NOUN	_	Case=Gen|Number=Sing	2	nmod	_	_
+2	ტრანსპლანტაციის	ტრანსპლანტაცია	NOUN	_	Case=Gen|Number=Sing	5	obl	_	_
+3	შემდეგ	შემდეგ	ADP	_	_	2	case	_	_
+4	პაციენტი	პაციენტი	NOUN	_	Case=Nom|Number=Sing	5	nsubj	_	_
+5	იღებს	მიღება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+6	იმუნოსუპრესიულ	იმუნოსუპრესიული	ADJ	_	Case=Dat	7	amod	_	_
+7	მედიკამენტებს	მედიკამენტი	NOUN	_	Case=Dat|Number=Plur	5	obj	_	_
+8	მთელი	მთელი	DET	_	Case=Gen	9	det	_	_
+9	სიცოცხლის	სიცოცხლე	NOUN	_	Case=Gen|Number=Sing	5	obl	_	_
+10	განმავლობაში	განმავლობაში	ADP	_	_	9	case	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = SCI-036
+# genre = scientific
+# text = ტვინის მაგნიტურ-რეზონანსულმა ტომოგრაფიამ გამოავლინა სისხლძარღვოვანი დაზიანების კერა.
+# syntax = automatic
+1	ტვინის	ტვინი	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+2	მაგნიტურ-რეზონანსულმა	მაგნიტურ-რეზონანსული	ADJ	_	Case=Erg	3	amod	_	_
+3	ტომოგრაფიამ	ტომოგრაფია	NOUN	_	Case=Erg|Number=Sing	4	nsubj	_	_
+4	გამოავლინა	გამოვლენა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+5	სისხლძარღვოვანი	სისხლძარღვოვანი	ADJ	_	Case=Gen	6	amod	_	_
+6	დაზიანების	დაზიანება	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+7	კერა	კერა	NOUN	_	Case=Nom|Number=Sing	4	obj	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = SCI-037
+# genre = scientific
+# text = ფარმაკოლოგიური კვლევის პროტოკოლი მოიცავს დოზის ეტაპობრივ გაზრდას და ყოველკვირეულ ანალიზებს.
+# syntax = automatic
+1	ფარმაკოლოგიური	ფარმაკოლოგიური	ADJ	_	Case=Gen	2	amod	_	_
+2	კვლევის	კვლევა	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+3	პროტოკოლი	პროტოკოლი	NOUN	_	Case=Nom|Number=Sing	4	nsubj	_	_
+4	მოიცავს	მოცვა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	დოზის	დოზა	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+6	ეტაპობრივ	ეტაპობრივი	ADJ	_	Case=Dat	7	amod	_	_
+7	გაზრდას	გაზრდა	NOUN	_	Case=Dat|Number=Sing	4	obj	_	_
+8	და	და	CCONJ	_	_	10	cc	_	_
+9	ყოველკვირეულ	ყოველკვირეული	ADJ	_	Case=Dat	10	amod	_	_
+10	ანალიზებს	ანალიზი	NOUN	_	Case=Dat|Number=Plur	7	conj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = SCI-038
+# genre = scientific
+# text = პაციენტს წელის მწვავე ტკივილი აღენიშნებოდა და ქირურგმა დაუნიშნა დამატებითი ტომოგრაფია.
+# syntax = automatic
+1	პაციენტს	პაციენტი	NOUN	_	Case=Dat|Number=Sing	5	nsubj	_	_
+2	წელის	წელი	NOUN	_	Case=Gen|Number=Sing	4	nmod	_	_
+3	მწვავე	მწვავე	ADJ	_	Case=Nom	4	amod	_	_
+4	ტკივილი	ტკივილი	NOUN	_	Case=Nom|Number=Sing	5	obj	_	_
+5	აღენიშნებოდა	აღნიშვნა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Imperfect|Tense=Past	0	root	_	_
+6	და	და	CCONJ	_	_	8	cc	_	_
+7	ქირურგმა	ქირურგი	NOUN	_	Case=Erg|Number=Sing	8	nsubj	_	_
+8	დაუნიშნა	დანიშვნა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	5	conj	_	_
+9	დამატებითი	დამატებითი	ADJ	_	Case=Nom	10	amod	_	_
+10	ტომოგრაფია	ტომოგრაფია	NOUN	_	Case=Nom|Number=Sing	8	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = SCI-039
+# genre = scientific
+# text = წამალი სწრაფად შეიწოვება ორგანიზმში და მაქსიმალურ კონცენტრაციას აღწევს ორ საათში.
+# syntax = automatic
+1	წამალი	წამალი	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+2	სწრაფად	სწრაფად	ADV	_	_	3	advmod	_	_
+3	შეიწოვება	შეწოვა	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	ორგანიზმში	ორგანიზმი	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	3	obl	_	_
+5	და	და	CCONJ	_	_	8	cc	_	_
+6	მაქსიმალურ	მაქსიმალური	ADJ	_	Case=Dat	7	amod	_	_
+7	კონცენტრაციას	კონცენტრაცია	NOUN	_	Case=Dat|Number=Sing	8	obj	_	_
+8	აღწევს	მიღწევა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	3	conj	_	_
+9	ორ	ორი	NUM	_	Case=Dat	10	nummod	_	_
+10	საათში	საათი	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	8	obl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-040
+# genre = scientific
+# text = კლინიკამ დანერგა ელექტრონული სისტემა გვერდითი მოვლენების ავტომატური რეგისტრაციისთვის.
+# syntax = automatic
+1	კლინიკამ	კლინიკა	NOUN	_	Case=Erg|Number=Sing	2	nsubj	_	_
+2	დანერგა	დანერგვა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	ელექტრონული	ელექტრონული	ADJ	_	Case=Nom	4	amod	_	_
+4	სისტემა	სისტემა	NOUN	_	Case=Nom|Number=Sing	2	obj	_	_
+5	გვერდითი	გვერდითი	ADJ	_	Case=Gen	6	amod	_	_
+6	მოვლენების	მოვლენა	NOUN	_	Case=Gen|Number=Plur	8	nmod	_	_
+7	ავტომატური	ავტომატური	ADJ	_	Case=Gen	8	amod	_	_
+8	რეგისტრაციისთვის	რეგისტრაცია	NOUN	_	Case=Gen|Number=Sing|Postposition=თვის	2	obl	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = SCI-041
+# genre = scientific
+# text = წნევის საზომი ხელსაწყო აფიქსირებს მაჩვენებელს ბარისა და მილიმეტრის ერთეულებში.
+# syntax = automatic
+1	წნევის	წნევა	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+2	საზომი	საზომი	ADJ	_	Case=Nom	3	amod	_	_
+3	ხელსაწყო	ხელსაწყო	NOUN	_	Case=Nom|Number=Sing	4	nsubj	_	_
+4	აფიქსირებს	დაფიქსირება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	მაჩვენებელს	მაჩვენებელი	NOUN	_	Case=Dat|Number=Sing	4	obj	_	_
+6	ბარისა	ბარი	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+7	და	და	CCONJ	_	_	8	cc	_	_
+8	მილიმეტრის	მილიმეტრი	NOUN	_	Case=Gen|Number=Sing	6	conj	_	_
+9	ერთეულებში	ერთეული	NOUN	_	Case=Dat|Number=Plur|Postposition=ში	4	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = SCI-042
+# genre = scientific
+# text = უჯრედულმა თერაპიამ აჩვენა მაღალი თერაპიული ეფექტი ქრონიკული დაავადების მქონე ჯგუფში.
+# syntax = automatic
+1	უჯრედულმა	უჯრედული	ADJ	_	Case=Erg	2	amod	_	_
+2	თერაპიამ	თერაპია	NOUN	_	Case=Erg|Number=Sing	3	nsubj	_	_
+3	აჩვენა	ჩვენება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+4	მაღალი	მაღალი	ADJ	_	Case=Nom	6	amod	_	_
+5	თერაპიული	თერაპიული	ADJ	_	Case=Nom	6	amod	_	_
+6	ეფექტი	ეფექტი	NOUN	_	Case=Nom|Number=Sing	3	obj	_	_
+7	ქრონიკული	ქრონიკული	ADJ	_	Case=Gen	8	amod	_	_
+8	დაავადების	დაავადება	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+9	მქონე	მქონე	ADJ	_	Case=Dat	10	amod	_	_
+10	ჯგუფში	ჯგუფი	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	3	obl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = SCI-043
+# genre = scientific
+# text = პრეპარატი დაუნიშნა ექიმმა პაციენტს ზუსტი ლაბორატორიული ანალიზის საფუძველზე.
+# syntax = automatic
+1	პრეპარატი	პრეპარატი	NOUN	_	Case=Nom|Number=Sing	2	obj	_	_
+2	დაუნიშნა	დანიშვნა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	ექიმმა	ექიმი	NOUN	_	Case=Erg|Number=Sing	2	nsubj	_	_
+4	პაციენტს	პაციენტი	NOUN	_	Case=Dat|Number=Sing	2	iobj	_	_
+5	ზუსტი	ზუსტი	ADJ	_	Case=Gen	7	amod	_	_
+6	ლაბორატორიული	ლაბორატორიული	ADJ	_	Case=Gen	7	amod	_	_
+7	ანალიზის	ანალიზი	NOUN	_	Case=Gen|Number=Sing	2	obl	_	_
+8	საფუძველზე	საფუძველზე	ADP	_	_	7	case	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = SCI-044
+# genre = scientific
+# text = მკვლევარმა პროტოკოლის მიხედვით ჩაატარა ყველა ბიოქიმიური ტესტი და შეინახა მონაცემები.
+# syntax = automatic
+1	მკვლევარმა	მკვლევარი	NOUN	_	Case=Erg|Number=Sing	4	nsubj	_	_
+2	პროტოკოლის	პროტოკოლი	NOUN	_	Case=Gen|Number=Sing	4	obl	_	_
+3	მიხედვით	მიხედვით	ADP	_	_	2	case	_	_
+4	ჩაატარა	ჩატარება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+5	ყველა	ყველა	DET	_	Case=Nom|PronType=Tot	7	det	_	_
+6	ბიოქიმიური	ბიოქიმიური	ADJ	_	Case=Nom	7	amod	_	_
+7	ტესტი	ტესტი	NOUN	_	Case=Nom|Number=Sing	4	obj	_	_
+8	და	და	CCONJ	_	_	9	cc	_	_
+9	შეინახა	შენახვა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	4	conj	_	_
+10	მონაცემები	მონაცემი	NOUN	_	Case=Nom|Number=Plur	9	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = SCI-045
+# genre = scientific
+# text = პაციენტის გულის რიტმის მონიტორინგი აუცილებელია ახალი კარდიოლოგიური პრეპარატის მიღებისას.
+# syntax = automatic
+1	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	2	nmod	_	_
+2	გულის	გული	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+3	რიტმის	რიტმი	NOUN	_	Case=Gen|Number=Sing	4	nmod	_	_
+4	მონიტორინგი	მონიტორინგი	NOUN	_	Case=Nom|Number=Sing	5	nsubj	_	_
+5	აუცილებელია	აუცილებელი	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+6	ახალი	ახალი	ADJ	_	Case=Gen	8	amod	_	_
+7	კარდიოლოგიური	კარდიოლოგიური	ADJ	_	Case=Gen	8	amod	_	_
+8	პრეპარატის	პრეპარატი	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	მიღებისას	მიღება	NOUN	_	Case=Gen|Number=Sing|Postposition=ას	5	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = LEG-001
+# genre = legal
+# text = პაციენტის უფლებების შესახებ საქართველოს კანონი იცავს მოქალაქის ღირსებასა და ჯანმრთელობას.
+# syntax = automatic
+1	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	2	nmod	_	_
+2	უფლებების	უფლება	NOUN	_	Case=Gen|Number=Plur	6	obl	_	_
+3	შესახებ	შესახებ	ADP	_	_	2	case	_	_
+4	საქართველოს	საქართველო	PROPN	_	Case=Gen|Number=Sing	5	nmod	_	_
+5	კანონი	კანონი	NOUN	_	Case=Nom|Number=Sing	6	nsubj	_	_
+6	იცავს	დაცვა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+7	მოქალაქის	მოქალაქე	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+8	ღირსებასა	ღირსება	NOUN	_	Case=Dat|Number=Sing	6	obj	_	_
+9	და	და	CCONJ	_	_	10	cc	_	_
+10	ჯანმრთელობას	ჯანმრთელობა	NOUN	_	Case=Dat|Number=Sing	8	conj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = LEG-002
+# genre = legal
+# text = ყველა პაციენტს აქვს უფლება მიიღოს სრული და გასაგები ინფორმაცია საკუთარი ჯანმრთელობის მდგომარეობის შესახებ.
+# syntax = automatic
+1	ყველა	ყველა	DET	_	Case=Dat|PronType=Tot	2	det	_	_
+2	პაციენტს	პაციენტი	NOUN	_	Case=Dat|Number=Sing	3	nsubj	_	_
+3	აქვს	ქონა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	უფლება	უფლება	NOUN	_	Case=Nom|Number=Sing	3	compound:lvc	_	_
+5	მიიღოს	მიღება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	3	ccomp	_	_
+6	სრული	სრული	ADJ	_	Case=Nom	9	amod	_	_
+7	და	და	CCONJ	_	_	8	cc	_	_
+8	გასაგები	გასაგები	ADJ	_	Case=Nom	9	amod	_	_
+9	ინფორმაცია	ინფორმაცია	NOUN	_	Case=Nom|Number=Sing	5	obj	_	_
+10	საკუთარი	საკუთარი	DET	_	Case=Gen	11	det	_	_
+11	ჯანმრთელობის	ჯანმრთელობა	NOUN	_	Case=Gen|Number=Sing	12	nmod	_	_
+12	მდგომარეობის	მდგომარეობა	NOUN	_	Case=Gen|Number=Sing	5	obl	_	_
+13	შესახებ	შესახებ	ADP	_	_	12	case	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = LEG-003
+# genre = legal
+# text = სამედიცინო ჩარევა დაუშვებელია პაციენტის წინასწარი წერილობითი ინფორმირებული თანხმობის გარეშე.
+# syntax = automatic
+1	სამედიცინო	სამედიცინო	ADJ	_	Case=Nom	2	amod	_	_
+2	ჩარევა	ჩარევა	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+3	დაუშვებელია	დაუშვებელი	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+5	წინასწარი	წინასწარი	ADJ	_	Case=Gen	8	amod	_	_
+6	წერილობითი	წერილობითი	ADJ	_	Case=Gen	8	amod	_	_
+7	ინფორმირებული	ინფორმირებული	ADJ	_	Case=Gen	8	amod	_	_
+8	თანხმობის	თანხმობა	NOUN	_	Case=Gen|Number=Sing	3	obl	_	_
+9	გარეშე	გარეშე	ADP	_	_	8	case	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = LEG-004
+# genre = legal
+# text = თუ პრეპარატი იწვევს მძიმე გვერდით რეაქციას, მაშინ ექიმი ვალდებულია დაუყოვნებლივ აცნობოს ფარმაკოვიგილანსის სააგენტოს და პაციენტს.
+# syntax = automatic
+1	თუ	თუ	SCONJ	_	_	3	mark	_	_
+2	პრეპარატი	პრეპარატი	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+3	იწვევს	გამოწვევა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	10	advcl	_	_
+4	მძიმე	მძიმე	ADJ	_	Case=Dat	6	amod	_	_
+5	გვერდით	გვერდითი	ADJ	_	Case=Dat	6	amod	_	_
+6	რეაქციას	რეაქცია	NOUN	_	Case=Dat|Number=Sing	3	obj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	10	punct	_	_
+8	მაშინ	მაშინ	ADV	_	_	10	advmod	_	_
+9	ექიმი	ექიმი	NOUN	_	Case=Nom|Number=Sing	10	nsubj	_	_
+10	ვალდებულია	ვალდებული	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+11	დაუყოვნებლივ	დაუყოვნებლივ	ADV	_	_	12	advmod	_	_
+12	აცნობოს	ცნობება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	10	ccomp	_	_
+13	ფარმაკოვიგილანსის	ფარმაკოვიგილანსი	NOUN	_	Case=Gen|Number=Sing	14	nmod	_	_
+14	სააგენტოს	სააგენტო	NOUN	_	Case=Dat|Number=Sing	12	iobj	_	_
+15	და	და	CCONJ	_	_	16	cc	_	_
+16	პაციენტს	პაციენტი	NOUN	_	Case=Dat|Number=Sing	14	conj	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	10	punct	_	_
+
+# sent_id = LEG-005
+# genre = legal
+# text = არცერთი კლინიკური კვლევა არ ტარდება დამოუკიდებელი ეთიკის კომიტეტის წერილობითი ნებართვის გარეშე.
+# syntax = automatic
+1	არცერთი	არცერთი	DET	_	Case=Nom|PronType=Neg	3	det	_	_
+2	კლინიკური	კლინიკური	ADJ	_	Case=Nom	3	amod	_	_
+3	კვლევა	კვლევა	NOUN	_	Case=Nom|Number=Sing	5	nsubj	_	_
+4	არ	არ	PART	_	Polarity=Neg	5	advmod:neg	_	_
+5	ტარდება	ჩატარება	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+6	დამოუკიდებელი	დამოუკიდებელი	ADJ	_	Case=Gen	8	amod	_	_
+7	ეთიკის	ეთიკა	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+8	კომიტეტის	კომიტეტი	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+9	წერილობითი	წერილობითი	ADJ	_	Case=Gen	10	amod	_	_
+10	ნებართვის	ნებართვა	NOUN	_	Case=Gen|Number=Sing	5	obl	_	_
+11	გარეშე	გარეშე	ADP	_	_	10	case	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = LEG-006
+# genre = legal
+# text = ეთიკის კომიტეტმა დაამტკიცა კლინიკური კვლევის პროტოკოლი და შეამოწმა ბიოეთიკური სტანდარტები.
+# syntax = automatic
+1	ეთიკის	ეთიკა	NOUN	_	Case=Gen|Number=Sing	2	nmod	_	_
+2	კომიტეტმა	კომიტეტი	NOUN	_	Case=Erg|Number=Sing	3	nsubj	_	_
+3	დაამტკიცა	დამტკიცება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+4	კლინიკური	კლინიკური	ADJ	_	Case=Gen	5	amod	_	_
+5	კვლევის	კვლევა	NOUN	_	Case=Gen|Number=Sing	6	nmod	_	_
+6	პროტოკოლი	პროტოკოლი	NOUN	_	Case=Nom|Number=Sing	3	obj	_	_
+7	და	და	CCONJ	_	_	8	cc	_	_
+8	შეამოწმა	შემოწმება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	3	conj	_	_
+9	ბიოეთიკური	ბიოეთიკური	ADJ	_	Case=Nom	10	amod	_	_
+10	სტანდარტები	სტანდარტი	NOUN	_	Case=Nom|Number=Plur	8	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = LEG-007
+# genre = legal
+# text = ყველა ექიმი ვალდებულია დაიცვას სამედიცინო საიდუმლოება და არ გაამჟღავნოს პაციენტის პერსონალური მონაცემები.
+# syntax = automatic
+1	ყველა	ყველა	DET	_	Case=Nom|PronType=Tot	2	det	_	_
+2	ექიმი	ექიმი	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+3	ვალდებულია	ვალდებული	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	დაიცვას	დაცვა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	3	ccomp	_	_
+5	სამედიცინო	სამედიცინო	ADJ	_	Case=Nom	6	amod	_	_
+6	საიდუმლოება	საიდუმლოება	NOUN	_	Case=Nom|Number=Sing	4	obj	_	_
+7	და	და	CCONJ	_	_	9	cc	_	_
+8	არ	არ	PART	_	Polarity=Neg	9	advmod:neg	_	_
+9	გაამჟღავნოს	გამჟღავნება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	4	conj	_	_
+10	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	12	nmod	_	_
+11	პერსონალური	პერსონალური	ADJ	_	Case=Nom	12	amod	_	_
+12	მონაცემები	მონაცემი	NOUN	_	Case=Nom|Number=Plur	9	obj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = LEG-008
+# genre = legal
+# text = პაციენტს აქვს უფლება ნებისმიერ ეტაპზე უარი თქვას მკურნალობაზე ან კლინიკურ კვლევაში მონაწილეობაზე.
+# syntax = automatic
+1	პაციენტს	პაციენტი	NOUN	_	Case=Dat|Number=Sing	2	nsubj	_	_
+2	აქვს	ქონა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	უფლება	უფლება	NOUN	_	Case=Nom|Number=Sing	2	compound:lvc	_	_
+4	ნებისმიერ	ნებისმიერი	DET	_	Case=Dat	5	det	_	_
+5	ეტაპზე	ეტაპი	NOUN	_	Case=Dat|Number=Sing|Postposition=ზე	7	obl	_	_
+6	უარი	უარი	NOUN	_	Case=Nom|Number=Sing	7	compound:lvc	_	_
+7	თქვას	თქმა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	2	ccomp	_	_
+8	მკურნალობაზე	მკურნალობა	NOUN	_	Case=Dat|Number=Sing|Postposition=ზე	7	obl	_	_
+9	ან	ან	CCONJ	_	_	12	cc	_	_
+10	კლინიკურ	კლინიკური	ADJ	_	Case=Dat	11	amod	_	_
+11	კვლევაში	კვლევა	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	12	nmod	_	_
+12	მონაწილეობაზე	მონაწილეობა	NOUN	_	Case=Dat|Number=Sing|Postposition=ზე	8	conj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = LEG-009
+# genre = legal
+# text = სამედიცინო საიდუმლოების დარღვევა იწვევს სამოქალაქო, ადმინისტრაციულ ან სისხლისსამართლებრივ პასუხისმგებლობას.
+# syntax = automatic
+1	სამედიცინო	სამედიცინო	ADJ	_	Case=Gen	2	amod	_	_
+2	საიდუმლოების	საიდუმლოება	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+3	დარღვევა	დარღვევა	NOUN	_	Case=Nom|Number=Sing	4	nsubj	_	_
+4	იწვევს	გამოწვევა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	სამოქალაქო	სამოქალაქო	ADJ	_	Case=Dat	10	amod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	ადმინისტრაციულ	ადმინისტრაციული	ADJ	_	Case=Dat	10	amod	_	_
+8	ან	ან	CCONJ	_	_	9	cc	_	_
+9	სისხლისსამართლებრივ	სისხლისსამართლებრივი	ADJ	_	Case=Dat	10	amod	_	_
+10	პასუხისმგებლობას	პასუხისმგებლობა	NOUN	_	Case=Dat|Number=Sing	4	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = LEG-010
+# genre = legal
+# text = თუ კლინიკური კვლევისას პაციენტს მიადგა ჯანმრთელობის ზიანი, მაშინ სპონსორი ვალდებულია გადაიხადოს სრული კომპენსაცია.
+# syntax = automatic
+1	თუ	თუ	SCONJ	_	_	5	mark	_	_
+2	კლინიკური	კლინიკური	ADJ	_	Case=Gen	3	amod	_	_
+3	კვლევისას	კვლევა	NOUN	_	Case=Gen|Number=Sing|Postposition=ას	5	obl	_	_
+4	პაციენტს	პაციენტი	NOUN	_	Case=Dat|Number=Sing	5	iobj	_	_
+5	მიადგა	მიდგომა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	11	advcl	_	_
+6	ჯანმრთელობის	ჯანმრთელობა	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+7	ზიანი	ზიანი	NOUN	_	Case=Nom|Number=Sing	5	nsubj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	11	punct	_	_
+9	მაშინ	მაშინ	ADV	_	_	11	advmod	_	_
+10	სპონსორი	სპონსორი	NOUN	_	Case=Nom|Number=Sing	11	nsubj	_	_
+11	ვალდებულია	ვალდებული	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+12	გადაიხადოს	გადახდა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	11	ccomp	_	_
+13	სრული	სრული	ADJ	_	Case=Nom	14	amod	_	_
+14	კომპენსაცია	კომპენსაცია	NOUN	_	Case=Nom|Number=Sing	12	obj	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	11	punct	_	_
+
+# sent_id = LEG-011
+# genre = legal
+# text = პაციენტს უფლება აქვს მოითხოვოს დამოუკიდებელი ექიმის მეორე აზრი დიაგნოზისა და მკურნალობის შესახებ.
+# syntax = automatic
+1	პაციენტს	პაციენტი	NOUN	_	Case=Dat|Number=Sing	3	nsubj	_	_
+2	უფლება	უფლება	NOUN	_	Case=Nom|Number=Sing	3	compound:lvc	_	_
+3	აქვს	ქონა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	მოითხოვოს	მოთხოვნა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	3	ccomp	_	_
+5	დამოუკიდებელი	დამოუკიდებელი	ADJ	_	Case=Gen	6	amod	_	_
+6	ექიმის	ექიმი	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+7	მეორე	მეორე	ADJ	_	Case=Nom|NumType=Ord	8	amod	_	_
+8	აზრი	აზრი	NOUN	_	Case=Nom|Number=Sing	4	obj	_	_
+9	დიაგნოზისა	დიაგნოზი	NOUN	_	Case=Gen|Number=Sing	4	obl	_	_
+10	და	და	CCONJ	_	_	11	cc	_	_
+11	მკურნალობის	მკურნალობა	NOUN	_	Case=Gen|Number=Sing	9	conj	_	_
+12	შესახებ	შესახებ	ADP	_	_	9	case	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = LEG-012
+# genre = legal
+# text = სამედიცინო დაწესებულება ვალდებულია პაციენტის მოთხოვნით გასცეს სამედიცინო დოკუმენტაციის სრული ასლი.
+# syntax = automatic
+1	სამედიცინო	სამედიცინო	ADJ	_	Case=Nom	2	amod	_	_
+2	დაწესებულება	დაწესებულება	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+3	ვალდებულია	ვალდებული	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	5	nmod	_	_
+5	მოთხოვნით	მოთხოვნა	NOUN	_	Case=Ins|Number=Sing	6	obl	_	_
+6	გასცეს	გაცემა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	3	ccomp	_	_
+7	სამედიცინო	სამედიცინო	ADJ	_	Case=Gen	8	amod	_	_
+8	დოკუმენტაციის	დოკუმენტაცია	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+9	სრული	სრული	ADJ	_	Case=Nom	10	amod	_	_
+10	ასლი	ასლი	NOUN	_	Case=Nom|Number=Sing	6	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = LEG-013
+# genre = legal
+# text = გადაუდებელი სამედიცინო დახმარება სიცოცხლისთვის საშიშ მდგომარეობაში ტარდება თანხმობის გარეშე.
+# syntax = automatic
+1	გადაუდებელი	გადაუდებელი	ADJ	_	Case=Nom	3	amod	_	_
+2	სამედიცინო	სამედიცინო	ADJ	_	Case=Nom	3	amod	_	_
+3	დახმარება	დახმარება	NOUN	_	Case=Nom|Number=Sing	7	nsubj	_	_
+4	სიცოცხლისთვის	სიცოცხლე	NOUN	_	Case=Gen|Number=Sing|Postposition=თვის	7	obl	_	_
+5	საშიშ	საშიში	ADJ	_	Case=Dat	6	amod	_	_
+6	მდგომარეობაში	მდგომარეობა	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	7	obl	_	_
+7	ტარდება	ჩატარება	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+8	თანხმობის	თანხმობა	NOUN	_	Case=Gen|Number=Sing	7	obl	_	_
+9	გარეშე	გარეშე	ADP	_	_	8	case	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = LEG-014
+# genre = legal
+# text = არასრულწლოვანი ან ქმედუუნარო პაციენტის ნაცვლად ინფორმირებულ თანხმობას ხელს აწერს კანონიერი მეურვე.
+# syntax = automatic
+1	არასრულწლოვანი	არასრულწლოვანი	ADJ	_	Case=Gen	4	amod	_	_
+2	ან	ან	CCONJ	_	_	3	cc	_	_
+3	ქმედუუნარო	ქმედუუნარო	ADJ	_	Case=Gen	4	amod	_	_
+4	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	9	obl	_	_
+5	ნაცვლად	ნაცვლად	ADP	_	_	4	case	_	_
+6	ინფორმირებულ	ინფორმირებული	ADJ	_	Case=Dat	7	amod	_	_
+7	თანხმობას	თანხმობა	NOUN	_	Case=Dat|Number=Sing	9	obj	_	_
+8	ხელს	ხელი	NOUN	_	Case=Dat|Number=Sing	9	compound:lvc	_	_
+9	აწერს	ხელმოწერა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+10	კანონიერი	კანონიერი	ADJ	_	Case=Nom	11	amod	_	_
+11	მეურვე	მეურვე	NOUN	_	Case=Nom|Number=Sing	9	nsubj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	9	punct	_	_
+
+# sent_id = LEG-015
+# genre = legal
+# text = კანონმა განსაზღვრა პერსონალური და გენეტიკური მონაცემების დამუშავების მკაცრი სამართლებრივი გარანტიები.
+# syntax = automatic
+1	კანონმა	კანონი	NOUN	_	Case=Erg|Number=Sing	2	nsubj	_	_
+2	განსაზღვრა	განსაზღვრა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	პერსონალური	პერსონალური	ADJ	_	Case=Gen	6	amod	_	_
+4	და	და	CCONJ	_	_	5	cc	_	_
+5	გენეტიკური	გენეტიკური	ADJ	_	Case=Gen	6	amod	_	_
+6	მონაცემების	მონაცემი	NOUN	_	Case=Gen|Number=Plur	7	nmod	_	_
+7	დამუშავების	დამუშავება	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+8	მკაცრი	მკაცრი	ADJ	_	Case=Nom	10	amod	_	_
+9	სამართლებრივი	სამართლებრივი	ADJ	_	Case=Nom	10	amod	_	_
+10	გარანტიები	გარანტია	NOUN	_	Case=Nom|Number=Plur	2	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = LEG-016
+# genre = legal
+# text = სასამართლომ დააკისრა კლინიკას მატერიალური და მორალური ზიანის კომპენსაცია სამედიცინო შეცდომის გამო.
+# syntax = automatic
+1	სასამართლომ	სასამართლო	NOUN	_	Case=Erg|Number=Sing	2	nsubj	_	_
+2	დააკისრა	დაკისრება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	კლინიკას	კლინიკა	NOUN	_	Case=Dat|Number=Sing	2	iobj	_	_
+4	მატერიალური	მატერიალური	ADJ	_	Case=Gen	7	amod	_	_
+5	და	და	CCONJ	_	_	6	cc	_	_
+6	მორალური	მორალური	ADJ	_	Case=Gen	7	amod	_	_
+7	ზიანის	ზიანი	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+8	კომპენსაცია	კომპენსაცია	NOUN	_	Case=Nom|Number=Sing	2	obj	_	_
+9	სამედიცინო	სამედიცინო	ADJ	_	Case=Gen	10	amod	_	_
+10	შეცდომის	შეცდომა	NOUN	_	Case=Gen|Number=Sing	2	obl	_	_
+11	გამო	გამო	ADP	_	_	10	case	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = LEG-017
+# genre = legal
+# text = თუ ექიმი არღვევს ინფორმირებული თანხმობის წესს, მაშინ პაციენტს აქვს უფლება მიმართოს სასამართლოს.
+# syntax = automatic
+1	თუ	თუ	SCONJ	_	_	3	mark	_	_
+2	ექიმი	ექიმი	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+3	არღვევს	დარღვევა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	10	advcl	_	_
+4	ინფორმირებული	ინფორმირებული	ADJ	_	Case=Gen	5	amod	_	_
+5	თანხმობის	თანხმობა	NOUN	_	Case=Gen|Number=Sing	6	nmod	_	_
+6	წესს	წესი	NOUN	_	Case=Dat|Number=Sing	3	obj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	10	punct	_	_
+8	მაშინ	მაშინ	ADV	_	_	10	advmod	_	_
+9	პაციენტს	პაციენტი	NOUN	_	Case=Dat|Number=Sing	10	nsubj	_	_
+10	აქვს	ქონა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+11	უფლება	უფლება	NOUN	_	Case=Nom|Number=Sing	10	compound:lvc	_	_
+12	მიმართოს	მიმართვა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	10	ccomp	_	_
+13	სასამართლოს	სასამართლო	NOUN	_	Case=Dat|Number=Sing	12	iobj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	10	punct	_	_
+
+# sent_id = LEG-018
+# genre = legal
+# text = სამედიცინო რეგულირების სააგენტომ შეამოწმა საავადმყოფოს ლიცენზია და დაადგინა პროტოკოლის დარღვევა.
+# syntax = automatic
+1	სამედიცინო	სამედიცინო	ADJ	_	Case=Gen	2	amod	_	_
+2	რეგულირების	რეგულირება	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+3	სააგენტომ	სააგენტო	NOUN	_	Case=Erg|Number=Sing	4	nsubj	_	_
+4	შეამოწმა	შემოწმება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+5	საავადმყოფოს	საავადმყოფო	NOUN	_	Case=Gen|Number=Sing	6	nmod	_	_
+6	ლიცენზია	ლიცენზია	NOUN	_	Case=Nom|Number=Sing	4	obj	_	_
+7	და	და	CCONJ	_	_	8	cc	_	_
+8	დაადგინა	დადგენა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	4	conj	_	_
+9	პროტოკოლის	პროტოკოლი	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+10	დარღვევა	დარღვევა	NOUN	_	Case=Nom|Number=Sing	8	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = LEG-019
+# genre = legal
+# text = კანონის მესამე თავი არეგულირებს ინფორმირებული თანხმობის ფორმას და სამართლებრივ ძალას.
+# syntax = automatic
+1	კანონის	კანონი	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+2	მესამე	მესამე	ADJ	_	Case=Nom|NumType=Ord	3	amod	_	_
+3	თავი	თავი	NOUN	_	Case=Nom|Number=Sing	4	nsubj	_	_
+4	არეგულირებს	რეგულირება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	ინფორმირებული	ინფორმირებული	ADJ	_	Case=Gen	6	amod	_	_
+6	თანხმობის	თანხმობა	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+7	ფორმას	ფორმა	NOUN	_	Case=Dat|Number=Sing	4	obj	_	_
+8	და	და	CCONJ	_	_	10	cc	_	_
+9	სამართლებრივ	სამართლებრივი	ADJ	_	Case=Dat	10	amod	_	_
+10	ძალას	ძალა	NOUN	_	Case=Dat|Number=Sing	7	conj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = LEG-020
+# genre = legal
+# text = სამართლებრივ დავაში ორივე მხარე ვალდებულია წარადგინოს ოფიციალური სამედიცინო დოკუმენტები და ექსპერტის დასკვნა.
+# syntax = automatic
+1	სამართლებრივ	სამართლებრივი	ADJ	_	Case=Dat	2	amod	_	_
+2	დავაში	დავა	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	5	obl	_	_
+3	ორივე	ორივე	DET	_	Case=Nom	4	det	_	_
+4	მხარე	მხარე	NOUN	_	Case=Nom|Number=Sing	5	nsubj	_	_
+5	ვალდებულია	ვალდებული	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+6	წარადგინოს	წარდგენა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	5	ccomp	_	_
+7	ოფიციალური	ოფიციალური	ADJ	_	Case=Nom	9	amod	_	_
+8	სამედიცინო	სამედიცინო	ADJ	_	Case=Nom	9	amod	_	_
+9	დოკუმენტები	დოკუმენტი	NOUN	_	Case=Nom|Number=Plur	6	obj	_	_
+10	და	და	CCONJ	_	_	12	cc	_	_
+11	ექსპერტის	ექსპერტი	NOUN	_	Case=Gen|Number=Sing	12	nmod	_	_
+12	დასკვნა	დასკვნა	NOUN	_	Case=Nom|Number=Sing	9	conj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = LEG-021
+# genre = legal
+# text = პაციენტმა მოაწერა ხელი წერილობით თანხმობას, სანამ ქირურგი დაიწყებდა ოპერაციას.
+# syntax = automatic
+1	პაციენტმა	პაციენტი	NOUN	_	Case=Erg|Number=Sing	2	nsubj	_	_
+2	მოაწერა	ხელმოწერა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	ხელი	ხელი	NOUN	_	Case=Nom|Number=Sing	2	compound:lvc	_	_
+4	წერილობით	წერილობითი	ADJ	_	Case=Dat	5	amod	_	_
+5	თანხმობას	თანხმობა	NOUN	_	Case=Dat|Number=Sing	2	iobj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	2	punct	_	_
+7	სანამ	სანამ	SCONJ	_	_	9	mark	_	_
+8	ქირურგი	ქირურგი	NOUN	_	Case=Nom|Number=Sing	9	nsubj	_	_
+9	დაიწყებდა	დაწყება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Conditional|Tense=Past	2	advcl	_	_
+10	ოპერაციას	ოპერაცია	NOUN	_	Case=Dat|Number=Sing	9	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = LEG-022
+# genre = legal
+# text = სამინისტრომ დაამტკიცა კლინიკური კვლევების ჩატარებისა და მონიტორინგის ახალი ეთიკური ნორმა.
+# syntax = automatic
+1	სამინისტრომ	სამინისტრო	NOUN	_	Case=Erg|Number=Sing	2	nsubj	_	_
+2	დაამტკიცა	დამტკიცება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	კლინიკური	კლინიკური	ADJ	_	Case=Gen	4	amod	_	_
+4	კვლევების	კვლევა	NOUN	_	Case=Gen|Number=Plur	5	nmod	_	_
+5	ჩატარებისა	ჩატარება	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+6	და	და	CCONJ	_	_	7	cc	_	_
+7	მონიტორინგის	მონიტორინგი	NOUN	_	Case=Gen|Number=Sing	5	conj	_	_
+8	ახალი	ახალი	ADJ	_	Case=Nom	10	amod	_	_
+9	ეთიკური	ეთიკური	ADJ	_	Case=Nom	10	amod	_	_
+10	ნორმა	ნორმა	NOUN	_	Case=Nom|Number=Sing	2	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = LEG-023
+# genre = legal
+# text = ბიოეთიკის კომისია აფასებს ექსპერიმენტული თერაპიის რისკსა და მოსალოდნელ სარგებელს.
+# syntax = automatic
+1	ბიოეთიკის	ბიოეთიკა	NOUN	_	Case=Gen|Number=Sing	2	nmod	_	_
+2	კომისია	კომისია	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+3	აფასებს	შეფასება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	ექსპერიმენტული	ექსპერიმენტული	ADJ	_	Case=Gen	5	amod	_	_
+5	თერაპიის	თერაპია	NOUN	_	Case=Gen|Number=Sing	6	nmod	_	_
+6	რისკსა	რისკი	NOUN	_	Case=Dat|Number=Sing	3	obj	_	_
+7	და	და	CCONJ	_	_	9	cc	_	_
+8	მოსალოდნელ	მოსალოდნელი	ADJ	_	Case=Dat	9	amod	_	_
+9	სარგებელს	სარგებელი	NOUN	_	Case=Dat|Number=Sing	6	conj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = LEG-024
+# genre = legal
+# text = აკრძალულია პაციენტის დისკრიმინაცია დაავადების, გენეტიკური მონაცემების ან სოციალური მდგომარეობის გამო.
+# syntax = automatic
+1	აკრძალულია	აკრძალული	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+2	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+3	დისკრიმინაცია	დისკრიმინაცია	NOUN	_	Case=Nom|Number=Sing	1	nsubj	_	_
+4	დაავადების	დაავადება	NOUN	_	Case=Gen|Number=Sing	1	obl	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	გენეტიკური	გენეტიკური	ADJ	_	Case=Gen	7	amod	_	_
+7	მონაცემების	მონაცემი	NOUN	_	Case=Gen|Number=Plur	4	conj	_	_
+8	ან	ან	CCONJ	_	_	10	cc	_	_
+9	სოციალური	სოციალური	ADJ	_	Case=Gen	10	amod	_	_
+10	მდგომარეობის	მდგომარეობა	NOUN	_	Case=Gen|Number=Sing	4	conj	_	_
+11	გამო	გამო	ADP	_	_	4	case	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = LEG-025
+# genre = legal
+# text = ყველა კლინიკურ კვლევაში მონაწილეობა არის ნებაყოფლობითი და უზრუნველყოფილია დაზღვევის გარანტიით.
+# syntax = automatic
+1	ყველა	ყველა	DET	_	Case=Dat|PronType=Tot	3	det	_	_
+2	კლინიკურ	კლინიკური	ADJ	_	Case=Dat	3	amod	_	_
+3	კვლევაში	კვლევა	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	4	nmod	_	_
+4	მონაწილეობა	მონაწილეობა	NOUN	_	Case=Nom|Number=Sing	6	nsubj	_	_
+5	არის	ყოფნა	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	6	cop	_	_
+6	ნებაყოფლობითი	ნებაყოფლობითი	ADJ	_	Case=Nom	0	root	_	_
+7	და	და	CCONJ	_	_	8	cc	_	_
+8	უზრუნველყოფილია	უზრუნველყოფილი	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Resultative|Tense=Pres	6	conj	_	_
+9	დაზღვევის	დაზღვევა	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+10	გარანტიით	გარანტია	NOUN	_	Case=Ins|Number=Sing	8	obl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = LEG-026
+# genre = legal
+# text = ექიმმა უნდა აუხსნას პაციენტს მკურნალობის მოსალოდნელი რისკები, გვერდითი მოვლენები და ალტერნატიული მეთოდები.
+# syntax = automatic
+1	ექიმმა	ექიმი	NOUN	_	Case=Erg|Number=Sing	3	nsubj	_	_
+2	უნდა	უნდა	AUX	_	_	3	aux	_	_
+3	აუხსნას	ახსნა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	0	root	_	_
+4	პაციენტს	პაციენტი	NOUN	_	Case=Dat|Number=Sing	3	iobj	_	_
+5	მკურნალობის	მკურნალობა	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+6	მოსალოდნელი	მოსალოდნელი	ADJ	_	Case=Nom	7	amod	_	_
+7	რისკები	რისკი	NOUN	_	Case=Nom|Number=Plur	3	obj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	10	punct	_	_
+9	გვერდითი	გვერდითი	ADJ	_	Case=Nom	10	amod	_	_
+10	მოვლენები	მოვლენა	NOUN	_	Case=Nom|Number=Plur	7	conj	_	_
+11	და	და	CCONJ	_	_	13	cc	_	_
+12	ალტერნატიული	ალტერნატიული	ADJ	_	Case=Nom	13	amod	_	_
+13	მეთოდები	მეთოდი	NOUN	_	Case=Nom|Number=Plur	7	conj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = LEG-027
+# genre = legal
+# text = სასამართლო ექსპერტმა მოამზადა დასკვნა, რომელმაც დაადასტურა მკურნალობის სტანდარტის დარღვევა.
+# syntax = automatic
+1	სასამართლო	სასამართლო	NOUN	_	Case=Nom|Number=Sing	2	compound	_	_
+2	ექსპერტმა	ექსპერტი	NOUN	_	Case=Erg|Number=Sing	3	nsubj	_	_
+3	მოამზადა	მომზადება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+4	დასკვნა	დასკვნა	NOUN	_	Case=Nom|Number=Sing	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	3	punct	_	_
+6	რომელმაც	რომელიც	PRON	_	Case=Erg|Number=Sing	7	nsubj	_	_
+7	დაადასტურა	დადასტურება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	4	acl:relcl	_	_
+8	მკურნალობის	მკურნალობა	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	სტანდარტის	სტანდარტი	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+10	დარღვევა	დარღვევა	NOUN	_	Case=Nom|Number=Sing	7	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = LEG-028
+# genre = legal
+# text = პაციენტის გარდაცვალების შემდეგაც სამედიცინო საიდუმლოება ინარჩუნებს სრულ იურიდიულ ძალას.
+# syntax = automatic
+1	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	2	nmod	_	_
+2	გარდაცვალების	გარდაცვალება	NOUN	_	Case=Gen|Number=Sing	6	obl	_	_
+3	შემდეგაც	შემდეგ	ADP	_	_	2	case	_	_
+4	სამედიცინო	სამედიცინო	ADJ	_	Case=Nom	5	amod	_	_
+5	საიდუმლოება	საიდუმლოება	NOUN	_	Case=Nom|Number=Sing	6	nsubj	_	_
+6	ინარჩუნებს	შენარჩუნება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+7	სრულ	სრული	ADJ	_	Case=Dat	9	amod	_	_
+8	იურიდიულ	იურიდიული	ADJ	_	Case=Dat	9	amod	_	_
+9	ძალას	ძალა	NOUN	_	Case=Dat|Number=Sing	6	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = LEG-029
+# genre = legal
+# text = კანონი კრძალავს არარეგისტრირებული პრეპარატის გამოყენებას სპეციალური ნებართვის გარეშე.
+# syntax = automatic
+1	კანონი	კანონი	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	კრძალავს	აკრძალვა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	არარეგისტრირებული	არარეგისტრირებული	ADJ	_	Case=Gen	4	amod	_	_
+4	პრეპარატის	პრეპარატი	NOUN	_	Case=Gen|Number=Sing	5	nmod	_	_
+5	გამოყენებას	გამოყენება	NOUN	_	Case=Dat|Number=Sing	2	obj	_	_
+6	სპეციალური	სპეციალური	ADJ	_	Case=Gen	7	amod	_	_
+7	ნებართვის	ნებართვა	NOUN	_	Case=Gen|Number=Sing	2	obl	_	_
+8	გარეშე	გარეშე	ADP	_	_	7	case	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = LEG-030
+# genre = legal
+# text = იურისტმა წარადგინა საჩივარი სასამართლოში პაციენტის პერსონალური მონაცემების უკანონო გამჟღავნების გამო.
+# syntax = automatic
+1	იურისტმა	იურისტი	NOUN	_	Case=Erg|Number=Sing	2	nsubj	_	_
+2	წარადგინა	წარდგენა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	საჩივარი	საჩივარი	NOUN	_	Case=Nom|Number=Sing	2	obj	_	_
+4	სასამართლოში	სასამართლო	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	2	obl	_	_
+5	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+6	პერსონალური	პერსონალური	ADJ	_	Case=Gen	7	amod	_	_
+7	მონაცემების	მონაცემი	NOUN	_	Case=Gen|Number=Plur	9	nmod	_	_
+8	უკანონო	უკანონო	ADJ	_	Case=Gen	9	amod	_	_
+9	გამჟღავნების	გამჟღავნება	NOUN	_	Case=Gen|Number=Sing	2	obl	_	_
+10	გამო	გამო	ADP	_	_	9	case	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = LEG-031
+# genre = legal
+# text = სამედიცინო ჩანაწერები ინახება კლინიკის არქივში კანონით განსაზღვრული წლების განმავლობაში.
+# syntax = automatic
+1	სამედიცინო	სამედიცინო	ADJ	_	Case=Nom	2	amod	_	_
+2	ჩანაწერები	ჩანაწერი	NOUN	_	Case=Nom|Number=Plur	3	nsubj	_	_
+3	ინახება	შენახვა	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	კლინიკის	კლინიკა	NOUN	_	Case=Gen|Number=Sing	5	nmod	_	_
+5	არქივში	არქივი	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	3	obl	_	_
+6	კანონით	კანონი	NOUN	_	Case=Ins|Number=Sing	3	obl	_	_
+7	განსაზღვრული	განსაზღვრული	ADJ	_	Case=Gen	8	amod	_	_
+8	წლების	წელი	NOUN	_	Case=Gen|Number=Plur	3	obl	_	_
+9	განმავლობაში	განმავლობაში	ADP	_	_	8	case	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = LEG-032
+# genre = legal
+# text = მოსამართლემ დააკმაყოფილა პაციენტის მოთხოვნა და დაავალდებულა საავადმყოფო გადაეხადა ჯარიმა.
+# syntax = automatic
+1	მოსამართლემ	მოსამართლე	NOUN	_	Case=Erg|Number=Sing	2	nsubj	_	_
+2	დააკმაყოფილა	დაკმაყოფილება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	4	nmod	_	_
+4	მოთხოვნა	მოთხოვნა	NOUN	_	Case=Nom|Number=Sing	2	obj	_	_
+5	და	და	CCONJ	_	_	6	cc	_	_
+6	დაავალდებულა	დავალდებულება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	2	conj	_	_
+7	საავადმყოფო	საავადმყოფო	NOUN	_	Case=Nom|Number=Sing	6	obj	_	_
+8	გადაეხადა	გადახდა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Pluperfect|Tense=Past	6	ccomp	_	_
+9	ჯარიმა	ჯარიმა	NOUN	_	Case=Nom|Number=Sing	8	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = LEG-033
+# genre = legal
+# text = ფარმაცევტული კომპანია ვალდებულია ოცდაოთხ საათში აცნობოს სააგენტოს ნებისმიერი მძიმე გვერდითი მოვლენის შესახებ.
+# syntax = automatic
+1	ფარმაცევტული	ფარმაცევტული	ADJ	_	Case=Nom	2	amod	_	_
+2	კომპანია	კომპანია	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+3	ვალდებულია	ვალდებული	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	ოცდაოთხ	ოცდაოთხი	NUM	_	Case=Dat	5	nummod	_	_
+5	საათში	საათი	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	6	obl	_	_
+6	აცნობოს	ცნობება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	3	ccomp	_	_
+7	სააგენტოს	სააგენტო	NOUN	_	Case=Dat|Number=Sing	6	iobj	_	_
+8	ნებისმიერი	ნებისმიერი	DET	_	Case=Gen	11	det	_	_
+9	მძიმე	მძიმე	ADJ	_	Case=Gen	11	amod	_	_
+10	გვერდითი	გვერდითი	ADJ	_	Case=Gen	11	amod	_	_
+11	მოვლენის	მოვლენა	NOUN	_	Case=Gen|Number=Sing	6	obl	_	_
+12	შესახებ	შესახებ	ADP	_	_	11	case	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = LEG-034
+# genre = legal
+# text = ექიმს ეკრძალება ექსპერიმენტული მედიკამენტის დანიშვნა, თუ არ არსებობს პაციენტის წერილობითი თანხმობა.
+# syntax = automatic
+1	ექიმს	ექიმი	NOUN	_	Case=Dat|Number=Sing	2	iobj	_	_
+2	ეკრძალება	აკრძალვა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	ექსპერიმენტული	ექსპერიმენტული	ADJ	_	Case=Gen	4	amod	_	_
+4	მედიკამენტის	მედიკამენტი	NOUN	_	Case=Gen|Number=Sing	5	nmod	_	_
+5	დანიშვნა	დანიშვნა	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	2	punct	_	_
+7	თუ	თუ	SCONJ	_	_	9	mark	_	_
+8	არ	არ	PART	_	Polarity=Neg	9	advmod:neg	_	_
+9	არსებობს	არსებობა	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	2	advcl	_	_
+10	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	12	nmod	_	_
+11	წერილობითი	წერილობითი	ADJ	_	Case=Nom	12	amod	_	_
+12	თანხმობა	თანხმობა	NOUN	_	Case=Nom|Number=Sing	9	nsubj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = LEG-035
+# genre = legal
+# text = სამედიცინო დაწესებულების ლიცენზია ჩერდება უსაფრთხოების სტანდარტების განმეორებითი დარღვევის შემთხვევაში.
+# syntax = automatic
+1	სამედიცინო	სამედიცინო	ADJ	_	Case=Gen	2	amod	_	_
+2	დაწესებულების	დაწესებულება	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+3	ლიცენზია	ლიცენზია	NOUN	_	Case=Nom|Number=Sing	4	nsubj	_	_
+4	ჩერდება	შეჩერება	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	უსაფრთხოების	უსაფრთხოება	NOUN	_	Case=Gen|Number=Sing	6	nmod	_	_
+6	სტანდარტების	სტანდარტი	NOUN	_	Case=Gen|Number=Plur	8	nmod	_	_
+7	განმეორებითი	განმეორებითი	ADJ	_	Case=Gen	8	amod	_	_
+8	დარღვევის	დარღვევა	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	შემთხვევაში	შემთხვევა	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	4	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = LEG-036
+# genre = legal
+# text = კოდექსის მეორე მუხლი ადგენს ჯარიმას კონფიდენციალური სამედიცინო ინფორმაციის გაჟონვისთვის.
+# syntax = automatic
+1	კოდექსის	კოდექსი	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+2	მეორე	მეორე	ADJ	_	Case=Nom|NumType=Ord	3	amod	_	_
+3	მუხლი	მუხლი	NOUN	_	Case=Nom|Number=Sing	4	nsubj	_	_
+4	ადგენს	დადგენა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	ჯარიმას	ჯარიმა	NOUN	_	Case=Dat|Number=Sing	4	obj	_	_
+6	კონფიდენციალური	კონფიდენციალური	ADJ	_	Case=Gen	8	amod	_	_
+7	სამედიცინო	სამედიცინო	ADJ	_	Case=Gen	8	amod	_	_
+8	ინფორმაციის	ინფორმაცია	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	გაჟონვისთვის	გაჟონვა	NOUN	_	Case=Gen|Number=Sing|Postposition=თვის	4	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = LEG-037
+# genre = legal
+# text = გენეტიკური ტესტირების შედეგების გადაცემა მესამე პირისთვის დაუშვებელია პაციენტის თანხმობის გარეშე.
+# syntax = automatic
+1	გენეტიკური	გენეტიკური	ADJ	_	Case=Gen	2	amod	_	_
+2	ტესტირების	ტესტირება	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+3	შედეგების	შედეგი	NOUN	_	Case=Gen|Number=Plur	4	nmod	_	_
+4	გადაცემა	გადაცემა	NOUN	_	Case=Nom|Number=Sing	7	nsubj	_	_
+5	მესამე	მესამე	ADJ	_	Case=Gen|NumType=Ord	6	amod	_	_
+6	პირისთვის	პირი	NOUN	_	Case=Gen|Number=Sing|Postposition=თვის	7	obl	_	_
+7	დაუშვებელია	დაუშვებელი	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+8	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	თანხმობის	თანხმობა	NOUN	_	Case=Gen|Number=Sing	7	obl	_	_
+10	გარეშე	გარეშე	ADP	_	_	9	case	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = LEG-038
+# genre = legal
+# text = არსებობს სპეციალური კანონიერი წესი, რომელიც არეგულირებს ორგანოს დონაციას და ტრანსპლანტაციას.
+# syntax = automatic
+1	არსებობს	არსებობა	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+2	სპეციალური	სპეციალური	ADJ	_	Case=Nom	4	amod	_	_
+3	კანონიერი	კანონიერი	ADJ	_	Case=Nom	4	amod	_	_
+4	წესი	წესი	NOUN	_	Case=Nom|Number=Sing	1	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	1	punct	_	_
+6	რომელიც	რომელიც	PRON	_	Case=Nom|Number=Sing	7	nsubj	_	_
+7	არეგულირებს	რეგულირება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	4	acl:relcl	_	_
+8	ორგანოს	ორგანო	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	დონაციას	დონაცია	NOUN	_	Case=Dat|Number=Sing	7	obj	_	_
+10	და	და	CCONJ	_	_	11	cc	_	_
+11	ტრანსპლანტაციას	ტრანსპლანტაცია	NOUN	_	Case=Dat|Number=Sing	9	conj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = LEG-039
+# genre = legal
+# text = თუ პაციენტი უარს ამბობს ოპერაციაზე, მაშინ ექიმმა უნდა დააფიქსიროს უარი სამედიცინო დოკუმენტში.
+# syntax = automatic
+1	თუ	თუ	SCONJ	_	_	4	mark	_	_
+2	პაციენტი	პაციენტი	NOUN	_	Case=Nom|Number=Sing	4	nsubj	_	_
+3	უარს	უარი	NOUN	_	Case=Dat|Number=Sing	4	compound:lvc	_	_
+4	ამბობს	თქმა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	10	advcl	_	_
+5	ოპერაციაზე	ოპერაცია	NOUN	_	Case=Dat|Number=Sing|Postposition=ზე	4	obl	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	_	_
+7	მაშინ	მაშინ	ADV	_	_	10	advmod	_	_
+8	ექიმმა	ექიმი	NOUN	_	Case=Erg|Number=Sing	10	nsubj	_	_
+9	უნდა	უნდა	AUX	_	_	10	aux	_	_
+10	დააფიქსიროს	დაფიქსირება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	0	root	_	_
+11	უარი	უარი	NOUN	_	Case=Nom|Number=Sing	10	obj	_	_
+12	სამედიცინო	სამედიცინო	ADJ	_	Case=Dat	13	amod	_	_
+13	დოკუმენტში	დოკუმენტი	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	10	obl	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	10	punct	_	_
+
+# sent_id = LEG-040
+# genre = legal
+# text = კლინიკური კვლევის შეწყვეტის შემდეგ პაციენტს აქვს უფლება გააგრძელოს სტანდარტული მკურნალობა.
+# syntax = automatic
+1	კლინიკური	კლინიკური	ADJ	_	Case=Gen	2	amod	_	_
+2	კვლევის	კვლევა	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+3	შეწყვეტის	შეწყვეტა	NOUN	_	Case=Gen|Number=Sing	6	obl	_	_
+4	შემდეგ	შემდეგ	ADP	_	_	3	case	_	_
+5	პაციენტს	პაციენტი	NOUN	_	Case=Dat|Number=Sing	6	nsubj	_	_
+6	აქვს	ქონა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+7	უფლება	უფლება	NOUN	_	Case=Nom|Number=Sing	6	compound:lvc	_	_
+8	გააგრძელოს	გაგრძელება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	6	ccomp	_	_
+9	სტანდარტული	სტანდარტული	ADJ	_	Case=Nom	10	amod	_	_
+10	მკურნალობა	მკურნალობა	NOUN	_	Case=Nom|Number=Sing	8	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = LEG-041
+# genre = legal
+# text = საჯარო დაწესებულება უზრუნველყოფს პაციენტების უფლებების დაცვას და საჩივრების დროულ განხილვას.
+# syntax = automatic
+1	საჯარო	საჯარო	ADJ	_	Case=Nom	2	amod	_	_
+2	დაწესებულება	დაწესებულება	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+3	უზრუნველყოფს	უზრუნველყოფა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	პაციენტების	პაციენტი	NOUN	_	Case=Gen|Number=Plur	5	nmod	_	_
+5	უფლებების	უფლება	NOUN	_	Case=Gen|Number=Plur	6	nmod	_	_
+6	დაცვას	დაცვა	NOUN	_	Case=Dat|Number=Sing	3	obj	_	_
+7	და	და	CCONJ	_	_	10	cc	_	_
+8	საჩივრების	საჩივარი	NOUN	_	Case=Gen|Number=Plur	10	nmod	_	_
+9	დროულ	დროული	ADJ	_	Case=Dat	10	amod	_	_
+10	განხილვას	განხილვა	NOUN	_	Case=Dat|Number=Sing	6	conj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = LEG-042
+# genre = legal
+# text = პროტოკოლი დაამტკიცა ეთიკის კომიტეტმა სრული ბიოეთიკური შეფასების შემდეგ.
+# syntax = automatic
+1	პროტოკოლი	პროტოკოლი	NOUN	_	Case=Nom|Number=Sing	2	obj	_	_
+2	დაამტკიცა	დამტკიცება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	_
+3	ეთიკის	ეთიკა	NOUN	_	Case=Gen|Number=Sing	4	nmod	_	_
+4	კომიტეტმა	კომიტეტი	NOUN	_	Case=Erg|Number=Sing	2	nsubj	_	_
+5	სრული	სრული	ADJ	_	Case=Gen	7	amod	_	_
+6	ბიოეთიკური	ბიოეთიკური	ADJ	_	Case=Gen	7	amod	_	_
+7	შეფასების	შეფასება	NOUN	_	Case=Gen|Number=Sing	2	obl	_	_
+8	შემდეგ	შემდეგ	ADP	_	_	7	case	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = LEG-043
+# genre = legal
+# text = ყველა სამედიცინო ექსპერტს ევალება ობიექტური და დამოუკიდებელი დასკვნის მომზადება.
+# syntax = automatic
+1	ყველა	ყველა	DET	_	Case=Dat|PronType=Tot	3	det	_	_
+2	სამედიცინო	სამედიცინო	ADJ	_	Case=Dat	3	amod	_	_
+3	ექსპერტს	ექსპერტი	NOUN	_	Case=Dat|Number=Sing	4	iobj	_	_
+4	ევალება	დავალება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	ობიექტური	ობიექტური	ADJ	_	Case=Gen	8	amod	_	_
+6	და	და	CCONJ	_	_	7	cc	_	_
+7	დამოუკიდებელი	დამოუკიდებელი	ADJ	_	Case=Gen	8	amod	_	_
+8	დასკვნის	დასკვნა	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	მომზადება	მომზადება	NOUN	_	Case=Nom|Number=Sing	4	nsubj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = LEG-044
+# genre = legal
+# text = კანონი ავალდებულებს კლინიკებს გამოიყენონ დაცული სისტემა ელექტრონული ჩანაწერების შესანახად.
+# syntax = automatic
+1	კანონი	კანონი	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	ავალდებულებს	დავალდებულება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	კლინიკებს	კლინიკა	NOUN	_	Case=Dat|Number=Plur	2	obj	_	_
+4	გამოიყენონ	გამოყენება	VERB	_	Number=Plur|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	2	ccomp	_	_
+5	დაცული	დაცული	ADJ	_	Case=Nom	6	amod	_	_
+6	სისტემა	სისტემა	NOUN	_	Case=Nom|Number=Sing	4	obj	_	_
+7	ელექტრონული	ელექტრონული	ADJ	_	Case=Gen	8	amod	_	_
+8	ჩანაწერების	ჩანაწერი	NOUN	_	Case=Gen|Number=Plur	9	nmod	_	_
+9	შესანახად	შესანახი	ADV	_	_	4	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = LEG-045
+# genre = legal
+# text = სამართლებრივი პასუხისმგებლობა დგება იმ შემთხვევაში, როდესაც დადასტურებულია ექიმის დაუდევრობა და მიყენებული ზიანი.
+# syntax = automatic
+1	სამართლებრივი	სამართლებრივი	ADJ	_	Case=Nom	2	amod	_	_
+2	პასუხისმგებლობა	პასუხისმგებლობა	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+3	დგება	დადგომა	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	იმ	ის	DET	_	Case=Dat	5	det	_	_
+5	შემთხვევაში	შემთხვევა	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	3	obl	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	3	punct	_	_
+7	როდესაც	როდესაც	SCONJ	_	_	8	mark	_	_
+8	დადასტურებულია	დადასტურებული	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Resultative|Tense=Pres	3	advcl	_	_
+9	ექიმის	ექიმი	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+10	დაუდევრობა	დაუდევრობა	NOUN	_	Case=Nom|Number=Sing	8	nsubj	_	_
+11	და	და	CCONJ	_	_	13	cc	_	_
+12	მიყენებული	მიყენებული	ADJ	_	Case=Nom	13	amod	_	_
+13	ზიანი	ზიანი	NOUN	_	Case=Nom|Number=Sing	10	conj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = DLG-001
+# genre = dialogue
+# text = ექიმო, რა გვერდითი მოვლენები შეიძლება გამოიწვიოს ამ ახალმა პრეპარატმა?
+# syntax = automatic
+1	ექიმო	ექიმი	NOUN	_	Case=Voc|Number=Sing	7	vocative	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	7	punct	_	_
+3	რა	რა	DET	_	PronType=Int	5	det	_	_
+4	გვერდითი	გვერდითი	ADJ	_	Case=Nom	5	amod	_	_
+5	მოვლენები	მოვლენა	NOUN	_	Case=Nom|Number=Plur	7	obj	_	_
+6	შეიძლება	შეძლება	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	7	aux	_	_
+7	გამოიწვიოს	გამოწვევა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	0	root	_	_
+8	ამ	ეს	DET	_	Case=Erg	10	det	_	_
+9	ახალმა	ახალი	ADJ	_	Case=Erg	10	amod	_	_
+10	პრეპარატმა	პრეპარატი	NOUN	_	Case=Erg|Number=Sing	7	nsubj	_	SpaceAfter=No
+11	?	?	PUNCT	_	_	7	punct	_	_
+
+# sent_id = DLG-002
+# genre = dialogue
+# text = მე გაწვდით სრულ ინფორმაციას: პრეპარატმა შეიძლება გამოიწვიოს მსუბუქი ალერგია ან თავის ტკივილი.
+# syntax = automatic
+1	მე	მე	PRON	_	Number=Sing|Person=1	2	nsubj	_	_
+2	გაწვდით	მიწოდება	VERB	_	Number=Sing|Number[obj]=Plur|Person=1|Person[obj]=2|Screeve=Present|Tense=Pres	0	root	_	_
+3	სრულ	სრული	ADJ	_	Case=Dat	4	amod	_	_
+4	ინფორმაციას	ინფორმაცია	NOUN	_	Case=Dat|Number=Sing	2	obj	_	SpaceAfter=No
+5	:	:	PUNCT	_	_	2	punct	_	_
+6	პრეპარატმა	პრეპარატი	NOUN	_	Case=Erg|Number=Sing	8	nsubj	_	_
+7	შეიძლება	შეძლება	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	8	aux	_	_
+8	გამოიწვიოს	გამოწვევა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	2	parataxis	_	_
+9	მსუბუქი	მსუბუქი	ADJ	_	Case=Nom	10	amod	_	_
+10	ალერგია	ალერგია	NOUN	_	Case=Nom|Number=Sing	8	obj	_	_
+11	ან	ან	CCONJ	_	_	13	cc	_	_
+12	თავის	თავი	NOUN	_	Case=Gen|Number=Sing	13	nmod	_	_
+13	ტკივილი	ტკივილი	NOUN	_	Case=Nom|Number=Sing	10	conj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = DLG-003
+# genre = dialogue
+# text = შემიძლია თუ არა მივიღო სხვა ექიმის მეორე აზრი, სანამ ოპერაციაზე თანხმობას მოვაწერ ხელს?
+# syntax = automatic
+1	შემიძლია	შეძლება	VERB	_	Number=Sing|Person=1|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+2	თუ	თუ	SCONJ	_	_	1	dep	_	_
+3	არა	არა	PART	_	Polarity=Neg	1	dep	_	_
+4	მივიღო	მიღება	VERB	_	Number=Sing|Person=1|Person[obj]=3|Screeve=Optative|Tense=Pres	1	ccomp	_	_
+5	სხვა	სხვა	DET	_	Case=Gen	6	det	_	_
+6	ექიმის	ექიმი	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+7	მეორე	მეორე	ADJ	_	Case=Nom|NumType=Ord	8	amod	_	_
+8	აზრი	აზრი	NOUN	_	Case=Nom|Number=Sing	4	obj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	1	punct	_	_
+10	სანამ	სანამ	SCONJ	_	_	13	mark	_	_
+11	ოპერაციაზე	ოპერაცია	NOUN	_	Case=Dat|Number=Sing|Postposition=ზე	13	obl	_	_
+12	თანხმობას	თანხმობა	NOUN	_	Case=Dat|Number=Sing	13	obj	_	_
+13	მოვაწერ	ხელმოწერა	VERB	_	Number=Sing|Person=1|Person[obj]=3|Screeve=Future|Tense=Fut	4	advcl	_	_
+14	ხელს	ხელი	NOUN	_	Case=Dat|Number=Sing	13	compound:lvc	_	SpaceAfter=No
+15	?	?	PUNCT	_	_	1	punct	_	_
+
+# sent_id = DLG-004
+# genre = dialogue
+# text = დიახ, თქვენ გაქვთ სრული კანონიერი უფლება მოითხოვოთ დამოუკიდებელი ექიმის მეორე აზრი.
+# syntax = automatic
+1	დიახ	დიახ	PART	_	_	4	dep	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	4	punct	_	_
+3	თქვენ	თქვენ	PRON	_	Number=Plur|Person=2	4	nsubj	_	_
+4	გაქვთ	ქონა	VERB	_	Number=Plur|Person=2|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	სრული	სრული	ADJ	_	Case=Nom	4	dep	_	_
+6	კანონიერი	კანონიერი	ADJ	_	Case=Nom	4	dep	_	_
+7	უფლება	უფლება	NOUN	_	Case=Nom|Number=Sing	4	compound:lvc	_	_
+8	მოითხოვოთ	მოთხოვნა	VERB	_	Number=Plur|Person=2|Person[obj]=3|Screeve=Optative|Tense=Pres	4	ccomp	_	_
+9	დამოუკიდებელი	დამოუკიდებელი	ADJ	_	Case=Gen	10	amod	_	_
+10	ექიმის	ექიმი	NOUN	_	Case=Gen|Number=Sing	12	nmod	_	_
+11	მეორე	მეორე	ADJ	_	Case=Nom|NumType=Ord	12	amod	_	_
+12	აზრი	აზრი	NOUN	_	Case=Nom|Number=Sing	8	obj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = DLG-005
+# genre = dialogue
+# text = ბატონო იურისტო, კლინიკამ ჩემი დიაგნოზი მესამე პირს ჩემი ნებართვის გარეშე გაუმჟღავნა.
+# syntax = automatic
+1	ბატონო	ბატონი	NOUN	_	Case=Voc|Number=Sing	12	vocative	_	_
+2	იურისტო	იურისტი	NOUN	_	Case=Voc|Number=Sing	12	vocative	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	12	punct	_	_
+4	კლინიკამ	კლინიკა	NOUN	_	Case=Erg|Number=Sing	12	nsubj	_	_
+5	ჩემი	ჩემი	DET	_	Case=Nom|Person=1	6	det	_	_
+6	დიაგნოზი	დიაგნოზი	NOUN	_	Case=Nom|Number=Sing	12	obj	_	_
+7	მესამე	მესამე	ADJ	_	Case=Dat|NumType=Ord	8	amod	_	_
+8	პირს	პირი	NOUN	_	Case=Dat|Number=Sing	12	iobj	_	_
+9	ჩემი	ჩემი	DET	_	Case=Gen|Person=1	10	det	_	_
+10	ნებართვის	ნებართვა	NOUN	_	Case=Gen|Number=Sing	12	obl	_	_
+11	გარეშე	გარეშე	ADP	_	_	10	case	_	_
+12	გაუმჟღავნა	გამჟღავნება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Aorist|Tense=Past	0	root	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	12	punct	_	_
+
+# sent_id = DLG-006
+# genre = dialogue
+# text = ეს არის სამედიცინო საიდუმლოების უხეში დარღვევა და ჩვენ მოვამზადებთ საჩივარს სასამართლოში.
+# syntax = automatic
+1	ეს	ეს	PRON	_	Case=Nom	2	nsubj	_	_
+2	არის	ყოფნა	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	სამედიცინო	სამედიცინო	ADJ	_	Case=Gen	4	amod	_	_
+4	საიდუმლოების	საიდუმლოება	NOUN	_	Case=Gen|Number=Sing	6	nmod	_	_
+5	უხეში	უხეში	ADJ	_	Case=Nom	6	amod	_	_
+6	დარღვევა	დარღვევა	NOUN	_	Case=Nom|Number=Sing	2	xcomp	_	_
+7	და	და	CCONJ	_	_	9	cc	_	_
+8	ჩვენ	ჩვენ	PRON	_	Number=Plur|Person=1	9	nsubj	_	_
+9	მოვამზადებთ	მომზადება	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Future|Tense=Fut	2	conj	_	_
+10	საჩივარს	საჩივარი	NOUN	_	Case=Dat|Number=Sing	9	obj	_	_
+11	სასამართლოში	სასამართლო	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	9	obl	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = DLG-007
+# genre = dialogue
+# text = მე ვმკურნალობ კარდიოლოგიურ კლინიკაში, მაგრამ წამლის მიღების შემდეგ წნევა მაინც მაღალია.
+# syntax = automatic
+1	მე	მე	PRON	_	Number=Sing|Person=1	2	nsubj	_	_
+2	ვმკურნალობ	მკურნალობა	VERB	_	Number=Sing|Person=1|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	კარდიოლოგიურ	კარდიოლოგიური	ADJ	_	Case=Dat	4	amod	_	_
+4	კლინიკაში	კლინიკა	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	2	obl	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	მაგრამ	მაგრამ	CCONJ	_	_	12	cc	_	_
+7	წამლის	წამალი	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+8	მიღების	მიღება	NOUN	_	Case=Gen|Number=Sing	12	obl	_	_
+9	შემდეგ	შემდეგ	ADP	_	_	8	case	_	_
+10	წნევა	წნევა	NOUN	_	Case=Nom|Number=Sing	12	nsubj	_	_
+11	მაინც	მაინც	ADV	_	_	12	advmod	_	_
+12	მაღალია	მაღალი	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	2	conj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = DLG-008
+# genre = dialogue
+# text = გირჩევთ გავაკეთოთ სისხლის დამატებითი ანალიზი და შევცვალოთ მედიკამენტის დოზა.
+# syntax = automatic
+1	გირჩევთ	რჩევა	VERB	_	Number=Sing|Number[obj]=Plur|Person=1|Person[obj]=2|Screeve=Present|Tense=Pres	0	root	_	_
+2	გავაკეთოთ	გაკეთება	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Optative|Tense=Pres	1	ccomp	_	_
+3	სისხლის	სისხლი	NOUN	_	Case=Gen|Number=Sing	5	nmod	_	_
+4	დამატებითი	დამატებითი	ADJ	_	Case=Nom	5	amod	_	_
+5	ანალიზი	ანალიზი	NOUN	_	Case=Nom|Number=Sing	2	obj	_	_
+6	და	და	CCONJ	_	_	7	cc	_	_
+7	შევცვალოთ	შეცვლა	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Optative|Tense=Pres	2	conj	_	_
+8	მედიკამენტის	მედიკამენტი	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	დოზა	დოზა	NOUN	_	Case=Nom|Number=Sing	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = DLG-009
+# genre = dialogue
+# text = ექიმო, აუცილებელია თუ არა წერილობითი თანხმობის ხელმოწერა კლინიკურ კვლევაში მონაწილეობისთვის?
+# syntax = automatic
+1	ექიმო	ექიმი	NOUN	_	Case=Voc|Number=Sing	3	vocative	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	აუცილებელია	აუცილებელი	ADJ	_	Case=Nom|Copula=Pres|Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	თუ	თუ	SCONJ	_	_	3	dep	_	_
+5	არა	არა	PART	_	Polarity=Neg	3	dep	_	_
+6	წერილობითი	წერილობითი	ADJ	_	Case=Gen	7	amod	_	_
+7	თანხმობის	თანხმობა	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+8	ხელმოწერა	ხელმოწერა	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+9	კლინიკურ	კლინიკური	ADJ	_	Case=Dat	10	amod	_	_
+10	კვლევაში	კვლევა	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	11	nmod	_	_
+11	მონაწილეობისთვის	მონაწილეობა	NOUN	_	Case=Gen|Number=Sing|Postposition=თვის	3	obl	_	SpaceAfter=No
+12	?	?	PUNCT	_	_	3	punct	_	_
+
+# sent_id = DLG-010
+# genre = dialogue
+# text = დიახ, კანონის მიხედვით ჩვენ ვერ დავიწყებთ კვლევას თქვენი ინფორმირებული თანხმობის გარეშე.
+# syntax = automatic
+1	დიახ	დიახ	PART	_	_	7	dep	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	7	punct	_	_
+3	კანონის	კანონი	NOUN	_	Case=Gen|Number=Sing	7	obl	_	_
+4	მიხედვით	მიხედვით	ADP	_	_	3	case	_	_
+5	ჩვენ	ჩვენ	PRON	_	Number=Plur|Person=1	7	nsubj	_	_
+6	ვერ	ვერ	PART	_	Polarity=Neg	7	advmod:neg	_	_
+7	დავიწყებთ	დაწყება	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Future|Tense=Fut	0	root	_	_
+8	კვლევას	კვლევა	NOUN	_	Case=Dat|Number=Sing	7	obj	_	_
+9	თქვენი	თქვენი	DET	_	Case=Gen|Person=2	11	det	_	_
+10	ინფორმირებული	ინფორმირებული	ADJ	_	Case=Gen	11	amod	_	_
+11	თანხმობის	თანხმობა	NOUN	_	Case=Gen|Number=Sing	7	obl	_	_
+12	გარეშე	გარეშე	ADP	_	_	11	case	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = DLG-011
+# genre = dialogue
+# text = თუ კვლევის დროს თავი ცუდად ვიგრძენი, შემიძლია დაუყოვნებლივ დავტოვო პროგრამა?
+# syntax = automatic
+1	თუ	თუ	SCONJ	_	_	6	mark	_	_
+2	კვლევის	კვლევა	NOUN	_	Case=Gen|Number=Sing	6	obl	_	_
+3	დროს	დროს	ADP	_	_	2	case	_	_
+4	თავი	თავი	NOUN	_	Case=Nom|Number=Sing	6	obj	_	_
+5	ცუდად	ცუდად	ADV	_	_	6	advmod	_	_
+6	ვიგრძენი	გრძნობა	VERB	_	Number=Sing|Person=1|Person[obj]=3|Screeve=Aorist|Tense=Past	8	advcl	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	შემიძლია	შეძლება	VERB	_	Number=Sing|Person=1|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+9	დაუყოვნებლივ	დაუყოვნებლივ	ADV	_	_	10	advmod	_	_
+10	დავტოვო	დატოვება	VERB	_	Number=Sing|Person=1|Person[obj]=3|Screeve=Optative|Tense=Pres	8	ccomp	_	_
+11	პროგრამა	პროგრამა	NOUN	_	Case=Nom|Number=Sing	10	obj	_	SpaceAfter=No
+12	?	?	PUNCT	_	_	8	punct	_	_
+
+# sent_id = DLG-012
+# genre = dialogue
+# text = რა თქმა უნდა, თქვენ შეგიძლიათ ნებისმიერ დროს შეწყვიტოთ მონაწილეობა ყოველგვარი ჯარიმის გარეშე.
+# syntax = automatic
+1	რა	რა	PRON	_	PronType=Int	6	dep	_	_
+2	თქმა	თქმა	NOUN	_	Case=Nom|Number=Sing	6	dep	_	_
+3	უნდა	უნდა	AUX	_	_	6	dep	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	6	punct	_	_
+5	თქვენ	თქვენ	PRON	_	Number=Plur|Person=2	6	nsubj	_	_
+6	შეგიძლიათ	შეძლება	VERB	_	Number=Plur|Person=2|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+7	ნებისმიერ	ნებისმიერი	DET	_	Case=Dat	8	det	_	_
+8	დროს	დრო	NOUN	_	Case=Dat|Number=Sing	9	obl	_	_
+9	შეწყვიტოთ	შეწყვეტა	VERB	_	Number=Plur|Person=2|Person[obj]=3|Screeve=Optative|Tense=Pres	6	ccomp	_	_
+10	მონაწილეობა	მონაწილეობა	NOUN	_	Case=Nom|Number=Sing	9	obj	_	_
+11	ყოველგვარი	ყოველგვარი	DET	_	Case=Gen	12	det	_	_
+12	ჯარიმის	ჯარიმა	NOUN	_	Case=Gen|Number=Sing	9	obl	_	_
+13	გარეშე	გარეშე	ADP	_	_	12	case	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = DLG-013
+# genre = dialogue
+# text = იურისტო, საავადმყოფო უარს ამბობს ჩემი სამედიცინო ჩანაწერების ასლის გადმოცემაზე.
+# syntax = automatic
+1	იურისტო	იურისტი	NOUN	_	Case=Voc|Number=Sing	5	vocative	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	5	punct	_	_
+3	საავადმყოფო	საავადმყოფო	NOUN	_	Case=Nom|Number=Sing	5	nsubj	_	_
+4	უარს	უარი	NOUN	_	Case=Dat|Number=Sing	5	compound:lvc	_	_
+5	ამბობს	თქმა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+6	ჩემი	ჩემი	DET	_	Case=Gen|Person=1	8	det	_	_
+7	სამედიცინო	სამედიცინო	ADJ	_	Case=Gen	8	amod	_	_
+8	ჩანაწერების	ჩანაწერი	NOUN	_	Case=Gen|Number=Plur	9	nmod	_	_
+9	ასლის	ასლი	NOUN	_	Case=Gen|Number=Sing	10	nmod	_	_
+10	გადმოცემაზე	გადმოცემა	NOUN	_	Case=Dat|Number=Sing|Postposition=ზე	5	obl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = DLG-014
+# genre = dialogue
+# text = კლინიკას არ აქვს ამის უფლება; ჩვენ წერილობით მოვითხოვთ სრულ დოკუმენტაციას კანონის საფუძველზე.
+# syntax = automatic
+1	კლინიკას	კლინიკა	NOUN	_	Case=Dat|Number=Sing	3	nsubj	_	_
+2	არ	არ	PART	_	Polarity=Neg	3	advmod:neg	_	_
+3	აქვს	ქონა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	ამის	ეს	PRON	_	Case=Gen	3	obl	_	_
+5	უფლება	უფლება	NOUN	_	Case=Nom|Number=Sing	3	compound:lvc	_	SpaceAfter=No
+6	;	;	PUNCT	_	_	3	punct	_	_
+7	ჩვენ	ჩვენ	PRON	_	Number=Plur|Person=1	9	nsubj	_	_
+8	წერილობით	წერილობით	ADV	_	_	9	advmod	_	_
+9	მოვითხოვთ	მოთხოვნა	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Present|Tense=Pres	3	parataxis	_	_
+10	სრულ	სრული	ADJ	_	Case=Dat	11	amod	_	_
+11	დოკუმენტაციას	დოკუმენტაცია	NOUN	_	Case=Dat|Number=Sing	9	obj	_	_
+12	კანონის	კანონი	NOUN	_	Case=Gen|Number=Sing	9	obl	_	_
+13	საფუძველზე	საფუძველზე	ADP	_	_	12	case	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = DLG-015
+# genre = dialogue
+# text = პაციენტს სჭირდება გადაუდებელი ოპერაცია, მაგრამ მისი მეურვე ახლა კლინიკაში არ იმყოფება.
+# syntax = automatic
+1	პაციენტს	პაციენტი	NOUN	_	Case=Dat|Number=Sing	2	nsubj	_	_
+2	სჭირდება	დაჭირვება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	გადაუდებელი	გადაუდებელი	ADJ	_	Case=Nom	4	amod	_	_
+4	ოპერაცია	ოპერაცია	NOUN	_	Case=Nom|Number=Sing	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	მაგრამ	მაგრამ	CCONJ	_	_	12	cc	_	_
+7	მისი	მისი	DET	_	Case=Nom|Person=3	8	det	_	_
+8	მეურვე	მეურვე	NOUN	_	Case=Nom|Number=Sing	12	nsubj	_	_
+9	ახლა	ახლა	ADV	_	_	12	advmod	_	_
+10	კლინიკაში	კლინიკა	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	12	obl	_	_
+11	არ	არ	PART	_	Polarity=Neg	12	advmod:neg	_	_
+12	იმყოფება	ყოფნა	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	2	conj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = DLG-016
+# genre = dialogue
+# text = თუ პაციენტის სიცოცხლეს საფრთხე ემუქრება, ექიმს აქვს უფლება ჩაატაროს გადაუდებელი ჩარევა.
+# syntax = automatic
+1	თუ	თუ	SCONJ	_	_	5	mark	_	_
+2	პაციენტის	პაციენტი	NOUN	_	Case=Gen|Number=Sing	3	nmod	_	_
+3	სიცოცხლეს	სიცოცხლე	NOUN	_	Case=Dat|Number=Sing	5	iobj	_	_
+4	საფრთხე	საფრთხე	NOUN	_	Case=Nom|Number=Sing	5	nsubj	_	_
+5	ემუქრება	დამუქრება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	8	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	ექიმს	ექიმი	NOUN	_	Case=Dat|Number=Sing	8	nsubj	_	_
+8	აქვს	ქონა	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+9	უფლება	უფლება	NOUN	_	Case=Nom|Number=Sing	8	compound:lvc	_	_
+10	ჩაატაროს	ჩატარება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Optative|Tense=Pres	8	ccomp	_	_
+11	გადაუდებელი	გადაუდებელი	ADJ	_	Case=Nom	12	amod	_	_
+12	ჩარევა	ჩარევა	NOUN	_	Case=Nom|Number=Sing	10	obj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	8	punct	_	_
+
+# sent_id = DLG-017
+# genre = dialogue
+# text = ექიმო, არსებობს თუ არა ალტერნატიული თერაპია ქირურგიული ოპერაციის ნაცვლად?
+# syntax = automatic
+1	ექიმო	ექიმი	NOUN	_	Case=Voc|Number=Sing	3	vocative	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	არსებობს	არსებობა	VERB	_	Number=Sing|Person=3|Screeve=Present|Tense=Pres	0	root	_	_
+4	თუ	თუ	SCONJ	_	_	3	dep	_	_
+5	არა	არა	PART	_	Polarity=Neg	3	dep	_	_
+6	ალტერნატიული	ალტერნატიული	ADJ	_	Case=Nom	7	amod	_	_
+7	თერაპია	თერაპია	NOUN	_	Case=Nom|Number=Sing	3	nsubj	_	_
+8	ქირურგიული	ქირურგიული	ADJ	_	Case=Gen	9	amod	_	_
+9	ოპერაციის	ოპერაცია	NOUN	_	Case=Gen|Number=Sing	3	obl	_	_
+10	ნაცვლად	ნაცვლად	ADP	_	_	9	case	_	SpaceAfter=No
+11	?	?	PUNCT	_	_	3	punct	_	_
+
+# sent_id = DLG-018
+# genre = dialogue
+# text = ჩვენ შეგვიძლია ვცადოთ მედიკამენტური მკურნალობა, თუმცა ეფექტურობა იქნება უფრო დაბალი.
+# syntax = automatic
+1	ჩვენ	ჩვენ	PRON	_	Number=Plur|Person=1	2	nsubj	_	_
+2	შეგვიძლია	შეძლება	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	ვცადოთ	ცდა	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Optative|Tense=Pres	2	ccomp	_	_
+4	მედიკამენტური	მედიკამენტური	ADJ	_	Case=Nom	5	amod	_	_
+5	მკურნალობა	მკურნალობა	NOUN	_	Case=Nom|Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	2	punct	_	_
+7	თუმცა	თუმცა	CCONJ	_	_	11	cc	_	_
+8	ეფექტურობა	ეფექტურობა	NOUN	_	Case=Nom|Number=Sing	11	nsubj	_	_
+9	იქნება	ყოფნა	VERB	_	Number=Sing|Person=3|Screeve=Future|Tense=Fut	11	cop	_	_
+10	უფრო	უფრო	ADV	_	_	11	advmod	_	_
+11	დაბალი	დაბალი	ADJ	_	Case=Nom	2	conj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = DLG-019
+# genre = dialogue
+# text = როდის იქნება მზად ბიოფსიისა და გენეტიკური ტესტის ლაბორატორიული შედეგები?
+# syntax = automatic
+1	როდის	როდის	ADV	_	PronType=Int	2	advmod	_	_
+2	იქნება	ყოფნა	VERB	_	Number=Sing|Person=3|Screeve=Future|Tense=Fut	0	root	_	_
+3	მზად	მზად	ADV	_	_	2	advmod	_	_
+4	ბიოფსიისა	ბიოფსია	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+5	და	და	CCONJ	_	_	7	cc	_	_
+6	გენეტიკური	გენეტიკური	ADJ	_	Case=Gen	7	amod	_	_
+7	ტესტის	ტესტი	NOUN	_	Case=Gen|Number=Sing	4	conj	_	_
+8	ლაბორატორიული	ლაბორატორიული	ADJ	_	Case=Nom	9	amod	_	_
+9	შედეგები	შედეგი	NOUN	_	Case=Nom|Number=Plur	2	nsubj	_	SpaceAfter=No
+10	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = DLG-020
+# genre = dialogue
+# text = ლაბორატორია მოგვაწვდის საბოლოო დასკვნას ხუთ სამუშაო დღეში და დაგიკავშირდებით.
+# syntax = automatic
+1	ლაბორატორია	ლაბორატორია	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+2	მოგვაწვდის	მიწოდება	VERB	_	Number=Sing|Number[obj]=Plur|Person=3|Person[obj]=1|Screeve=Future|Tense=Fut	0	root	_	_
+3	საბოლოო	საბოლოო	ADJ	_	Case=Dat	4	amod	_	_
+4	დასკვნას	დასკვნა	NOUN	_	Case=Dat|Number=Sing	2	obj	_	_
+5	ხუთ	ხუთი	NUM	_	Case=Dat	7	nummod	_	_
+6	სამუშაო	სამუშაო	ADJ	_	Case=Dat	7	amod	_	_
+7	დღეში	დღე	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	2	obl	_	_
+8	და	და	CCONJ	_	_	9	cc	_	_
+9	დაგიკავშირდებით	დაკავშირება	VERB	_	Number=Plur|Number[obj]=Plur|Person=1|Person[obj]=2|Screeve=Future|Tense=Fut	2	conj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = DLG-021
+# genre = dialogue
+# text = ბატონო იურისტო, შეგვიძლია მოვითხოვოთ კომპენსაცია არასწორი დიაგნოზით მიყენებული ზიანისთვის?
+# syntax = automatic
+1	ბატონო	ბატონი	NOUN	_	Case=Voc|Number=Sing	4	vocative	_	_
+2	იურისტო	იურისტი	NOUN	_	Case=Voc|Number=Sing	4	vocative	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	შეგვიძლია	შეძლება	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+5	მოვითხოვოთ	მოთხოვნა	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Optative|Tense=Pres	4	ccomp	_	_
+6	კომპენსაცია	კომპენსაცია	NOUN	_	Case=Nom|Number=Sing	5	obj	_	_
+7	არასწორი	არასწორი	ADJ	_	Case=Ins	8	amod	_	_
+8	დიაგნოზით	დიაგნოზი	NOUN	_	Case=Ins|Number=Sing	5	obl	_	_
+9	მიყენებული	მიყენებული	ADJ	_	Case=Gen	10	amod	_	_
+10	ზიანისთვის	ზიანი	NOUN	_	Case=Gen|Number=Sing|Postposition=თვის	5	obl	_	SpaceAfter=No
+11	?	?	PUNCT	_	_	4	punct	_	_
+
+# sent_id = DLG-022
+# genre = dialogue
+# text = დიახ, თუ დამოუკიდებელი ექსპერტის დასკვნა დაადასტურებს სამედიცინო შეცდომას, სასამართლო დააკისრებს კომპენსაციას.
+# syntax = automatic
+1	დიახ	დიახ	PART	_	_	12	dep	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	12	punct	_	_
+3	თუ	თუ	SCONJ	_	_	7	mark	_	_
+4	დამოუკიდებელი	დამოუკიდებელი	ADJ	_	Case=Gen	5	amod	_	_
+5	ექსპერტის	ექსპერტი	NOUN	_	Case=Gen|Number=Sing	6	nmod	_	_
+6	დასკვნა	დასკვნა	NOUN	_	Case=Nom|Number=Sing	7	nsubj	_	_
+7	დაადასტურებს	დადასტურება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Future|Tense=Fut	12	advcl	_	_
+8	სამედიცინო	სამედიცინო	ADJ	_	Case=Dat	9	amod	_	_
+9	შეცდომას	შეცდომა	NOUN	_	Case=Dat|Number=Sing	7	obj	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	სასამართლო	სასამართლო	NOUN	_	Case=Nom|Number=Sing	12	nsubj	_	_
+12	დააკისრებს	დაკისრება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Future|Tense=Fut	0	root	_	_
+13	კომპენსაციას	კომპენსაცია	NOUN	_	Case=Dat|Number=Sing	12	obj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	12	punct	_	_
+
+# sent_id = DLG-023
+# genre = dialogue
+# text = მე მაქვს ალერგია ანტიბიოტიკებზე და ვშიშობ ახალი წამლის მიღებას.
+# syntax = automatic
+1	მე	მე	PRON	_	Number=Sing|Person=1	2	nsubj	_	_
+2	მაქვს	ქონა	VERB	_	Number=Sing|Person=1|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	ალერგია	ალერგია	NOUN	_	Case=Nom|Number=Sing	2	obj	_	_
+4	ანტიბიოტიკებზე	ანტიბიოტიკი	NOUN	_	Case=Dat|Number=Plur|Postposition=ზე	2	obl	_	_
+5	და	და	CCONJ	_	_	6	cc	_	_
+6	ვშიშობ	შიში	VERB	_	Number=Sing|Person=1|Person[obj]=3|Screeve=Present|Tense=Pres	2	conj	_	_
+7	ახალი	ახალი	ADJ	_	Case=Gen	8	amod	_	_
+8	წამლის	წამალი	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	მიღებას	მიღება	NOUN	_	Case=Dat|Number=Sing	6	iobj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = DLG-024
+# genre = dialogue
+# text = მადლობა ინფორმაციისთვის, ჩვენ აუცილებლად შევარჩევთ უსაფრთხო ალტერნატიულ მედიკამენტს.
+# syntax = automatic
+1	მადლობა	მადლობა	NOUN	_	Case=Nom|Number=Sing	6	vocative	_	_
+2	ინფორმაციისთვის	ინფორმაცია	NOUN	_	Case=Gen|Number=Sing|Postposition=თვის	6	vocative	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	6	punct	_	_
+4	ჩვენ	ჩვენ	PRON	_	Number=Plur|Person=1	6	nsubj	_	_
+5	აუცილებლად	აუცილებლად	ADV	_	_	6	advmod	_	_
+6	შევარჩევთ	შერჩევა	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Future|Tense=Fut	0	root	_	_
+7	უსაფრთხო	უსაფრთხო	ADJ	_	Case=Dat	9	amod	_	_
+8	ალტერნატიულ	ალტერნატიული	ADJ	_	Case=Dat	9	amod	_	_
+9	მედიკამენტს	მედიკამენტი	NOUN	_	Case=Dat|Number=Sing	6	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = DLG-025
+# genre = dialogue
+# text = ვინ ამოწმებს კლინიკური კვლევის უსაფრთხოებას და ჩვენი პერსონალური მონაცემების დაცვას?
+# syntax = automatic
+1	ვინ	ვინ	PRON	_	PronType=Int	2	nsubj	_	_
+2	ამოწმებს	შემოწმება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	კლინიკური	კლინიკური	ADJ	_	Case=Gen	4	amod	_	_
+4	კვლევის	კვლევა	NOUN	_	Case=Gen|Number=Sing	5	nmod	_	_
+5	უსაფრთხოებას	უსაფრთხოება	NOUN	_	Case=Dat|Number=Sing	2	obj	_	_
+6	და	და	CCONJ	_	_	10	cc	_	_
+7	ჩვენი	ჩვენი	DET	_	Case=Gen|Person=1	9	det	_	_
+8	პერსონალური	პერსონალური	ADJ	_	Case=Gen	9	amod	_	_
+9	მონაცემების	მონაცემი	NOUN	_	Case=Gen|Number=Plur	10	nmod	_	_
+10	დაცვას	დაცვა	NOUN	_	Case=Dat|Number=Sing	5	conj	_	SpaceAfter=No
+11	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = DLG-026
+# genre = dialogue
+# text = უსაფრთხოებას ამოწმებს დამოუკიდებელი ეთიკის კომიტეტი და სამედიცინო რეგულირების სააგენტო.
+# syntax = automatic
+1	უსაფრთხოებას	უსაფრთხოება	NOUN	_	Case=Dat|Number=Sing	2	obj	_	_
+2	ამოწმებს	შემოწმება	VERB	_	Number=Sing|Person=3|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	დამოუკიდებელი	დამოუკიდებელი	ADJ	_	Case=Nom	5	amod	_	_
+4	ეთიკის	ეთიკა	NOUN	_	Case=Gen|Number=Sing	5	nmod	_	_
+5	კომიტეტი	კომიტეტი	NOUN	_	Case=Nom|Number=Sing	2	nsubj	_	_
+6	და	და	CCONJ	_	_	9	cc	_	_
+7	სამედიცინო	სამედიცინო	ADJ	_	Case=Gen	8	amod	_	_
+8	რეგულირების	რეგულირება	NOUN	_	Case=Gen|Number=Sing	9	nmod	_	_
+9	სააგენტო	სააგენტო	NOUN	_	Case=Nom|Number=Sing	5	conj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = DLG-027
+# genre = dialogue
+# text = ექიმო, მარჯვენა მხარეს მაქვს ძლიერი ტკივილი და მაღალი ტემპერატურა უკვე ორი დღეა.
+# syntax = automatic
+1	ექიმო	ექიმი	NOUN	_	Case=Voc|Number=Sing	5	vocative	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	5	punct	_	_
+3	მარჯვენა	მარჯვენა	ADJ	_	Case=Dat	4	amod	_	_
+4	მხარეს	მხარე	NOUN	_	Case=Dat|Number=Sing	5	obl	_	_
+5	მაქვს	ქონა	VERB	_	Number=Sing|Person=1|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+6	ძლიერი	ძლიერი	ADJ	_	Case=Nom	7	amod	_	_
+7	ტკივილი	ტკივილი	NOUN	_	Case=Nom|Number=Sing	5	obj	_	_
+8	და	და	CCONJ	_	_	10	cc	_	_
+9	მაღალი	მაღალი	ADJ	_	Case=Nom	10	amod	_	_
+10	ტემპერატურა	ტემპერატურა	NOUN	_	Case=Nom|Number=Sing	7	conj	_	_
+11	უკვე	უკვე	ADV	_	_	5	advmod	_	_
+12	ორი	ორი	NUM	_	Case=Nom	13	nummod	_	_
+13	დღეა	დღე	NOUN	_	Case=Nom|Copula=Pres|Number=Sing	5	obl	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = DLG-028
+# genre = dialogue
+# text = დაუყოვნებლივ გავაკეთოთ სისხლის ანალიზი და მუცლის ღრუს გამოკვლევა ზუსტი დიაგნოზისთვის.
+# syntax = automatic
+1	დაუყოვნებლივ	დაუყოვნებლივ	ADV	_	_	2	advmod	_	_
+2	გავაკეთოთ	გაკეთება	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Optative|Tense=Pres	0	root	_	_
+3	სისხლის	სისხლი	NOUN	_	Case=Gen|Number=Sing	4	nmod	_	_
+4	ანალიზი	ანალიზი	NOUN	_	Case=Nom|Number=Sing	2	obj	_	_
+5	და	და	CCONJ	_	_	8	cc	_	_
+6	მუცლის	მუცელი	NOUN	_	Case=Gen|Number=Sing	7	nmod	_	_
+7	ღრუს	ღრუ	NOUN	_	Case=Gen|Number=Sing	8	nmod	_	_
+8	გამოკვლევა	გამოკვლევა	NOUN	_	Case=Nom|Number=Sing	4	conj	_	_
+9	ზუსტი	ზუსტი	ADJ	_	Case=Gen	10	amod	_	_
+10	დიაგნოზისთვის	დიაგნოზი	NOUN	_	Case=Gen|Number=Sing|Postposition=თვის	2	obl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = DLG-029
+# genre = dialogue
+# text = იურისტო, სასამართლოში დავისას რა დოკუმენტები გვჭირდება მტკიცებულებად?
+# syntax = automatic
+1	იურისტო	იურისტი	NOUN	_	Case=Voc|Number=Sing	7	vocative	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	7	punct	_	_
+3	სასამართლოში	სასამართლო	NOUN	_	Case=Dat|Number=Sing|Postposition=ში	7	obl	_	_
+4	დავისას	დავა	NOUN	_	Case=Gen|Number=Sing|Postposition=ას	7	obl	_	_
+5	რა	რა	DET	_	PronType=Int	6	det	_	_
+6	დოკუმენტები	დოკუმენტი	NOUN	_	Case=Nom|Number=Plur	7	obj	_	_
+7	გვჭირდება	დაჭირვება	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+8	მტკიცებულებად	მტკიცებულება	NOUN	_	Case=Adv|Number=Sing	7	obl	_	SpaceAfter=No
+9	?	?	PUNCT	_	_	7	punct	_	_
+
+# sent_id = DLG-030
+# genre = dialogue
+# text = ჩვენ გვჭირდება სამედიცინო ჩანაწერები, რეცეპტები, ხელმოწერილი თანხმობა და ექსპერტის დასკვნა.
+# syntax = automatic
+1	ჩვენ	ჩვენ	PRON	_	Number=Plur|Person=1	2	nsubj	_	_
+2	გვჭირდება	დაჭირვება	VERB	_	Number=Plur|Person=1|Person[obj]=3|Screeve=Present|Tense=Pres	0	root	_	_
+3	სამედიცინო	სამედიცინო	ADJ	_	Case=Nom	4	amod	_	_
+4	ჩანაწერები	ჩანაწერი	NOUN	_	Case=Nom|Number=Plur	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	რეცეპტები	რეცეპტი	NOUN	_	Case=Nom|Number=Plur	4	conj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	ხელმოწერილი	ხელმოწერილი	ADJ	_	Case=Nom	9	amod	_	_
+9	თანხმობა	თანხმობა	NOUN	_	Case=Nom|Number=Sing	4	conj	_	_
+10	და	და	CCONJ	_	_	12	cc	_	_
+11	ექსპერტის	ექსპერტი	NOUN	_	Case=Gen|Number=Sing	12	nmod	_	_
+12	დასკვნა	დასკვნა	NOUN	_	Case=Nom|Number=Sing	4	conj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	_	_
+

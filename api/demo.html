@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ქართული ტექსტის დამუშავება: დემო</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--deep:#0b2f50;--navy:#0f4c81;--teal:#0b7f75;--ink:#142536;--mute:#52657a;--line:#d5dfe8;--band:#e9f0f6;--good:#d3f1ea;--bad:#b42318;--badbg:#fdeceb;
+ --agent:#2563c9;--recipient:#dd7617;--patient:#12a37f;--other:#a62f86;--serif:Sylfaen,"Noto Serif Georgian",Georgia,serif;--mono:Consolas,"Segoe UI",monospace}
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.55 "Segoe UI","Noto Sans Georgian",Sylfaen,sans-serif;color:var(--ink);background:#fff;display:grid;grid-template-columns:300px minmax(0,1fr);min-height:100vh}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #f0a34a;outline-offset:2px}
+
+/* the menu is drawn as an automaton: states joined by one line, the last one is final */
+nav{background:var(--deep);color:#fff;padding:18px 14px 14px;position:sticky;top:0;height:100vh;overflow:auto;scrollbar-width:thin;scrollbar-color:#3b6388 transparent}
+nav .home{display:block;width:100%;padding:0 8px 4px;border:0;background:none;text-align:left;font:400 20px/1.3 var(--serif)}
+nav h2{margin:9px 0 1px 48px;font-size:13px;font-weight:400;color:#9fbad2}
+nav ol{list-style:none;margin:0;padding:0}
+nav li{position:relative}
+nav li::before{content:"";position:absolute;left:21px;top:-18px;bottom:50%;width:2px;background:#3b6388}
+nav li:first-child::before{top:-46px}
+nav li.first::before{display:none}
+nav li button{position:relative;display:flex;align-items:center;gap:12px;width:100%;padding:3px 8px;border:0;border-radius:8px;background:none;text-align:left;font-size:16.5px;color:#d7e4ef}
+nav li i{position:relative;z-index:2;flex:none;width:28px;height:28px;border-radius:50%;border:2px solid #6f93b3;background:var(--deep);font:normal 13px/24px "Segoe UI",sans-serif;text-align:center;color:#d7e4ef}
+nav li.final i{box-shadow:0 0 0 2px var(--deep),0 0 0 4px #6f93b3}
+nav li button:hover{background:#ffffff14}
+nav li.seen i{background:#6f93b3;color:var(--deep)}
+nav li button[aria-current=true]{background:#fff;color:var(--deep);font-weight:600}
+nav li button[aria-current=true] i{background:#f0a34a;border-color:#f0a34a;color:var(--deep);font-weight:600}
+nav a{display:inline-block;margin:10px 8px 0 48px;color:#9fbad2;font-size:14px}
+
+main{min-width:0;display:flex;flex-direction:column}
+.ask{background:var(--band);padding:36px 52px 26px}
+.ask>*,.stage>*,.foot>*{max-width:1080px}
+h1{margin:0;font:400 42px/1.2 var(--serif);color:var(--deep);text-wrap:balance}
+.lead{margin:6px 0 20px;color:var(--mute);font-size:19px;max-width:96ch;text-wrap:pretty}
+.entry{display:flex;gap:12px;align-items:flex-end}
+#fields{flex:1;min-width:0;display:grid;gap:12px}
+#fields:empty{display:none}
+label{display:block;font-size:15px;color:var(--mute)}
+input,textarea{display:block;width:100%;margin-top:5px;padding:13px 16px;font:inherit;font-size:22px;line-height:1.4;color:var(--ink);background:#fff;border:1.5px solid #a9bccd;border-radius:8px;resize:vertical}
+input:focus,textarea:focus{border-color:var(--navy)}
+.go{padding:14px 30px;min-height:59px;border:0;border-radius:8px;background:var(--navy);color:#fff;font-size:19px;font-weight:600;white-space:nowrap}
+.go:hover{background:var(--deep)}.go:active{transform:translateY(1px)}.go:disabled{opacity:.6;cursor:wait}
+.examples{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:16px;color:var(--mute)}
+.examples button{padding:2px 0;border:0;border-bottom:1.5px solid #9db5ca;background:none;color:var(--navy);text-align:left}
+.examples button:hover{border-color:var(--navy)}
+.examples button[aria-pressed=true]{color:var(--ink);font-weight:600;border-color:#f0a34a}
+
+.stage{flex:1;padding:34px 52px 20px}
+.stage h3{margin:34px 0 12px;font:400 23px/1.3 var(--serif);color:var(--deep)}
+.stage h3:first-child{margin-top:0}
+.hint,.note{color:var(--mute);margin:10px 0}
+.say{margin:0;font:400 34px/1.4 var(--serif);overflow-wrap:anywhere;text-wrap:pretty}
+.error{margin:0;padding:16px 20px;border-radius:8px;background:var(--badbg);color:var(--bad)}
+mark{background:var(--good);color:inherit;padding:1px 5px;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.wrong{color:var(--bad);text-decoration:underline wavy 1.5px;text-underline-offset:6px}
+.dim{color:#8696a6}
+
+.parts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.parts li{min-width:84px;text-align:center}
+.parts b{display:block;padding:12px 22px 14px;font:400 46px/1.2 var(--serif);background:var(--band);border-radius:8px}
+.parts .stem b{background:var(--navy);color:#fff}
+.parts span{display:block;margin-top:8px;font-size:17px}
+.parts small{display:block;font-size:14px;color:var(--mute)}
+.rail{display:flex;margin:0;padding:6px 4px;list-style:none;overflow-x:auto}
+.rail li{position:relative;flex:0 0 auto;min-width:112px;text-align:center;font:15px var(--mono);color:var(--mute);padding:0 10px}
+.rail li::before{content:"";display:block;width:20px;height:20px;margin:4px auto 10px;border-radius:50%;border:3px solid var(--navy);background:#fff;position:relative;z-index:1}
+.rail li+li::after{content:"";position:absolute;top:13px;right:50%;width:100%;height:3px;background:var(--navy)}
+.rail li:last-child::before{background:#f0a34a;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--navy)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px 28px;margin:0}
+.facts dt{font-size:15px;color:var(--mute)}.facts dd{margin:0;font-size:20px}
+.figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px;margin:0}
+.figures dt{color:var(--mute);font-size:17px}.figures dd{margin:0;font:400 54px/1.1 var(--serif);color:var(--navy)}
+.figures div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+
+table{border-collapse:collapse;width:100%}
+th{text-align:left;font-weight:400;font-size:15px;color:var(--mute);padding:6px 16px 6px 0;border-bottom:1.5px solid var(--navy)}
+td{padding:10px 16px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px;background:var(--c)}
+.scroll{overflow-x:auto;padding-bottom:4px}
+.bars{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:9px 18px;align-items:center;margin:0}
+.bars dt small{color:var(--mute);font-size:15px}
+.bars dd{margin:0;display:flex;align-items:center;gap:10px;font-variant-numeric:tabular-nums}
+.bars i{display:block;height:18px;min-width:2px;background:var(--navy);border-radius:0 4px 4px 0;transform-origin:left}
+.bars .track{flex:0 0 auto;display:block}
+
+.sources{list-style:none;margin:0;padding:0}
+.sources li{display:grid;grid-template-columns:52px minmax(0,1fr);padding:0 0 20px;position:relative}
+.sources .n{width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;text-align:center;line-height:34px;font-weight:600;z-index:1}
+.sources.linked li:not(:last-child)::before{content:"";position:absolute;left:16px;top:30px;bottom:-2px;width:3px;background:var(--navy)}
+.sources p{margin:2px 0 2px;font-size:21px;line-height:1.5}
+.sources small{color:var(--mute);font-size:15px}
+.verdict{display:inline-flex;align-items:center;gap:14px;margin:0;font:400 38px/1.25 var(--serif)}
+.verdict::before{content:attr(data-sign);flex:none;width:54px;height:54px;border-radius:50%;background:#dfe6ed;font:600 30px/54px "Segoe UI",sans-serif;text-align:center}
+.verdict.yes::before{background:var(--teal);color:#fff}.verdict.no::before{background:var(--bad);color:#fff}
+
+.formula{margin:0;font:400 32px/1.6 "Cambria Math",Cambria,serif;overflow-wrap:anywhere}
+.formula .q{color:var(--navy);font-weight:700}
+.formula .m{padding:0 9px;border-radius:6px;background:#fbe3c6}
+.formula .v{font-style:italic}.formula .s{color:var(--mute)}
+.tag{border-bottom:4px solid var(--c)}
+.proof{display:inline-block;min-width:min(100%,560px)}
+.proof div{padding:7px 0}
+.proof p{margin:0;font-size:22px}
+.proof .formula{font-size:23px;line-height:1.4}
+.proof .end{border-top:3px solid var(--ink);margin-top:8px;padding-top:14px}
+
+.player{display:flex;gap:20px;align-items:center}
+.player button{flex:none;width:76px;height:76px;border:0;border-radius:50%;background:var(--navy);color:#fff}
+.player svg{display:block;margin:auto}
+.player button:hover{background:var(--deep)}
+.player canvas{flex:1;min-width:0;height:120px;cursor:pointer}
+.sounds{display:flex;flex-wrap:wrap;gap:18px 34px;margin:0;padding:0;list-style:none}
+.sounds b{font:400 31px/1.3 var(--serif)}.sounds b i{font-style:normal;color:#a8bccd;padding:0 3px}.sounds b u{text-decoration:none;border-bottom:4px solid var(--recipient)}
+.sounds span{display:block;color:var(--mute);font-size:19px}
+
+details{margin-top:38px;color:var(--mute);font-size:15px}
+summary{cursor:pointer;width:max-content}
+pre{max-height:380px;overflow:auto;background:var(--deep);color:#e3edf6;padding:18px;border-radius:8px;font:14px/1.5 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+.foot{padding:10px 52px 34px}
+.foot div{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px}
+.foot button{border:0;background:none;padding:6px 0;color:var(--navy);font-size:18px}
+.foot button:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* first page: one sentence in three languages, the same thing keeps the same colour */
+.start{padding:44px 52px 28px;background:var(--band)}
+.start h1{font-size:50px;line-height:1.14;max-width:17em}
+.start p{margin:16px 0 0;color:var(--mute);font-size:19px}
+.start .go{margin-top:20px}
+.trio{display:grid;gap:18px;margin:0}
+.trio dt{color:var(--mute);font-size:16px;margin-bottom:2px}
+.trio dd{margin:0}
+.key{display:flex;flex-wrap:wrap;gap:6px 26px;margin:22px 0 0;padding:0;list-style:none;color:var(--mute);font-size:16px}
+
+@media(prefers-reduced-motion:no-preference){
+ .parts li{animation:split .45s cubic-bezier(.2,.8,.2,1) backwards}
+ .bars i{animation:grow .5s cubic-bezier(.2,.8,.2,1) backwards}
+ @keyframes split{from{margin-inline:-5px}}
+ @keyframes grow{from{transform:scaleX(0)}}
+}
+@media(max-width:900px){body{grid-template-columns:minmax(0,1fr)}nav{position:static;height:auto}.ask,.stage,.foot,.start{padding-left:20px;padding-right:20px}h1{font-size:34px}.start h1{font-size:38px}.entry{flex-direction:column;align-items:stretch}.formula,.say{font-size:25px}}
+</style>
+</head>
+<body>
+<nav aria-label="მოდულები"><button class="home" id="home">ქართული ტექსტის დამუშავება</button><div id="menu"></div><a href="/docs" target="_blank">ტექნიკური API</a></nav>
+<main id="main"></main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const table = (head, rows) => `<div class="scroll"><table><tr>${head.map(h => `<th>${h}</th>`).join("")}</tr>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}</table></div>`;
+const facts = pairs => `<dl class="facts">${pairs.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`;
+const bars = rows => { const top = Math.max(...rows.map(r => r.of ?? r.value)); return `<dl class="bars">${rows.map(r => `<dt>${r.name}</dt><dd title="${esc(r.tip)}"><span class="track" style="flex-basis:${78 * r.value / top}%"><i></i></span>${r.label ?? r.value}</dd>`).join("")}</dl>`; };
+const plain = w => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+
+const WORDS = {
+  NOUN:"არსებითი სახელი", ADJ:"ზედსართავი სახელი", VERB:"ზმნა", PRON:"ნაცვალსახელი", PROPN:"საკუთარი სახელი", ADV:"ზმნიზედა", NUM:"რიცხვითი სახელი", CCONJ:"კავშირი", SCONJ:"კავშირი", ADP:"თანდებული", DET:"განსაზღვრელი", PART:"ნაწილაკი", AUX:"დამხმარე ზმნა",
+  Nom:"სახელობითი", Erg:"მოთხრობითი", Dat:"მიცემითი", Gen:"ნათესაობითი", Ins:"მოქმედებითი", Adv:"ვითარებითი", Voc:"წოდებითი", Sing:"მხოლობითი", Plur:"მრავლობითი",
+  Present:"აწმყო", Aorist:"წყვეტილი", Optative:"მეორე კავშირებითი", Future:"მყოფადი", Imperfect:"უწყვეტელი", Conditional:"ხოლმეობითი", Resultative:"პირველი თურმეობითი", Pluperfect:"მეორე თურმეობითი", Imperative:"ბრძანებითი",
+  intr:"გარდაუვალი", tr:"გარდამავალი, ორპირიანი", ditr:"გარდამავალი, სამპირიანი",
+  Agent:"ვინ მოქმედებს", Patient:"რა ან ვინ განიცდის", Recipient:"ვის", Experiencer:"ვინ გრძნობს ან სჭირდება", Theme:"ვისზე ან რაზეა საუბარი", Instrument:"რით", Location:"სად", Content:"რა შინაარსი",
+  government:"ბრუნვა", agreement:"შეთანხმება", punctuation:"პუნქტუაცია", orthography:"მართლწერა", scientific:"სამეცნიერო", legal:"სამართლებრივი", dialogue:"დიალოგი",
+  subj:"სუბიექტი", obj:"პირდაპირი ობიექტი", iobj:"ირიბი ობიექტი"};
+const TAGS = {number:"რიცხვი", case:"ბრუნვა", postposition:"თანდებული", particle:"ნაწილაკი", screeve:"მწკრივი", series:"სერია", person:"სუბიექტის პირი", valency:"ვალენტობა", obj_person:"ობიექტის პირი", obj_number:"ობიექტის რიცხვი", preverb:"ზმნისწინი"};
+const CLAUSES = {main:"მთავარი", conditional:"პირობა", complement:"დამატებითი", relative:"მიმართებითი"};
+const ROLE_COLOR = {Agent:"var(--agent)", Recipient:"var(--recipient)", Patient:"var(--patient)"};
+const ROLE_SHORT = {Agent:"ვინ", Recipient:"ვის", Patient:"რა", Theme:"ვისზე", Experiencer:"ვის", Instrument:"რით", Location:"სად"};
+const PERSON = {1:"1-ლი პირი", 2:"მე-2 პირი", 3:"მე-3 პირი"};
+const word = k => esc(WORDS[k] || k);
+const roleColor = k => ROLE_COLOR[k] || "var(--other)";
+
+/** Calls the API. Requires JSON or binary body; returns parsed JSON; throws Error with a Georgian message. */
+async function api(method, path, body) {
+  const binary = body instanceof ArrayBuffer;
+  let res;
+  try {
+    res = await fetch(path, {method, headers: body && !binary ? {"Content-Type": "application/json"} : {}, body: binary ? body : body && JSON.stringify(body)});
+  } catch { // FAILURE: server stopped → tell the user to start the demo again
+    throw new Error("სერვერი არ პასუხობს. შავი ფანჯარა დაიხურა, ამიტომ დემო თავიდან ჩართეთ.");
+  }
+  if (res.ok) return res.headers.get("content-type").includes("json") ? res.json() : res.arrayBuffer();
+  if (res.status === 422) { // FAILURE: input outside grammar or lexicon → readable message, the page keeps working
+    const d = (await res.json()).detail;
+    throw new Error("ამ ტექსტს სისტემა ვერ ამუშავებს: ის გრამატიკის ან ლექსიკონის ფარგლებს სცდება." + (typeof d === "string" ? " ტექნიკური მიზეზი: " + d : ""));
+  }
+  throw new Error("სერვერმა შეცდომა დააბრუნა, კოდი " + res.status + ".");
+}
+
+// ---------- drawings ----------
+
+const measure = (() => { const g = document.createElement("canvas").getContext("2d"); return (s, font) => { g.font = font; return g.measureText(s).width; }; })();
+const fit = (w, h, label, inner) => `<div class="scroll"><svg role="img" aria-label="${label}" viewBox="0 0 ${w} ${h}" style="width:${w}px;max-width:max(100%,${Math.round(w * .72)}px);height:auto;display:block">${inner}</svg></div>`;
+
+/** word (lower case) -> role; a word with several roles keeps the most specific one. */
+function rolesByWord(clauses) {
+  const map = {};
+  for (const c of clauses) for (const [role, phrases] of Object.entries(c.roles)) if (role !== "Content")
+    for (const p of phrases) for (const w of p.split(/\s+/)) if (!map[plain(w)] || map[plain(w)] === "Theme") map[plain(w)] = role;
+  return map;
+}
+
+function drawSentence(r) {
+  const words = {}, roles = rolesByWord(r.clauses), verbs = new Set(r.clauses.map(c => plain(c.predicate || "")));
+  for (const e of r.edges) { words[e.dependent_id] = e.dependent; if (e.head_id) words[e.head_id] = e.head; }
+  const at = {}, big = "27px Sylfaen", small = '15px "Segoe UI"'; let x = 4;
+  for (const id of Object.keys(words).map(Number).sort((a, b) => a - b)) {
+    const w = words[id], key = plain(w); if (!key) { at[id] = null; continue; }
+    const verb = verbs.has(key), role = verb ? null : roles[key], label = verb ? "შემასმენელი" : role ? `${ROLE_SHORT[role] || word(role)} (${role})` : "";
+    const wide = Math.max(measure(w, big) + 22, measure(label, small) + 4);
+    at[id] = {x:x + wide / 2, half:measure(w, big) / 2 + 10, verb, role, label, w}; x += wide + 12;
+  }
+  const arcs = r.edges.filter(e => at[e.head_id] && at[e.dependent_id]), tall = e => 20 + 25 * Math.min(Math.abs(e.head_id - e.dependent_id), 7);
+  const base = Math.max(50, ...arcs.map(tall)) + 20;
+  const lines = arcs.map(e => {
+    const dir = e.head_id < e.dependent_id ? 1 : -1, a = at[e.head_id].x + 7 * dir, b = at[e.dependent_id].x - 6 * dir, h = tall(e);
+    return `<path d="M${a} ${base}C${a} ${base - h * 1.3},${b} ${base - h * 1.3},${b} ${base - 4}" fill="none" stroke="#8fa6bb" stroke-width="2" marker-end="url(#tip)"/><text x="${(a + b) / 2}" y="${base - h + 2}" text-anchor="middle" font-size="14" fill="#52657a" stroke="#fff" stroke-width="6" paint-order="stroke">${esc(e.relation)}</text>`;
+  }).join("");
+  const boxes = Object.values(at).filter(Boolean).map(t => `<g>${t.verb ? `<rect x="${t.x - t.half}" y="${base + 2}" width="${2 * t.half}" height="44" rx="8" fill="#0f4c81"/>` : t.role ? `<rect x="${t.x - t.half + 4}" y="${base + 43}" width="${2 * t.half - 8}" height="5" rx="2.5" style="fill:${roleColor(t.role)}"/>` : ""}<text x="${t.x}" y="${base + 33}" text-anchor="middle" style="font:${big}" fill="${t.verb ? "#fff" : "#142536"}">${esc(t.w)}</text><text x="${t.x}" y="${base + 68}" text-anchor="middle" font-size="15" fill="#52657a">${esc(t.label)}</text></g>`).join("");
+  return fit(Math.ceil(x), base + 78, "წინადადების აგებულება", `<defs><marker id="tip" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8fa6bb"/></marker></defs>${lines}${boxes}`);
+}
+
+/** Pairs source and target tokens; a target lemma matches the first unused token with the same beginning. */
+function pairTokens(source, target, alignments) {
+  const src = source.split(/\s+/), dst = target.split(/\s+/), usedS = new Set(), usedT = new Set(), pairs = [];
+  for (const a of alignments) {
+    const i = src.findIndex((w, k) => !usedS.has(k) && plain(w) === plain(a.source));
+    const lemma = plain(a.target.split(" ")[0]), start = lemma.slice(0, Math.max(3, lemma.length - 2));
+    const j = dst.findIndex((w, k) => !usedT.has(k) && lemma && plain(w).startsWith(start));
+    if (i >= 0 && j >= 0) { usedS.add(i); usedT.add(j); pairs.push([i, j]); }
+  }
+  return {src, dst, pairs};
+}
+
+function drawAlignment({src, dst, pairs}) {
+  const font = "28px Sylfaen", place = ws => { let x = 4; return ws.map(w => { const n = measure(w, font), p = {w, x:x + n / 2, n}; x += n + 20; return p; }); };
+  const top = place(src), low = place(dst), width = Math.ceil(Math.max(...[...top, ...low].map(p => p.x + p.n / 2)) + 6);
+  const row = (ps, y, k) => ps.map((p, i) => `<text x="${p.x}" y="${y}" text-anchor="middle" style="font:${font}" fill="${pairs.some(q => q[k] === i) ? "#142536" : "#7c8d9d"}">${esc(p.w)}</text>`).join("");
+  const links = pairs.map(([i, j]) => `<path d="M${top[i].x} 46C${top[i].x} 92,${low[j].x} 82,${low[j].x} 128" fill="none" stroke="#0f4c81" stroke-width="2.5" stroke-linecap="round"/>`).join("");
+  return fit(width, 172, "სიტყვების შესაბამისობა", row(top, 32, 0) + links + row(low, 158, 1));
+}
+
+/** Colours a formula: quantifiers, O and P, predicates (by role when `colors` names them), variables. */
+const formula = (text, colors = {}) => `<p class="formula">${(text.match(/[A-Za-z]\w*|\s+|./gu) || []).map(t =>
+  /^[∀∃]$/.test(t) ? `<span class="q">${t}</span>` : /^[OP]$/.test(t) ? `<span class="m">${t}</span>` : /^[a-z]\w*$/.test(t) ? `<span class="v">${t}</span>`
+  : /^[A-Z]/.test(t) ? (colors[t.toLowerCase()] ? `<span class="tag" style="--c:${colors[t.toLowerCase()]}">${esc(t)}</span>` : esc(t)) : /^[()]$/.test(t) ? `<span class="s">${t}</span>` : esc(t)).join("")}</p>`;
+
+function startPlayer(wav) {
+  const pcm = new Int16Array(wav.slice(44)), canvas = $("wave"), button = $("play"), audio = new Audio(URL.createObjectURL(new Blob([wav], {type:"audio/wav"})));
+  const n = 220, step = Math.max(1, Math.floor(pcm.length / n)), peaks = Array.from({length:n}, (_, i) => { let m = 0; for (let j = 0; j < step; j++) m = Math.max(m, Math.abs(pcm[i * step + j] || 0)); return m / 32768; });
+  const seconds = pcm.length / 16000;
+  canvas.width = 1320; canvas.height = 240;
+  const draw = () => {
+    const g = canvas.getContext("2d"); g.clearRect(0, 0, 1320, 240);
+    peaks.forEach((p, i) => { const h = Math.max(4, p * 230); g.fillStyle = i / n < audio.currentTime / seconds ? "#0f4c81" : "#a9bfd3"; g.fillRect(i * 6, 120 - h / 2, 4, h); });
+    if (!audio.paused && canvas.isConnected) requestAnimationFrame(draw); else if (!canvas.isConnected) audio.pause();
+  };
+  const icon = () => { button.innerHTML = `<svg width="30" height="30" viewBox="0 0 30 30" fill="currentColor" aria-hidden="true">${audio.paused ? '<path d="M8 4l18 11L8 26z"/>' : '<path d="M7 4h6v22H7zM17 4h6v22h-6z"/>'}</svg>`; button.setAttribute("aria-label", audio.paused ? "მოსმენა" : "შეჩერება"); draw(); };
+  audio.onplay = audio.onpause = icon; audio.onended = () => { audio.currentTime = 0; icon(); };
+  button.onclick = () => audio.paused ? audio.play().catch(() => { $("sound").textContent = "ბრაუზერმა ხმა ვერ დაუკრა."; }) : audio.pause(); // FAILURE: playback refused → say so
+  canvas.onclick = e => { audio.currentTime = seconds * e.offsetX / canvas.clientWidth; draw(); };
+  icon();
+}
+
+// ---------- modules ----------
+
+const sources = (items, linked) => `<ol class="sources${linked ? " linked" : ""}">${items.map((s, i) => `<li><span class="n">${i + 1}</span><div><p>${s.html}</p><small>${s.note}</small></div></li>`).join("")}</ol>`;
+const verdict = (label, cls, sign) => `<p class="verdict ${cls}" data-sign="${sign}">${label}</p>`;
+const inside = (text, piece) => piece && text.includes(piece) ? esc(text).replace(esc(piece), `<mark>${esc(piece)}</mark>`) : esc(text);
+
+function partMeaning(a, affix) {
+  const s = affix.replace(/-/g, ""), t = a.tags;
+  if (s === t.postposition) return ["თანდებული", ""];
+  if (s === t.particle) return ["ნაწილაკი", ""];
+  if (s === t.preverb && affix.endsWith("-")) return ["ზმნისწინი", ""];
+  if (a.pos !== "VERB") return s === "ებ" && t.number === "Plur" ? ["მრავლობითი", "რიცხვი"] : t.case && affix.startsWith("-") ? [word(t.case), "ბრუნვა"] : ["დაბოლოება", ""];
+  if (affix.endsWith("-")) return s === "ვ" ? [PERSON[1], "სუბიექტი"] : t.obj_person ? [PERSON[t.obj_person], "ობიექტი"] : ["თავსართი", ""];
+  return s === "თ" ? ["მრავლობითი", "რიცხვი"] : ["დაბოლოება", ""];
+}
+
+const text = (name, label, rows = 1) => ({name, label, rows}), line = (name, label) => ({name, label, rows:0});
+const MODULES = [
+  {group:"ტექსტი", title:"კორპუსი", lead:"სისტემა 120 წინადადებას ეყრდნობა. თითოეულ სიტყვას მითითებული აქვს საწყისი ფორმა და მეტყველების ნაწილი.", fields:[], examples:[],
+    async run() {
+      const r = await api("GET", "/corpus/stats");
+      return {raw:r, html:`<dl class="figures">${[["წინადადება", r.total_sentences], ["ტოკენი", r.total_tokens], ["სხვადასხვა ფორმა", r.unique_word_forms], ["სხვადასხვა ლემა", r.unique_lemmas]].map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`
+        + `<h3>წინადადებები ჟანრების მიხედვით</h3>` + bars(Object.entries(r.genre_distribution).sort((a, b) => b[1].sentences - a[1].sentences).map(([k, g]) => ({name:word(k), value:g.sentences, tip:`${g.share_percent}%, ${g.tokens} ტოკენი`})))
+        + `<h3>ყველაზე ხშირი სიტყვები</h3>` + bars(r.top_lemmas.slice(0, 8).map(l => ({name:esc(l.lemma), value:l.count, tip:`${l.lemma}: ${l.count}-ჯერ`})))};
+    }},
+  {title:"მორფოლოგია", lead:"სიტყვას ნაწილებად შლის და თითოეული ნაწილის მნიშვნელობას ადგენს.", fields:[line("word", "სიტყვა")], examples:[["ექიმებმა"],["პაციენტებისთვის"],["კლინიკის"],["დამინიშნა"],["ვმკურნალობ"]],
+    async run(v) {
+      const r = await api("POST", "/morphology/analyze", {word:v.word.trim()});
+      const one = a => {
+        const part = s => { const [m, k] = partMeaning(a, s); return `<li><b>${esc(s.replace(/-/g, ""))}</b><span>${m}</span><small>${k}</small></li>`; };
+        const front = a.affixes.filter(s => s.endsWith("-")), back = a.affixes.filter(s => !s.endsWith("-"));
+        return `<ul class="parts">${front.map(part).join("")}<li class="stem"><b>${esc(a.stem)}</b><span>${esc(a.lemma)}</span><small>ფუძე</small></li>${back.map(part).join("")}</ul>`
+          + facts([["მეტყველების ნაწილი", word(a.pos)], ...Object.entries(a.tags).map(([k, t]) => [esc(TAGS[k] || k), /person/.test(k) ? PERSON[t] || esc(t) : word(t)])])
+          + `<h3>გზა ავტომატში</h3><ol class="rail">${a.state_path.map(s => `<li>${esc(s)}</li>`).join("")}</ol>`;
+      };
+      const note = (r.known ? "" : `<p class="note">ეს სიტყვა ლექსიკონში არ არის. სისტემა ფორმის მიხედვით ვარაუდობს.</p>`) + (r.analyses.length > 1 ? `<p class="note">სიტყვას ${r.analyses.length} შესაძლო წაკითხვა აქვს.</p>` : "");
+      return {raw:r, html:note + (r.analyses.slice(0, 3).map(one).join("<br>") || `<p class="say">ანალიზი ვერ მოიძებნა.</p>`)};
+    }},
+  {title:"მართლწერა", lead:"ასწორებს აკრეფისას დაშვებულ შეცდომებსაც და გრამატიკულსაც: ბრუნვას, რიცხვს, პუნქტუაციას.", fields:[text("text", "ტექსტი")], examples:[["ექიმი დაუნიშნა პაციენტს პრეპარტი."],["ყველა პაციენტები მოვიდნენ."],["ექიმმა უნიშნავს პაციენტს პრეპარატს."],["ექიმმა დაუნიშნა პაციენტს პრეპარატი."]],
+    async run(v) {
+      const r = await api("POST", "/spellcheck", {text:v.text}), old = r.original_text.split(/\s+/), now = r.corrected_text.split(/\s+/);
+      const show = (ws, other, wrap) => ws.map(w => other.includes(w) ? esc(w) : wrap(esc(w))).join(" ");
+      const rows = [...r.spelling_corrections.map(c => [esc(c.original), esc(c.corrected), "აკრეფის შეცდომა", `მანძილი ${c.edit_distance}`]), ...r.rule_violations.map(c => [esc(c.span), esc(c.suggestion), word(c.category), `წესი ${esc(c.rule_id)}`])];
+      const unknown = r.unknown_words.length ? `<p class="note">უცნობი სიტყვები: ${r.unknown_words.map(esc).join(", ")}</p>` : "";
+      if (!rows.length) return {raw:r, html:verdict("შეცდომა ვერ მოიძებნა", "yes", "✓") + unknown};
+      return {raw:r, html:`<h3>იყო</h3><p class="say">${show(old, now, w => `<span class="wrong">${w}</span>`)}</p><h3>გახდა</h3><p class="say">${show(now, old, w => `<mark>${w}</mark>`)}</p><h3>რატომ შეიცვალა</h3>` + table(["იყო","გახდა","შეცდომის ტიპი","საფუძველი"], rows) + unknown};
+    }},
+  {group:"მნიშვნელობა", title:"სინტაქსი და როლები", lead:"ადგენს, რომელი სიტყვა რომელს უკავშირდება და ვინ რას აკეთებს. სიტყვების რიგს მნიშვნელობა არ აქვს.", fields:[text("text", "წინადადება")], examples:[["ექიმმა პაციენტს წამალი დაუნიშნა."],["პაციენტს ექიმმა წამალი დაუნიშნა."],["თუ პრეპარატი იწვევს რეაქციას, ექიმი ვალდებულია აცნობოს სააგენტოს."]],
+    async run(v) {
+      const r = await api("POST", "/semantics/roles", {text:v.text}), many = r.clauses.length > 1;
+      const link = s => { const m = /^clause (\d+)$/.exec(s), c = m && r.clauses.find(k => k.clause_index === +m[1]); return esc(c ? `„${c.predicate}“` : s); };
+      const rows = r.clauses.flatMap(c => Object.entries(c.roles).map(([k, w]) => [...(many ? [esc(CLAUSES[c.kind] || c.kind)] : []), esc(c.predicate), `<span class="dot" style="--c:${roleColor(k)}"></span>${word(k)}`, `<b>${w.map(link).join(", ")}</b>`]));
+      return {raw:r, html:drawSentence(r) + `<h3>ვინ რას აკეთებს</h3>` + (rows.length ? table([...(many ? ["ნაწილი"] : []), "შემასმენელი","როლი","სიტყვა"], rows) : `<p>როლები ვერ დადგინდა.</p>`)};
+    }},
+  {title:"ძებნა", lead:"კორპუსში პოულობს წინადადებებს, რომლებიც მოთხოვნას შინაარსით ყველაზე მეტად უახლოვდება.", fields:[line("query", "რას ვეძებთ")], examples:[["ინფორმირებული თანხმობა"],["გვერდითი რეაქცია"],["პაციენტის უფლება"]],
+    async run(v) {
+      const r = await api("POST", "/search", {query:v.query, top_k:5}), starts = v.query.split(/\s+/).map(plain).filter(w => w.length > 2).map(w => w.slice(0, Math.max(3, w.length - 2)));
+      const show = s => s.split(" ").map(w => starts.some(p => plain(w).startsWith(p)) ? `<mark>${esc(w)}</mark>` : esc(w)).join(" ");
+      return {raw:r, html:r.results.length ? sources(r.results.map(h => ({html:show(h.text), note:`${esc(h.doc_id)}, ${word(h.genre)}. ადგილი: BM25 ${h.bm25_rank}, TF-IDF ${h.tfidf_rank}, LSA ${h.lsa_rank}`}))) : `<p class="say">ვერაფერი მოიძებნა.</p>`};
+    }},
+  {title:"რეფერირება", lead:"ტექსტიდან ორ ყველაზე მნიშვნელოვან წინადადებას არჩევს.", fields:[text("text", "ტექსტი", 4)], examples:[["ეთიკის კომიტეტმა დაამტკიცა კლინიკური კვლევის პროტოკოლი. კლინიკური კვლევა მიმდინარეობს კლინიკაში. პაციენტებმა ხელი მოაწერეს ინფორმირებულ თანხმობას. პრეპარატი ამცირებს რისკს. ეთიკის კომიტეტი აკონტროლებს კლინიკურ კვლევას და პაციენტების უსაფრთხოებას.", "სამაგალითო ტექსტი"]],
+    async run(v) {
+      const r = await api("POST", "/summarize", {text:v.text, num_sentences:2});
+      const marked = r.selected_sentences.reduce((t, s) => t.replace(esc(s.sentence), `<mark>${esc(s.sentence)}</mark>`), esc(v.text));
+      return {raw:r, html:`<h3>მოკლე შინაარსი</h3><p class="say">${esc(r.summary)}</p><h3>რა აირჩია: ${r.total_input_sentences} წინადადებიდან ${r.selected_sentences.length}</h3><p class="dim" style="font-size:21px;margin:0">${marked.replace(/<mark>/g, '<mark style="color:var(--ink)">')}</p>`};
+    }},
+  {title:"კითხვა-პასუხი", lead:"პასუხს კორპუსში ეძებს და წყაროს უთითებს. თუ პასუხი არ იცის, ამას ამბობს.", fields:[text("question", "კითხვა", 2)], examples:[["თუ პაციენტს იმუნოვექსის მიღებისას განუვითარდა მძიმე გვერდითი რეაქცია, რა სამართლებრივი ვალდებულება აქვს ექიმს?", "ორი წყარო"],["რა გვერდით რეაქციას იწვევს პრეპარატი იმუნოვექსი?", "ერთი წყარო"],["რა ღირს ბილეთი პარიზში?", "უპასუხო კითხვა"]],
+    async run(v) {
+      const r = await api("POST", "/qa", {question:v.question}), two = r.supporting_ids.length > 1;
+      if (!r.answerable) return {raw:r, html:verdict("პასუხი ვერ მოიძებნა", "", "?") + `<p class="note">კორპუსში საკმარისი ინფორმაცია არ არის, ამიტომ სისტემა პასუხს არ იგონებს.</p>`};
+      return {raw:r, html:`<h3>პასუხი</h3><p class="say">${esc(r.answer)}</p><h3>${two ? "პასუხი ორი წყაროს გაერთიანებით მივიღეთ" : "საიდან ვიცით"}</h3>` + sources(r.supporting_ids.map((id, i) => ({html:inside(r.evidence[i], r.answer), note:"წყარო " + esc(id)})), two)};
+    }},
+  {title:"მტკიცების შემოწმება", lead:"ადარებს მტკიცებას კორპუსს და ადგენს, ადასტურებს თუ უარყოფს მას რომელიმე წყარო.", fields:[text("claim", "მტკიცება", 2)], examples:[["თუ პრეპარატი იწვევს მძიმე გვერდით რეაქციას, ექიმი ვალდებულია აცნობოს სააგენტოს.", "სწორი მტკიცება"],["თუ პრეპარატი იწვევს მძიმე გვერდით რეაქციას, ექიმი არ არის ვალდებული აცნობოს სააგენტოს.", "მცდარი მტკიცება"]],
+    async run(v) {
+      const r = await api("POST", "/qa", {question:v.claim, verify_statement:true});
+      const [label, cls, sign] = {SUPPORTED:["დადასტურდა","yes","✓"], CONTRADICTED:["ეწინააღმდეგება წყაროს","no","✕"]}[r.verdict] || ["ინფორმაცია არ კმარა","","?"];
+      return {raw:r, html:verdict(label, cls, sign) + (r.evidence_id ? `<h3>რას ამბობს წყარო</h3><p class="say" style="font-size:27px">${esc(r.evidence_text)}</p><p class="note">წყარო ${esc(r.evidence_id)}</p>` : "")};
+    }},
+  {group:"ლოგიკა", title:"ლოგიკური ფორმულა", lead:"წინადადებას ლოგიკის ენაზე თარგმნის.", fields:[text("text", "წინადადება")], examples:[["ყველა პაციენტს აქვს უფლება მიიღოს ინფორმაცია."],["ყველა ექიმი ვალდებულია დაიცვას სამედიცინო საიდუმლოება."],["ექიმს ეკრძალება ექსპერიმენტული მედიკამენტის დანიშვნა."]],
+    async run(v) {
+      const r = await api("POST", "/fol/translate", {text:v.text}), f = r.fol_formula;
+      const signs = [["∀", "ყველა"], ["∃", "არსებობს"], ["O", "ვალდებულია"], ["P", "უფლება აქვს"], ["¬", "არ"], ["∧", "და"], ["∨", "ან"], ["→", "თუ, მაშინ"]].filter(([s]) => s === "O" || s === "P" ? new RegExp(`(^|[^A-Za-z])${s}\\(`).test(f) : f.includes(s));
+      return {raw:r, html:formula(f) + `<h3>რას ნიშნავს ნიშნები</h3>` + facts(signs.map(([s, m]) => [m, `<span class="formula" style="font-size:28px">${s === "O" || s === "P" ? `<span class="m">${s}</span>` : `<span class="q">${s}</span>`}</span>`])) + `<p class="note" style="margin-top:22px">${r.parser_verified ? "ფორმულა სინტაქსურად სწორია: ცალკე პარსერმა წაიკითხა." : "ფორმულის შემოწმება ვერ მოხერხდა."}</p>`};
+    }},
+  {title:"ლოგიკური დასკვნა", lead:"ამოწმებს, გამომდინარეობს თუ არა დასკვნა მოცემული წინადადებებიდან.", fields:[text("premises", "რა ვიცით (თითო წინადადება ცალკე ხაზზე)", 2), line("goal", "დასკვნა")], examples:[["ყველა ვაქცინა უსაფრთხოა.\nვიროგარდი არის ვაქცინა.|ვიროგარდი უსაფრთხოა.", "საკმარისი ცოდნა"],["ყველა ვაქცინა უსაფრთხოა.|ვიროგარდი უსაფრთხოა.", "არასაკმარისი ცოდნა"]],
+    async run(v) {
+      const r = await api("POST", "/fol/entails", {premises:v.premises.split("\n").map(s => s.trim()).filter(Boolean), goal:v.goal});
+      const [label, cls, sign] = {ENTAILED:["დიახ, გამომდინარეობს","yes","✓"], REFUTED:["არა, პირიქითაა","no","✕"], INCONSISTENT:["წინადადებები ერთმანეთს ეწინააღმდეგება","no","!"], UNKNOWN:["ვერ ვიტყვით, ცოდნა არ კმარა","","?"]}[r.verdict];
+      const step = (s, f, end) => `<div${end ? ' class="end"' : ""}><p>${end ? "მაშასადამე, " : ""}${esc(s)}</p>${formula(f)}</div>`;
+      return {raw:r, html:verdict(label, cls, sign) + `<h3>მსჯელობა</h3><div class="proof">${r.premises.map((p, i) => step(p, r.premise_formulas[i])).join("")}${step(r.goal, r.goal_formula, true).replace("მაშასადამე, ", r.verdict === "ENTAILED" ? "მაშასადამე, " : "დასკვნა: ")}</div>`};
+    }},
+  {group:"თარგმანი და ხმა", title:"თარგმანი", lead:"ჯერ წინადადების აგებულებას ადგენს, მერე მეორე ენის წესებით აწყობს.", fields:[text("text", "ქართული ან ინგლისური წინადადება")], examples:[["ექიმმა პაციენტს პრეპარატი დაუნიშნა."],["ყველა ექიმი ვალდებულია დაიცვას სამედიცინო საიდუმლოება."],["The doctor prescribed the patient the drug."]],
+    async run(v) {
+      const ka = /[ა-ჰ]/.test(v.text), r = await api("POST", "/mt/translate", {text:v.text, direction:ka ? "ka-en" : "en-ka"});
+      if (!ka) return {raw:r, html:`<h3>ქართულად</h3><p class="say">${esc(r.translation_ka)}</p><h3>რომელი ბრუნვა აირჩია</h3>` + facts([...Object.entries(r.case_frame).map(([k, c]) => [word(k), word(c)]), ["მწკრივი", word(r.screeve)]])};
+      return {raw:r, html:`<h3>ინგლისურად</h3><p class="say">${esc(r.translation_en)}</p><h3>რომელი სიტყვა სად გადავიდა</h3>` + drawAlignment(pairTokens(v.text.trim(), r.translation_en, r.alignments))
+        + (r.unknown_words.length ? `<p class="note">უცნობი სიტყვები: ${r.unknown_words.map(esc).join(", ")}</p>` : "")};
+    }},
+  {title:"მეტყველება", lead:"ტექსტს ბგერებად აქცევს და ხმას ფორმულებით ქმნის, ჩანაწერის გარეშე.", fields:[text("text", "ტექსტი")], examples:[["ექიმმა პაციენტს პრეპარატი დაუნიშნა."],["გამარჯობა, როგორ ხართ?"]],
+    async run(v) {
+      const g = await api("POST", "/speech/g2p", {text:v.text}), wav = await api("POST", "/speech/synthesize", {text:v.text}), f = await api("POST", "/speech/features", wav);
+      const syllable = (s, w) => [...s].map(c => w.ejectives.includes(c) ? `<u>${esc(c)}</u>` : esc(c)).join("");
+      return {raw:{g2p:g, features:f}, after:() => startPlayer(wav), html:`<div class="player"><button type="button" id="play"></button><canvas id="wave" role="img" aria-label="ხმის ტალღა"></canvas></div><p class="note" id="sound"></p>`
+        + `<h3>მარცვლები და ბგერები</h3><ul class="sounds">${g.words.map(w => `<li><b>${w.syllables.map(s => syllable(s, w)).join("<i>·</i>")}</b><span>${esc(w.ipa)}</span></li>`).join("")}</ul>${g.total_ejectives ? `<p class="note">ხაზგასმული ასოები აბრუპტივებია, ანუ მკვეთრი თანხმოვნები.</p>` : ""}`
+        + `<h3>ხმის მონაცემები</h3>` + facts([["ხანგრძლივობა", f.duration_sec.toFixed(2) + " წამი"], ["მარცვალი", g.total_syllables], ["აბრუპტივი", g.total_ejectives], ["MFCC ცხრილი", f.mfcc_shape.join(" × ")]])};
+    }},
+  {group:"შედეგი", title:"შეფასება", lead:"სისტემას საკონტროლო წინადადებებზე ამოწმებს. პირველ გაშვებას დაახლოებით 25 წამი სჭირდება.", fields:[], examples:[], slow:true,
+    async run() {
+      const r = await api("GET", "/evaluate/benchmark"), h = r.heldout, row = (name, metric, value, n, percent = true) => ({name:`${name} <small>${metric}</small>`, value, of:1, label:percent ? (100 * value).toFixed(1) + "%" : value.toFixed(3), tip:`${n} მაგალითი`});
+      return {raw:r, html:`<h3>საკონტროლო ნაკრები: რაც გრძელია ზოლი, მით უკეთესია</h3>` + bars([
+        row("მართლწერა", "F1", h.spelling.f1, h.spelling.cases), row("როლები", "F1", h.roles.f1, h.roles.cases), row("კითხვა-პასუხი", "ზუსტი პასუხი", h.questions.exact_match, h.questions.cases),
+        row("მტკიცების შემოწმება", "სიზუსტე", h.claims.accuracy, h.claims.cases), row("ლოგიკური ფორმულა", "ზუსტი დამთხვევა", h.fol.exact, h.fol.cases), row("თარგმანი", "BLEU", h.translation.bleu, h.translation.cases, false), row("რეფერირება", "ROUGE-1", h.summaries.rouge1, h.summaries.cases, false)])
+        + `<h3>ხმის ამოცნობა: რაც ნაკლებია შეცდომა, მით უკეთესია</h3>` + facts([["WER, სუფთა სინთეზური ხმა", h.asr.clean.wer.toFixed(4)], ["WER, ხმაურიანი ჩანაწერი (10 დბ)", h.asr.snr10.wer.toFixed(4)]])
+        + `<h3>რამდენ მაგალითზე შემოწმდა</h3>` + facts([["მართლწერა", h.spelling.cases], ["როლები", h.roles.cases], ["კითხვა-პასუხი", h.questions.cases], ["მტკიცება", h.claims.cases], ["ფორმულა", h.fol.cases], ["თარგმანი", h.translation.cases], ["რეფერირება", h.summaries.cases], ["ხმის ამოცნობა", h.asr.sentences]]) + `<p class="note" style="margin-top:20px">ნაკრები პატარაა, ამიტომ 100% უშეცდომობას არ ნიშნავს.</p>`};
+    }},
+];
+
+// ---------- page state ----------
+
+let current = -1, ticket = 0;
+const values = () => Object.fromEntries(MODULES[current].fields.map(f => [f.name, $("f_" + f.name).value]));
+
+/** Marks the menu and drops late answers. The only writer of `current`. */
+function go(index) {
+  current = index; ticket++;
+  document.querySelectorAll("#menu li").forEach((li, i) => { li.firstChild.setAttribute("aria-current", i === index); if (i === index) li.classList.add("seen"); });
+  history.replaceState(null, "", "#" + (index + 1)); scrollTo(0, 0);
+}
+
+/** First page: one sentence as roles, formula and English, computed live. */
+async function openHome() {
+  go(-1);
+  const mine = ticket, sample = "ექიმმა პაციენტს პრეპარატი დაუნიშნა.";
+  $("main").innerHTML = `<section class="start"><h1>ქართული სამედიცინო და სამართლებრივი ტექსტის დამუშავება</h1><p>ანრი ცეცხლაშვილი, ჯგუფი 8576. საქართველოს ტექნიკური უნივერსიტეტი.</p><button class="go" id="begin">დემოს დაწყება</button></section><section class="stage" id="out"></section>`;
+  $("begin").onclick = () => openModule(0);
+  try {
+    const [roles, fol, mt] = await Promise.all([api("POST", "/semantics/roles", {text:sample}), api("POST", "/fol/translate", {text:sample}), api("POST", "/mt/translate", {text:sample, direction:"ka-en"})]);
+    if (mine !== ticket) return;
+    const byWord = rolesByWord(roles.clauses), {src, dst, pairs} = pairTokens(sample, mt.translation_en, mt.alignments), colorOf = w => byWord[plain(w)] ? roleColor(byWord[plain(w)]) : "var(--ink)";
+    const lemmas = Object.fromEntries(mt.alignments.map(a => [a.target, colorOf(a.source)]));
+    const paint = (ws, k) => ws.map((w, i) => { const p = pairs.find(q => q[k] === i); return p ? `<span class="tag" style="--c:${colorOf(src[p[0]])}">${esc(w.replace(/[.,]$/, ""))}</span>${esc((/[.,]$/.exec(w) || [""])[0])}` : esc(w); }).join(" ");
+    $("out").innerHTML = `<dl class="trio"><div><dt>ერთი წინადადება</dt><dd class="say">${paint(src, 0)}</dd></div><div><dt>ლოგიკის ენაზე</dt><dd>${formula(fol.fol_formula, lemmas)}</dd></div><div><dt>ინგლისურად</dt><dd class="say">${paint(dst, 1)}</dd></div></dl>`
+      + `<ul class="key">${[["Agent","ვინ"],["Recipient","ვის"],["Patient","რა"]].map(([k, t]) => `<li><span class="dot" style="--c:${roleColor(k)}"></span>${t}</li>`).join("")}<li><span class="dot" style="--c:var(--ink)"></span>რა მოიმოქმედა</li></ul>`;
+  } catch (e) { if (mine === ticket) $("out").innerHTML = `<p class="error">${esc(e.message)}</p>`; }
+}
+
+/** Shows module `index` with its first example filled in. */
+function openModule(index) {
+  go(index);
+  const m = MODULES[index], next = MODULES[index + 1];
+  $("main").innerHTML = `<section class="ask"><h1>${m.title}</h1><p class="lead">${m.lead}</p><form id="form"><div class="entry"><div id="fields"></div><button class="go" id="go">გაშვება</button></div><div class="examples" id="examples"></div></form></section>
+    <section class="stage" id="out" aria-live="polite"><p class="hint">შედეგი აქ გამოჩნდება.</p></section>
+    <footer class="foot"><div><button id="prev">← ${index ? MODULES[index - 1].title : "პირველი გვერდი"}</button>${next ? `<button id="next">${next.title} →</button>` : ""}</div></footer>`;
+  $("fields").innerHTML = m.fields.map(f => `<label>${f.label}${f.rows ? `<textarea id="f_${f.name}" rows="${f.rows}" spellcheck="false" required></textarea>` : `<input id="f_${f.name}" autocomplete="off" spellcheck="false" required>`}</label>`).join("");
+  const grow = () => $("fields").querySelectorAll("textarea").forEach(a => { a.style.height = "auto"; a.style.height = a.scrollHeight + 3 + "px"; });
+  const fill = i => { const e = m.examples[i], parts = m.fields.length > 1 ? e[0].split("|") : [e[0]]; m.fields.forEach((f, k) => { $("f_" + f.name).value = parts[k]; }); [...$("examples").children].forEach((b, k) => b.setAttribute("aria-pressed", k === i)); grow(); };
+  m.examples.forEach((e, i) => { const b = document.createElement("button"); b.type = "button"; b.textContent = e[1] || e[0]; b.onclick = () => { fill(i); runModule(); }; $("examples").append(b); });
+  if (m.examples.length) fill(0);
+  $("form").onsubmit = e => { e.preventDefault(); runModule(); };
+  $("form").oninput = () => { grow(); [...$("examples").children].forEach(b => b.setAttribute("aria-pressed", false)); };
+  $("form").onkeydown = e => { if (e.key === "Enter" && !e.shiftKey && e.target.tagName === "TEXTAREA" && e.target.id !== "f_premises") { e.preventDefault(); $("form").requestSubmit(); } };
+  $("prev").onclick = () => index ? openModule(index - 1) : openHome();
+  if (next) $("next").onclick = () => openModule(index + 1);
+}
+
+/** Runs the open module: the only writer of the result area. A late answer of a left module is dropped. */
+async function runModule() {
+  const mine = ++ticket, out = $("out"), button = $("go"), m = MODULES[current], t0 = Date.now();
+  button.disabled = true; out.innerHTML = `<p class="hint" id="wait">მუშავდება…</p>`;
+  const clock = m.slow && setInterval(() => { if ($("wait")) $("wait").textContent = `მუშავდება… ${Math.round((Date.now() - t0) / 1000)} წამი`; }, 1000);
+  try {
+    const r = await m.run(values());
+    if (mine !== ticket) return;
+    out.innerHTML = r.html + `<details><summary>ტექნიკური პასუხი (JSON)</summary><pre>${esc(JSON.stringify(r.raw, null, 2))}</pre></details>`;
+    r.after?.();
+  } catch (e) { if (mine === ticket) out.innerHTML = `<p class="error">${esc(e.message)}</p>`; }
+  finally { clearInterval(clock); if (mine === ticket) button.disabled = false; }
+}
+
+$("menu").innerHTML = MODULES.map((m, i) => `${m.group ? `${i ? "</ol>" : ""}<h2>${m.group}</h2><ol>` : ""}<li class="${i ? "" : "first"}${i === MODULES.length - 1 ? " final" : ""}"><button><i>${i + 1}</i>${m.title}</button></li>`).join("") + "</ol>";
+document.querySelectorAll("#menu li").forEach((li, i) => { li.firstChild.onclick = () => openModule(i); });
+$("home").onclick = openHome;
+addEventListener("keydown", e => {
+  if (e.ctrlKey || e.altKey || e.metaKey || /^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
+  if (e.key === "ArrowRight" && current < MODULES.length - 1) openModule(current + 1);
+  if (e.key === "ArrowLeft" && current >= 0) current ? openModule(current - 1) : openHome();
+});
+const wanted = parseInt(location.hash.slice(1), 10) - 1;
+MODULES[wanted] ? openModule(wanted) : openHome();
+</script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+# Keep every file byte for byte: data/eval/heldout.json is protected by a checksum,
+# and Windows line-ending conversion would break it.
+* -text

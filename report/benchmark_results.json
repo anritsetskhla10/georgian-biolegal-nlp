@@ -1,0 +1,437 @@
+{
+ "corpus": {
+  "total_sentences": 120,
+  "total_tokens": 1360,
+  "unique_lemmas": 456,
+  "type_token_ratio": 0.5888
+ },
+ "sanity": {
+  "fst_roundtrip": 1.0,
+  "fst_forms_tested": 98,
+  "fst_states": 31015,
+  "fst_arcs": 35537,
+  "corpus_pos_agreement": 0.9975,
+  "corpus_case_agreement": 0.9988,
+  "corpus_lemma_agreement": 0.9925,
+  "dependency_trees_valid": 1.0,
+  "spellchecker_false_alarms_on_corpus": 0.0,
+  "fol_reparse_rate": 1.0
+ },
+ "development": {
+  "spelling": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "sentence_accuracy": 1.0,
+   "cases": 35,
+   "clean_cases": 8,
+   "errors": []
+  },
+  "questions": {
+   "evidence": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "answerability_accuracy": 1.0,
+   "cases": 10,
+   "errors": [],
+   "exact_match": 1.0,
+   "token_f1": 1.0
+  },
+  "claims": {
+   "accuracy": 1.0,
+   "macro_f1": 1.0,
+   "cases": 14,
+   "majority_baseline": 0.4286,
+   "errors": []
+  },
+  "translation": {
+   "bleu": 0.7618,
+   "chrf": 0.9623,
+   "cases": 6,
+   "samples": [
+    {
+     "source": "ექიმმა პაციენტს ახალი პრეპარატი დაუნიშნა.",
+     "output": "The doctor prescribed the patient a new drug.",
+     "reference": "The doctor prescribed the patient a new drug."
+    },
+    {
+     "source": "ყველა პაციენტს აქვს ინფორმირებული თანხმობის უფლება.",
+     "output": "Every patient has the right of informed consent.",
+     "reference": "Every patient has the right of informed consent."
+    },
+    {
+     "source": "ეთიკის კომიტეტმა დაამტკიცა კლინიკური კვლევის პროტოკოლი.",
+     "output": "The ethics committee approved the protocol of the clinical trial.",
+     "reference": "The ethics committee approved the clinical trial protocol."
+    },
+    {
+     "source": "სამედიცინო ჩარევა დაუშვებელია პაციენტის წერილობითი ინფორმირებული თანხმობის გარეშე.",
+     "output": "The medical intervention is impermissible without the written informed consent of the patient.",
+     "reference": "Medical intervention is impermissible without written informed consent of the patient."
+    },
+    {
+     "source": "ყველა ექიმი ვალდებულია დაიცვას სამედიცინო საიდუმლოება.",
+     "output": "Every doctor is obligated to protect medical confidentiality.",
+     "reference": "Every doctor is obligated to protect medical confidentiality."
+    },
+    {
+     "source": "კარდიოპრო პრეპარატი ამცირებს არტერიულ წნევას.",
+     "output": "The drug CardioPro reduces arterial pressure.",
+     "reference": "CardioPro drug reduces arterial pressure."
+    }
+   ]
+  },
+  "qa_dataset": {
+   "evidence": {
+    "precision": 0.9444,
+    "recall": 0.9444,
+    "f1": 0.9444
+   },
+   "answerability_accuracy": 1.0,
+   "cases": 12,
+   "errors": [
+    {
+     "question": "თუ კლინიკამ პაციენტის დიაგნოზი მესამე პირს ნებართვის გარეშე გაუმჟღავნა, რა სამართლებრივი პასუხისმგებლობა დგება?",
+     "gold": [
+      "DLG-005",
+      "LEG-009"
+     ],
+     "predicted": [
+      "DLG-005",
+      "LEG-045"
+     ],
+     "gold_answer": "",
+     "answer": "სამართლებრივი პასუხისმგებლობა"
+    }
+   ]
+  },
+  "qa_multi_hop": {
+   "evidence": {
+    "precision": 0.9167,
+    "recall": 0.9167,
+    "f1": 0.9167
+   },
+   "answerability_accuracy": 1.0,
+   "cases": 6,
+   "errors": [
+    {
+     "question": "თუ კლინიკამ პაციენტის დიაგნოზი მესამე პირს ნებართვის გარეშე გაუმჟღავნა, რა სამართლებრივი პასუხისმგებლობა დგება?",
+     "gold": [
+      "DLG-005",
+      "LEG-009"
+     ],
+     "predicted": [
+      "DLG-005",
+      "LEG-045"
+     ],
+     "gold_answer": "",
+     "answer": "სამართლებრივი პასუხისმგებლობა"
+    }
+   ]
+  },
+  "retrieval": {
+   "bm25": {
+    "recall_at_5": 0.9737,
+    "mrr": 0.9737
+   },
+   "tfidf": {
+    "recall_at_5": 0.9737,
+    "mrr": 0.9737
+   },
+   "lsa": {
+    "recall_at_5": 0.9737,
+    "mrr": 0.9737
+   },
+   "bm25+tfidf": {
+    "recall_at_5": 0.9737,
+    "mrr": 1.0
+   },
+   "bm25+tfidf+lsa": {
+    "recall_at_5": 0.9737,
+    "mrr": 0.9737
+   }
+  },
+  "asr": {
+   "vocabulary": 63,
+   "sentences": 6,
+   "speech": "synthetic",
+   "test_voice": "C",
+   "clean": {
+    "wer": 0.0,
+    "cer": 0.0
+   },
+   "snr20": {
+    "wer": 0.0,
+    "cer": 0.0
+   },
+   "snr10": {
+    "wer": 0.1304,
+    "cer": 0.0843
+   }
+  }
+ },
+ "heldout": {
+  "spelling": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "sentence_accuracy": 1.0,
+   "cases": 31,
+   "clean_cases": 12,
+   "errors": []
+  },
+  "roles": {
+   "precision": 1.0,
+   "recall": 0.9655,
+   "f1": 0.9825,
+   "cases": 10,
+   "errors": [
+    {
+     "text": "ქირურგმა, რომელმაც პაციენტი შეამოწმა, ოპერაცია დანიშნა.",
+     "missed": [
+      [
+       "Agent",
+       "რომელმაც"
+      ]
+     ],
+     "spurious": []
+    }
+   ]
+  },
+  "word_order": {
+   "accuracy": 1.0,
+   "variants": 9
+  },
+  "polypersonal": {
+   "first_reading_accuracy": 1.0,
+   "any_reading_accuracy": 1.0,
+   "cases": 8,
+   "errors": []
+  },
+  "questions": {
+   "evidence": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "answerability_accuracy": 1.0,
+   "cases": 8,
+   "errors": [
+    {
+     "question": "რას კრძალავს კანონი სპეციალური ნებართვის გარეშე?",
+     "gold": [
+      "LEG-029"
+     ],
+     "predicted": [
+      "LEG-029"
+     ],
+     "gold_answer": "არარეგისტრირებული პრეპარატის გამოყენებას",
+     "answer": "კანონი კრძალავს არარეგისტრირებული პრეპარატის გამოყენებას სპეციალური ნებართვის გარეშე"
+    }
+   ],
+   "exact_match": 0.875,
+   "token_f1": 0.9432
+  },
+  "claims": {
+   "accuracy": 1.0,
+   "macro_f1": 1.0,
+   "cases": 9,
+   "majority_baseline": 0.4444,
+   "errors": []
+  },
+  "fol": {
+   "exact": 1.0,
+   "logically_equivalent": 1.0,
+   "cases": 8,
+   "errors": []
+  },
+  "entailment": {
+   "accuracy": 1.0,
+   "cases": 5,
+   "errors": []
+  },
+  "translation": {
+   "bleu": 0.7173,
+   "chrf": 0.8984,
+   "cases": 12,
+   "samples": [
+    {
+     "source": "მოსამართლემ იურისტს დოკუმენტი გადასცა.",
+     "output": "The judge gave the lawyer the document.",
+     "reference": "The judge gave the document to the lawyer."
+    },
+    {
+     "source": "ექიმი ამოწმებს პაციენტის დიაგნოზს.",
+     "output": "The doctor verifies the diagnosis of the patient.",
+     "reference": "The doctor verifies the diagnosis of the patient."
+    },
+    {
+     "source": "კომისიამ შეაფასა ახალი მეთოდი.",
+     "output": "The commission evaluated a new method.",
+     "reference": "The commission evaluated the new method."
+    },
+    {
+     "source": "ყველა პაციენტი იღებს წამალს.",
+     "output": "Every patient receives the medicine.",
+     "reference": "Every patient receives the medicine."
+    },
+    {
+     "source": "ვაქცინამ შეამცირა ინფექციის რისკი.",
+     "output": "The vaccine reduced the infection risk.",
+     "reference": "The vaccine reduced the risk of the infection."
+    },
+    {
+     "source": "იურისტი არ იცავს კლინიკას.",
+     "output": "The lawyer does not protect the clinic.",
+     "reference": "The lawyer does not protect the clinic."
+    },
+    {
+     "source": "მკვლევარებმა დაადასტურეს პრეპარატის ეფექტურობა.",
+     "output": "Researchers confirmed drug efficacy.",
+     "reference": "The researchers confirmed the efficacy of the drug."
+    },
+    {
+     "source": "ექიმი ვალდებულია დაიცვას კანონი.",
+     "output": "The doctor is obligated to protect the law.",
+     "reference": "The doctor is obligated to protect the law."
+    },
+    {
+     "source": "თუ პრეპარატი იწვევს ალერგიას, ექიმი აჩერებს მკურნალობას.",
+     "output": "If a drug causes the allergy, the doctor halts treatment.",
+     "reference": "If the drug causes the allergy, the doctor halts the treatment."
+    },
+    {
+     "source": "ლაბორატორიაში ინახება სისხლის ნიმუშები.",
+     "output": "Blood samples are stored in the laboratory.",
+     "reference": "The blood samples are stored in the laboratory."
+    },
+    {
+     "source": "პაციენტს სჭირდება გადაუდებელი ოპერაცია.",
+     "output": "The patient needs emergency surgery.",
+     "reference": "The patient needs an emergency surgery."
+    },
+    {
+     "source": "სასამართლომ დააკისრა საავადმყოფოს მაღალი ჯარიმა.",
+     "output": "The court imposed a high fine on the hospital.",
+     "reference": "The court imposed a high fine on the hospital."
+    }
+   ]
+  },
+  "summaries": {
+   "rouge1": 0.3674,
+   "rougeL": 0.2788,
+   "lead_rouge1": 0.4225,
+   "lead_rougeL": 0.326,
+   "cases": 3
+  },
+  "excluded_overlap": [
+   "იურისტმა ამზადებს საჩივარს.",
+   "სად ინახება სამედიცინო ჩანაწერები?",
+   "ვინ დააკისრა კლინიკას კომპენსაცია?",
+   "ვაქცინამ შეამცირა ანტისხეულების კონცენტრაცია."
+  ],
+  "retrieval": {
+   "bm25": {
+    "recall_at_5": 1.0,
+    "mrr": 1.0
+   },
+   "tfidf": {
+    "recall_at_5": 1.0,
+    "mrr": 1.0
+   },
+   "lsa": {
+    "recall_at_5": 1.0,
+    "mrr": 1.0
+   },
+   "bm25+tfidf": {
+    "recall_at_5": 1.0,
+    "mrr": 1.0
+   },
+   "bm25+tfidf+lsa": {
+    "recall_at_5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "oov": {
+   "tokens": 242,
+   "oov_rate": 0.0,
+   "oov_words": []
+  },
+  "asr": {
+   "vocabulary": 90,
+   "sentences": 12,
+   "speech": "synthetic",
+   "test_voice": "C",
+   "clean": {
+    "wer": 0.0385,
+    "cer": 0.0075
+   },
+   "snr20": {
+    "wer": 0.0962,
+    "cer": 0.0176
+   },
+   "snr10": {
+    "wer": 0.1731,
+    "cer": 0.0377
+   }
+  }
+ },
+ "lexicon_stress": [
+  {
+   "removed": 0.1,
+   "seeds": 3,
+   "oov_rate": 0.0728,
+   "spelling_f1": 0.9444,
+   "roles_f1": 0.9825,
+   "qa_evidence_f1": 0.9394,
+   "claims_accuracy": 0.8889
+  },
+  {
+   "removed": 0.3,
+   "seeds": 3,
+   "oov_rate": 0.1987,
+   "spelling_f1": 0.8716,
+   "roles_f1": 0.9569,
+   "qa_evidence_f1": 0.903,
+   "claims_accuracy": 0.7778
+  }
+ ],
+ "open_vocabulary": {
+  "tokens": 75,
+  "oov_rate": 0.3333,
+  "oov_words": [
+   "არც",
+   "გადაჭარბებული",
+   "გამოწერა",
+   "გამოჯანმრთელდება",
+   "გართულდება",
+   "გაუზომა",
+   "გაუკეთდა",
+   "დაურეკა",
+   "ვაქცინაციის",
+   "იცოდა",
+   "კანონპროექტი",
+   "მიეწოდებათ",
+   "მკურნალმა",
+   "მოზარდებს",
+   "მომსახურებას",
+   "მოსარჩელემ",
+   "მოსმენით",
+   "ნათესავებს",
+   "პარლამენტმა",
+   "რეზისტენტობას",
+   "სარჩელი",
+   "სისუსტე",
+   "სტომატოლოგიურ",
+   "ფარავს"
+  ],
+  "sentences": 12,
+  "clauses_with_predicate": 0.9375,
+  "fol_coverage": 0.9167
+ },
+ "recordings": {
+  "available": false
+ }
+}

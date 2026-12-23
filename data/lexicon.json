@@ -1,0 +1,4504 @@
+{
+ "metadata": {
+  "name": "Georgian Biolegal Lexicon",
+  "version": "2.0.0",
+  "generated_by": "scripts/build_lexicon.py"
+ },
+ "nouns": [
+  {
+   "lemma": "ექიმი",
+   "en": "doctor",
+   "animacy": "animate",
+   "en_pl": "doctors"
+  },
+  {
+   "lemma": "პაციენტი",
+   "en": "patient",
+   "animacy": "animate",
+   "en_pl": "patients"
+  },
+  {
+   "lemma": "იურისტი",
+   "en": "lawyer",
+   "animacy": "animate",
+   "en_pl": "lawyers"
+  },
+  {
+   "lemma": "მკვლევარი",
+   "en": "researcher",
+   "animacy": "animate",
+   "en_pl": "researchers"
+  },
+  {
+   "lemma": "მეცნიერი",
+   "en": "scientist",
+   "animacy": "animate",
+   "en_pl": "scientists"
+  },
+  {
+   "lemma": "ფარმაცევტი",
+   "en": "pharmacist",
+   "animacy": "animate",
+   "en_pl": "pharmacists"
+  },
+  {
+   "lemma": "ქირურგი",
+   "en": "surgeon",
+   "animacy": "animate",
+   "en_pl": "surgeons"
+  },
+  {
+   "lemma": "ექსპერტი",
+   "en": "expert",
+   "animacy": "animate",
+   "en_pl": "experts"
+  },
+  {
+   "lemma": "მოსამართლე",
+   "en": "judge",
+   "animacy": "animate",
+   "en_pl": "judges"
+  },
+  {
+   "lemma": "მეურვე",
+   "en": "guardian",
+   "animacy": "animate",
+   "en_pl": "guardians"
+  },
+  {
+   "lemma": "მოქალაქე",
+   "en": "citizen",
+   "animacy": "animate",
+   "en_pl": "citizens"
+  },
+  {
+   "lemma": "მოხალისე",
+   "en": "volunteer",
+   "animacy": "animate",
+   "en_pl": "volunteers"
+  },
+  {
+   "lemma": "პირი",
+   "en": "person",
+   "animacy": "animate",
+   "en_pl": "persons"
+  },
+  {
+   "lemma": "ბატონი",
+   "en": "sir",
+   "animacy": "animate",
+   "en_pl": "sirs"
+  },
+  {
+   "lemma": "სტუდენტი",
+   "en": "student",
+   "animacy": "animate",
+   "en_pl": "students"
+  },
+  {
+   "lemma": "მასწავლებელი",
+   "en": "teacher",
+   "animacy": "animate",
+   "sync": "მასწავლებლ",
+   "en_pl": "teachers"
+  },
+  {
+   "lemma": "მოწმე",
+   "en": "witness",
+   "animacy": "animate",
+   "en_pl": "witnesss"
+  },
+  {
+   "lemma": "ბავშვი",
+   "en": "child",
+   "en_pl": "children",
+   "animacy": "animate"
+  },
+  {
+   "lemma": "დედა",
+   "en": "mother",
+   "animacy": "animate",
+   "en_pl": "mothers"
+  },
+  {
+   "lemma": "მამა",
+   "en": "father",
+   "animacy": "animate",
+   "en_pl": "fathers"
+  },
+  {
+   "lemma": "შვილი",
+   "en": "child",
+   "en_pl": "children",
+   "animacy": "animate"
+  },
+  {
+   "lemma": "ქალი",
+   "en": "woman",
+   "en_pl": "women",
+   "animacy": "animate"
+  },
+  {
+   "lemma": "კაცი",
+   "en": "man",
+   "en_pl": "men",
+   "animacy": "animate"
+  },
+  {
+   "lemma": "ადამიანი",
+   "en": "human",
+   "animacy": "animate",
+   "en_pl": "humans"
+  },
+  {
+   "lemma": "ექთანი",
+   "en": "nurse",
+   "animacy": "animate",
+   "sync": "ექთნ",
+   "en_pl": "nurses"
+  },
+  {
+   "lemma": "სპეციალისტი",
+   "en": "specialist",
+   "animacy": "animate",
+   "en_pl": "specialists"
+  },
+  {
+   "lemma": "პროფესორი",
+   "en": "professor",
+   "animacy": "animate",
+   "en_pl": "professors"
+  },
+  {
+   "lemma": "ადვოკატი",
+   "en": "attorney",
+   "animacy": "animate",
+   "en_pl": "attorneys"
+  },
+  {
+   "lemma": "პროკურორი",
+   "en": "prosecutor",
+   "animacy": "animate",
+   "en_pl": "prosecutors"
+  },
+  {
+   "lemma": "მონაწილე",
+   "en": "participant",
+   "animacy": "animate",
+   "en_pl": "participants"
+  },
+  {
+   "lemma": "ავტორი",
+   "en": "author",
+   "animacy": "animate",
+   "en_pl": "authors"
+  },
+  {
+   "lemma": "კანონი",
+   "en": "law",
+   "en_pl": "laws",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "უფლება",
+   "en": "right",
+   "en_pl": "rights",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ვალდებულება",
+   "en": "obligation",
+   "en_pl": "obligations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "თანხმობა",
+   "en": "consent",
+   "en_pl": "consents",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "საიდუმლოება",
+   "en": "confidentiality",
+   "en_pl": "secrets",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პასუხისმგებლობა",
+   "en": "liability",
+   "en_pl": "liabilities",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კომპენსაცია",
+   "en": "compensation",
+   "en_pl": "compensations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "საჩივარი",
+   "en": "complaint",
+   "sync": "საჩივრ",
+   "en_pl": "complaints",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სასამართლო",
+   "en": "court",
+   "animacy": "organisation",
+   "en_pl": "courts"
+  },
+  {
+   "lemma": "კომიტეტი",
+   "en": "committee",
+   "animacy": "organisation",
+   "en_pl": "committees"
+  },
+  {
+   "lemma": "კომისია",
+   "en": "commission",
+   "animacy": "organisation",
+   "en_pl": "commissions"
+  },
+  {
+   "lemma": "სამინისტრო",
+   "en": "ministry",
+   "en_pl": "ministries",
+   "animacy": "organisation"
+  },
+  {
+   "lemma": "სააგენტო",
+   "en": "agency",
+   "en_pl": "agencies",
+   "animacy": "organisation"
+  },
+  {
+   "lemma": "კომპანია",
+   "en": "company",
+   "en_pl": "companies",
+   "animacy": "organisation"
+  },
+  {
+   "lemma": "სპონსორი",
+   "en": "sponsor",
+   "animacy": "organisation",
+   "en_pl": "sponsors"
+  },
+  {
+   "lemma": "დაწესებულება",
+   "en": "institution",
+   "animacy": "organisation",
+   "en_pl": "institutions"
+  },
+  {
+   "lemma": "კლინიკა",
+   "en": "clinic",
+   "animacy": "organisation",
+   "en_pl": "clinics"
+  },
+  {
+   "lemma": "საავადმყოფო",
+   "en": "hospital",
+   "animacy": "organisation",
+   "en_pl": "hospitals"
+  },
+  {
+   "lemma": "ლაბორატორია",
+   "en": "laboratory",
+   "en_pl": "laboratories",
+   "animacy": "organisation"
+  },
+  {
+   "lemma": "ცენტრი",
+   "en": "center",
+   "animacy": "organisation",
+   "en_pl": "centers"
+  },
+  {
+   "lemma": "უნივერსიტეტი",
+   "en": "university",
+   "en_pl": "universities",
+   "animacy": "organisation"
+  },
+  {
+   "lemma": "მხარე",
+   "en": "party",
+   "en_pl": "parties",
+   "animacy": "organisation"
+  },
+  {
+   "lemma": "პროტოკოლი",
+   "en": "protocol",
+   "en_pl": "protocols",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ნორმა",
+   "en": "norm",
+   "en_pl": "norms",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მუხლი",
+   "en": "article",
+   "en_pl": "articles",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კოდექსი",
+   "en": "code",
+   "en_pl": "codes",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დოკუმენტი",
+   "en": "document",
+   "en_pl": "documents",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დოკუმენტაცია",
+   "en": "documentation",
+   "en_pl": "documentations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ჩანაწერი",
+   "en": "record",
+   "en_pl": "records",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მონაცემი",
+   "en": "data",
+   "en_pl": "data",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ინფორმაცია",
+   "en": "information",
+   "en_pl": "information",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დასკვნა",
+   "en": "conclusion",
+   "en_pl": "conclusions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დაცვა",
+   "en": "protection",
+   "en_pl": "protections",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დარღვევა",
+   "en": "violation",
+   "en_pl": "violations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ზიანი",
+   "en": "harm",
+   "en_pl": "harms",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სანქცია",
+   "en": "sanction",
+   "en_pl": "sanctions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ჯარიმა",
+   "en": "fine",
+   "en_pl": "fines",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ლიცენზია",
+   "en": "license",
+   "en_pl": "licenses",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ნებართვა",
+   "en": "permission",
+   "en_pl": "permissions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "წამალი",
+   "en": "medicine",
+   "sync": "წამლ",
+   "en_pl": "medicines",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პრეპარატი",
+   "en": "drug",
+   "en_pl": "drugs",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მედიკამენტი",
+   "en": "medication",
+   "en_pl": "medications",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ვაქცინა",
+   "en": "vaccine",
+   "en_pl": "vaccines",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ანტიბიოტიკი",
+   "en": "antibiotic",
+   "en_pl": "antibiotics",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ანტიკოაგულანტი",
+   "en": "anticoagulant",
+   "en_pl": "anticoagulants",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დოზა",
+   "en": "dose",
+   "en_pl": "doses",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ეფექტურობა",
+   "en": "efficacy",
+   "en_pl": "efficacies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ეფექტი",
+   "en": "effect",
+   "en_pl": "effects",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "უსაფრთხოება",
+   "en": "safety",
+   "en_pl": "safety",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "რეაქცია",
+   "en": "reaction",
+   "en_pl": "reactions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მოვლენა",
+   "en": "event",
+   "en_pl": "events",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "რისკი",
+   "en": "risk",
+   "en_pl": "risks",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სიმპტომი",
+   "en": "symptom",
+   "en_pl": "symptoms",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დიაგნოზი",
+   "en": "diagnosis",
+   "en_pl": "diagnoses",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დიაგნოსტიკა",
+   "en": "diagnostics",
+   "en_pl": "diagnostics",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ანალიზი",
+   "en": "analysis",
+   "en_pl": "analyses",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ტესტი",
+   "en": "test",
+   "en_pl": "tests",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ტესტირება",
+   "en": "testing",
+   "en_pl": "testings",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კვლევა",
+   "en": "study",
+   "en_pl": "studies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "თერაპია",
+   "en": "therapy",
+   "en_pl": "therapies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "იმუნოთერაპია",
+   "en": "immunotherapy",
+   "en_pl": "immunotherapies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ქიმიოთერაპია",
+   "en": "chemotherapy",
+   "en_pl": "chemotherapies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მკურნალობა",
+   "en": "treatment",
+   "en_pl": "treatments",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ოპერაცია",
+   "en": "surgery",
+   "en_pl": "surgeries",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პროცედურა",
+   "en": "procedure",
+   "en_pl": "procedures",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ჩარევა",
+   "en": "intervention",
+   "en_pl": "interventions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დაავადება",
+   "en": "disease",
+   "en_pl": "diseases",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ინფექცია",
+   "en": "infection",
+   "en_pl": "infections",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სიმსივნე",
+   "en": "tumor",
+   "en_pl": "tumors",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ბიომარკერი",
+   "en": "biomarker",
+   "en_pl": "biomarkers",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ბიოფსია",
+   "en": "biopsy",
+   "en_pl": "biopsies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პლაცებო",
+   "en": "placebo",
+   "en_pl": "placebos",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ჯგუფი",
+   "en": "group",
+   "en_pl": "groups",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "შედეგი",
+   "en": "result",
+   "en_pl": "results",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ფაზა",
+   "en": "phase",
+   "en_pl": "phases",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სისხლი",
+   "en": "blood",
+   "en_pl": "blood",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გული",
+   "en": "heart",
+   "en_pl": "hearts",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ღვიძლი",
+   "en": "liver",
+   "en_pl": "livers",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "თირკმელი",
+   "en": "kidney",
+   "sync": "თირკმლ",
+   "en_pl": "kidneys",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ტვინი",
+   "en": "brain",
+   "en_pl": "brains",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კუნთი",
+   "en": "muscle",
+   "en_pl": "muscles",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მუცელი",
+   "en": "abdomen",
+   "sync": "მუცლ",
+   "en_pl": "abdomens",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ღრუ",
+   "en": "cavity",
+   "en_pl": "cavities",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ეთიკა",
+   "en": "ethics",
+   "en_pl": "ethics",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ბიოეთიკა",
+   "en": "bioethics",
+   "en_pl": "bioethics",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ჯანმრთელობა",
+   "en": "health",
+   "en_pl": "health",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სიცოცხლე",
+   "en": "life",
+   "en_pl": "lives",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "თავი",
+   "en": "head",
+   "en_pl": "heads",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "წელი",
+   "en": "year",
+   "sync": "წლ",
+   "en_pl": "years",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "წელი",
+   "en": "lower back",
+   "en_pl": "lower backs",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ძალა",
+   "en": "force",
+   "en_pl": "forces",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სახე",
+   "en": "type",
+   "en_pl": "types",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ბარი",
+   "en": "bar",
+   "en_pl": "bars",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "რეცეპტი",
+   "en": "prescription",
+   "en_pl": "prescriptions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ანგარიში",
+   "en": "report",
+   "en_pl": "reports",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მონიტორინგი",
+   "en": "monitoring",
+   "en_pl": "monitoring",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სტატისტიკა",
+   "en": "statistics",
+   "en_pl": "statistics",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ტოქსიკურობა",
+   "en": "toxicity",
+   "en_pl": "toxicities",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "იმუნიტეტი",
+   "en": "immunity",
+   "en_pl": "immunities",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ალერგია",
+   "en": "allergy",
+   "en_pl": "allergies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ტკივილი",
+   "en": "pain",
+   "en_pl": "pains",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "წნევა",
+   "en": "pressure",
+   "en_pl": "pressures",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პროგნოზი",
+   "en": "prognosis",
+   "en_pl": "prognoses",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "რეაბილიტაცია",
+   "en": "rehabilitation",
+   "en_pl": "rehabilitations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გენეტიკა",
+   "en": "genetics",
+   "en_pl": "genetics",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ფარმაკოვიგილანსი",
+   "en": "pharmacovigilance",
+   "en_pl": "pharmacovigilances",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "უარი",
+   "en": "refusal",
+   "en_pl": "refusals",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ხელი",
+   "en": "hand",
+   "en_pl": "hands",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მდგომარეობა",
+   "en": "condition",
+   "en_pl": "conditions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გართულება",
+   "en": "complication",
+   "en_pl": "complications",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ინსტრუმენტი",
+   "en": "instrument",
+   "en_pl": "instruments",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ტომოგრაფია",
+   "en": "tomography",
+   "en_pl": "tomographies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მოთხოვნა",
+   "en": "request",
+   "en_pl": "requests",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გარანტია",
+   "en": "guarantee",
+   "en_pl": "guarantees",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სისტემა",
+   "en": "system",
+   "en_pl": "systems",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სტანდარტი",
+   "en": "standard",
+   "en_pl": "standards",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დონე",
+   "en": "level",
+   "en_pl": "levels",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "შეფასება",
+   "en": "evaluation",
+   "en_pl": "evaluations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "უჯრედი",
+   "en": "cell",
+   "en_pl": "cells",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ცილა",
+   "en": "protein",
+   "en_pl": "proteins",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ვირუსი",
+   "en": "virus",
+   "en_pl": "viruses",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ბაქტერია",
+   "en": "bacterium",
+   "en_pl": "bacteria",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ორგანო",
+   "en": "organ",
+   "en_pl": "organs",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ქსოვილი",
+   "en": "tissue",
+   "en_pl": "tissues",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ნიმუში",
+   "en": "sample",
+   "en_pl": "samples",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მეთოდი",
+   "en": "method",
+   "en_pl": "methods",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სამართალი",
+   "en": "justice",
+   "sync": "სამართლ",
+   "en_pl": "justices",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მიმოქცევა",
+   "en": "circulation",
+   "en_pl": "circulations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ფერმენტი",
+   "en": "enzyme",
+   "en_pl": "enzymes",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მომატება",
+   "en": "elevation",
+   "en_pl": "elevations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პროცენტი",
+   "en": "percent",
+   "en_pl": "percent",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "უკმარისობა",
+   "en": "insufficiency",
+   "en_pl": "insufficiencies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "განვითარება",
+   "en": "development",
+   "en_pl": "developments",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ჰოსპიტალიზაცია",
+   "en": "hospitalization",
+   "en_pl": "hospitalizations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ანტისხეული",
+   "en": "antibody",
+   "en_pl": "antibodies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კონცენტრაცია",
+   "en": "concentration",
+   "en_pl": "concentrations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ზომა",
+   "en": "size",
+   "en_pl": "sizes",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მდებარეობა",
+   "en": "location",
+   "en_pl": "locations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "განსხვავება",
+   "en": "difference",
+   "en_pl": "differences",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ფარმაკოკინეტიკა",
+   "en": "pharmacokinetics",
+   "en_pl": "pharmacokinetics",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ზრდა",
+   "en": "growth",
+   "en_pl": "growths",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კომბინაცია",
+   "en": "combination",
+   "en_pl": "combinations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "თავბრუსხვევა",
+   "en": "dizziness",
+   "en_pl": "dizziness",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დაზიანება",
+   "en": "injury",
+   "en_pl": "injuries",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სკრინინგი",
+   "en": "screening",
+   "en_pl": "screenings",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მუტაცია",
+   "en": "mutation",
+   "en_pl": "mutations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მგრძნობელობა",
+   "en": "sensitivity",
+   "en_pl": "sensitivities",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კურსი",
+   "en": "course",
+   "en_pl": "courses",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მოცულობა",
+   "en": "volume",
+   "en_pl": "volumes",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დაქვეითება",
+   "en": "decline",
+   "en_pl": "declines",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გამოვლენა",
+   "en": "detection",
+   "en_pl": "detections",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სიზუსტე",
+   "en": "accuracy",
+   "en_pl": "accuracies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პროცესი",
+   "en": "process",
+   "en_pl": "processes",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გამოკვლევა",
+   "en": "examination",
+   "en_pl": "examinations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ტრანსპლანტაცია",
+   "en": "transplantation",
+   "en_pl": "transplantations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კერა",
+   "en": "focus",
+   "en_pl": "foci",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გაზრდა",
+   "en": "increase",
+   "en_pl": "increases",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ორგანიზმი",
+   "en": "organism",
+   "en_pl": "organisms",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "საათი",
+   "en": "hour",
+   "sync": "საათ",
+   "en_pl": "hours",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "რეგისტრაცია",
+   "en": "registration",
+   "en_pl": "registrations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ხელსაწყო",
+   "en": "device",
+   "en_pl": "devices",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მაჩვენებელი",
+   "en": "indicator",
+   "sync": "მაჩვენებლ",
+   "en_pl": "indicators",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მილიმეტრი",
+   "en": "millimeter",
+   "en_pl": "millimeters",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ერთეული",
+   "en": "unit",
+   "en_pl": "units",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "რიტმი",
+   "en": "rhythm",
+   "en_pl": "rhythms",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მიღება",
+   "en": "intake",
+   "en_pl": "intakes",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ღირსება",
+   "en": "dignity",
+   "en_pl": "dignity",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ეტაპი",
+   "en": "stage",
+   "en_pl": "stages",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მონაწილეობა",
+   "en": "participation",
+   "en_pl": "participations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "აზრი",
+   "en": "opinion",
+   "en_pl": "opinions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ასლი",
+   "en": "copy",
+   "en_pl": "copies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დახმარება",
+   "en": "assistance",
+   "en_pl": "assistances",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დამუშავება",
+   "en": "processing",
+   "en_pl": "processings",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "შეცდომა",
+   "en": "error",
+   "en_pl": "errors",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "წესი",
+   "en": "rule",
+   "en_pl": "rules",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "რეგულირება",
+   "en": "regulation",
+   "en_pl": "regulations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ფორმა",
+   "en": "form",
+   "en_pl": "forms",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დავა",
+   "en": "dispute",
+   "en_pl": "disputes",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ჩატარება",
+   "en": "conduct",
+   "en_pl": "conducts",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სარგებელი",
+   "en": "benefit",
+   "sync": "სარგებლ",
+   "en_pl": "benefits",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დისკრიმინაცია",
+   "en": "discrimination",
+   "en_pl": "discriminations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დაზღვევა",
+   "en": "insurance",
+   "en_pl": "insurances",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გარდაცვალება",
+   "en": "death",
+   "en_pl": "deaths",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გამოყენება",
+   "en": "use",
+   "en_pl": "uses",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გამჟღავნება",
+   "en": "disclosure",
+   "en_pl": "disclosures",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "არქივი",
+   "en": "archive",
+   "en_pl": "archives",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დანიშვნა",
+   "en": "prescription",
+   "en_pl": "prescriptions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "შემთხვევა",
+   "en": "case",
+   "en_pl": "cases",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გაჟონვა",
+   "en": "leakage",
+   "en_pl": "leakages",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გადაცემა",
+   "en": "transfer",
+   "en_pl": "transfers",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დონაცია",
+   "en": "donation",
+   "en_pl": "donations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "შეწყვეტა",
+   "en": "termination",
+   "en_pl": "terminations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "განხილვა",
+   "en": "consideration",
+   "en_pl": "considerations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მომზადება",
+   "en": "preparation",
+   "en_pl": "preparations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დაუდევრობა",
+   "en": "negligence",
+   "en_pl": "negligences",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ხელმოწერა",
+   "en": "signature",
+   "en_pl": "signatures",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დრო",
+   "en": "time",
+   "en_pl": "times",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პროგრამა",
+   "en": "program",
+   "en_pl": "programs",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "თქმა",
+   "en": "telling",
+   "en_pl": "tellings",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გადმოცემა",
+   "en": "handover",
+   "en_pl": "handovers",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "საფრთხე",
+   "en": "threat",
+   "en_pl": "threats",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დღე",
+   "en": "day",
+   "en_pl": "days",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ღამე",
+   "en": "night",
+   "en_pl": "nights",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მადლობა",
+   "en": "thanks",
+   "en_pl": "thankss",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ტემპერატურა",
+   "en": "temperature",
+   "en_pl": "temperatures",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მტკიცებულება",
+   "en": "evidence",
+   "en_pl": "evidence",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მორალი",
+   "en": "morality",
+   "en_pl": "moralitys",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "რეჟიმი",
+   "en": "regimen",
+   "en_pl": "regimens",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ჰიპოთეზა",
+   "en": "hypothesis",
+   "en_pl": "hypotheses",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სიცხე",
+   "en": "fever",
+   "en_pl": "fevers",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კითხვა",
+   "en": "question",
+   "en_pl": "questions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პასუხი",
+   "en": "answer",
+   "en_pl": "answers",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "წიგნი",
+   "en": "book",
+   "en_pl": "books",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მანქანა",
+   "en": "car",
+   "en_pl": "cars",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სახლი",
+   "en": "house",
+   "en_pl": "houses",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ქალაქი",
+   "en": "city",
+   "en_pl": "cities",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ქვეყანა",
+   "en": "country",
+   "en_pl": "countries",
+   "sync": "ქვეყნ",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სამუშაო",
+   "en": "work",
+   "en_pl": "works",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "შენობა",
+   "en": "building",
+   "en_pl": "buildings",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ჰოსპისი",
+   "en": "hospice",
+   "en_pl": "hospices",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პალატა",
+   "en": "ward",
+   "en_pl": "wards",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მიკროსკოპი",
+   "en": "microscope",
+   "en_pl": "microscopes",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "გადაწყვეტილება",
+   "en": "decision",
+   "en_pl": "decisions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "განაჩენი",
+   "en": "verdict",
+   "en_pl": "verdicts",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ხელშეკრულება",
+   "en": "contract",
+   "en_pl": "contracts",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კონტრაქტი",
+   "en": "contract",
+   "en_pl": "contracts",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პოლისი",
+   "en": "policy",
+   "en_pl": "policies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ბალანსი",
+   "en": "balance",
+   "en_pl": "balances",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კლასი",
+   "en": "class",
+   "en_pl": "classes",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მაგიდა",
+   "en": "table",
+   "en_pl": "tables",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "წერილი",
+   "en": "letter",
+   "en_pl": "letters",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სტატია",
+   "en": "article",
+   "en_pl": "articles",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კონფერენცია",
+   "en": "conference",
+   "en_pl": "conferences",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პროექტი",
+   "en": "project",
+   "en_pl": "projects",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "პრობლემა",
+   "en": "problem",
+   "en_pl": "problems",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "საკითხი",
+   "en": "issue",
+   "en_pl": "issues",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მიზეზი",
+   "en": "cause",
+   "en_pl": "causes",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მიზანი",
+   "en": "goal",
+   "sync": "მიზნ",
+   "en_pl": "goals",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მოდელი",
+   "en": "model",
+   "en_pl": "models",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სიკვდილი",
+   "en": "death",
+   "en_pl": "deaths",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "მისვლა",
+   "en": "visit",
+   "en_pl": "visits",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ბარიერი",
+   "en": "barrier",
+   "en_pl": "barriers",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ვადა",
+   "en": "deadline",
+   "en_pl": "deadlines",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "აკრძალვა",
+   "en": "prohibition",
+   "en_pl": "prohibitions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "რჩევა",
+   "en": "advice",
+   "en_pl": "advice",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "შეთანხმება",
+   "en": "agreement",
+   "en_pl": "agreements",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კონტროლი",
+   "en": "control",
+   "en_pl": "controls",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ვიზიტი",
+   "en": "visit",
+   "en_pl": "visits",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კონსულტაცია",
+   "en": "consultation",
+   "en_pl": "consultations",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სპეციალობა",
+   "en": "specialty",
+   "en_pl": "specialties",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ხარისხი",
+   "en": "quality",
+   "en_pl": "qualities",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ფასი",
+   "en": "price",
+   "en_pl": "prices",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "თანხა",
+   "en": "amount",
+   "en_pl": "amounts",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ბიუჯეტი",
+   "en": "budget",
+   "en_pl": "budgets",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "აღჭურვილობა",
+   "en": "equipment",
+   "en_pl": "equipment",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ჭრილობა",
+   "en": "wound",
+   "en_pl": "wounds",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ძვალი",
+   "en": "bone",
+   "sync": "ძვლ",
+   "en_pl": "bones",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კანი",
+   "en": "skin",
+   "en_pl": "skins",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "თვალი",
+   "en": "eye",
+   "en_pl": "eyes",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ფილტვი",
+   "en": "lung",
+   "en_pl": "lungs",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კუჭი",
+   "en": "stomach",
+   "en_pl": "stomachs",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სხეული",
+   "en": "body",
+   "en_pl": "bodies",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კვება",
+   "en": "nutrition",
+   "en_pl": "nutritions",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ძილი",
+   "en": "sleep",
+   "en_pl": "sleeps",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ვიტამინი",
+   "en": "vitamin",
+   "en_pl": "vitamins",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ინსულინი",
+   "en": "insulin",
+   "en_pl": "insulins",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "შაქარი",
+   "en": "sugar",
+   "sync": "შაქრ",
+   "en_pl": "sugars",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "დიაბეტი",
+   "en": "diabetes",
+   "en_pl": "diabetes",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "სიკეთე",
+   "en": "good",
+   "en_pl": "goods",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "კარდიოპრო",
+   "en": "CardioPro",
+   "proper": true,
+   "en_pl": "CardioPros",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "იმუნოვექსი",
+   "en": "Immunovex",
+   "proper": true,
+   "en_pl": "Immunovexs",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ცეფაქსინი",
+   "en": "Cefaxin",
+   "proper": true,
+   "en_pl": "Cefaxins",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "ვიროგარდი",
+   "en": "ViroGard",
+   "proper": true,
+   "en_pl": "ViroGards",
+   "animacy": "inanimate"
+  },
+  {
+   "lemma": "საქართველო",
+   "en": "Georgia",
+   "proper": true,
+   "en_pl": "Georgias",
+   "animacy": "inanimate"
+  }
+ ],
+ "adjectives": [
+  {
+   "lemma": "კლინიკური",
+   "en": "clinical"
+  },
+  {
+   "lemma": "სამედიცინო",
+   "en": "medical"
+  },
+  {
+   "lemma": "ინფორმირებული",
+   "en": "informed"
+  },
+  {
+   "lemma": "წერილობითი",
+   "en": "written"
+  },
+  {
+   "lemma": "გვერდითი",
+   "en": "adverse"
+  },
+  {
+   "lemma": "მძიმე",
+   "en": "severe"
+  },
+  {
+   "lemma": "მსუბუქი",
+   "en": "mild"
+  },
+  {
+   "lemma": "ახალი",
+   "en": "new"
+  },
+  {
+   "lemma": "ძველი",
+   "en": "old"
+  },
+  {
+   "lemma": "სამართლებრივი",
+   "en": "legal"
+  },
+  {
+   "lemma": "კანონიერი",
+   "en": "lawful"
+  },
+  {
+   "lemma": "უკანონო",
+   "en": "unlawful"
+  },
+  {
+   "lemma": "ეთიკური",
+   "en": "ethical"
+  },
+  {
+   "lemma": "პერსონალური",
+   "en": "personal"
+  },
+  {
+   "lemma": "კონფიდენციალური",
+   "en": "confidential"
+  },
+  {
+   "lemma": "სავალდებულო",
+   "en": "mandatory"
+  },
+  {
+   "lemma": "ნებაყოფლობითი",
+   "en": "voluntary"
+  },
+  {
+   "lemma": "გადაუდებელი",
+   "en": "emergency",
+   "sync": "გადაუდებლ"
+  },
+  {
+   "lemma": "ალტერნატიული",
+   "en": "alternative"
+  },
+  {
+   "lemma": "დამოუკიდებელი",
+   "en": "independent",
+   "sync": "დამოუკიდებლ"
+  },
+  {
+   "lemma": "მაღალი",
+   "en": "high"
+  },
+  {
+   "lemma": "დაბალი",
+   "en": "low"
+  },
+  {
+   "lemma": "მწვავე",
+   "en": "acute"
+  },
+  {
+   "lemma": "ქრონიკული",
+   "en": "chronic"
+  },
+  {
+   "lemma": "ონკოლოგიური",
+   "en": "oncological"
+  },
+  {
+   "lemma": "კარდიოლოგიური",
+   "en": "cardiological"
+  },
+  {
+   "lemma": "იმუნოლოგიური",
+   "en": "immunological"
+  },
+  {
+   "lemma": "ბიოლოგიური",
+   "en": "biological"
+  },
+  {
+   "lemma": "გენეტიკური",
+   "en": "genetic"
+  },
+  {
+   "lemma": "დიაგნოსტიკური",
+   "en": "diagnostic"
+  },
+  {
+   "lemma": "თერაპიული",
+   "en": "therapeutic"
+  },
+  {
+   "lemma": "ფარმაკოლოგიური",
+   "en": "pharmacological"
+  },
+  {
+   "lemma": "რანდომიზებული",
+   "en": "randomized"
+  },
+  {
+   "lemma": "ორმაგი",
+   "en": "double"
+  },
+  {
+   "lemma": "ბრმა",
+   "en": "blind"
+  },
+  {
+   "lemma": "სტატისტიკური",
+   "en": "statistical"
+  },
+  {
+   "lemma": "მნიშვნელოვანი",
+   "en": "significant"
+  },
+  {
+   "lemma": "სრული",
+   "en": "complete"
+  },
+  {
+   "lemma": "ზუსტი",
+   "en": "accurate"
+  },
+  {
+   "lemma": "დროული",
+   "en": "timely"
+  },
+  {
+   "lemma": "უსაფრთხო",
+   "en": "safe"
+  },
+  {
+   "lemma": "ეფექტური",
+   "en": "effective"
+  },
+  {
+   "lemma": "პირველადი",
+   "en": "primary"
+  },
+  {
+   "lemma": "პირველი",
+   "en": "first"
+  },
+  {
+   "lemma": "მეორე",
+   "en": "second"
+  },
+  {
+   "lemma": "მესამე",
+   "en": "third"
+  },
+  {
+   "lemma": "მორალური",
+   "en": "moral"
+  },
+  {
+   "lemma": "მატერიალური",
+   "en": "material"
+  },
+  {
+   "lemma": "ადმინისტრაციული",
+   "en": "administrative"
+  },
+  {
+   "lemma": "სისხლისსამართლებრივი",
+   "en": "criminal"
+  },
+  {
+   "lemma": "სამოქალაქო",
+   "en": "civil"
+  },
+  {
+   "lemma": "ვალდებული",
+   "en": "obligated"
+  },
+  {
+   "lemma": "უფლებამოსილი",
+   "en": "authorized"
+  },
+  {
+   "lemma": "არასრულწლოვანი",
+   "en": "minor"
+  },
+  {
+   "lemma": "ქმედუუნარო",
+   "en": "incapacitated"
+  },
+  {
+   "lemma": "საჯარო",
+   "en": "public"
+  },
+  {
+   "lemma": "შინაგანი",
+   "en": "internal"
+  },
+  {
+   "lemma": "სისტემური",
+   "en": "systemic"
+  },
+  {
+   "lemma": "ლაბორატორიული",
+   "en": "laboratory"
+  },
+  {
+   "lemma": "მოლეკულური",
+   "en": "molecular"
+  },
+  {
+   "lemma": "საბოლოო",
+   "en": "final"
+  },
+  {
+   "lemma": "წინასწარი",
+   "en": "prior"
+  },
+  {
+   "lemma": "სპეციფიკური",
+   "en": "specific"
+  },
+  {
+   "lemma": "ტოქსიკური",
+   "en": "toxic"
+  },
+  {
+   "lemma": "ალერგიული",
+   "en": "allergic"
+  },
+  {
+   "lemma": "მაქსიმალური",
+   "en": "maximum"
+  },
+  {
+   "lemma": "ოპტიმალური",
+   "en": "optimal"
+  },
+  {
+   "lemma": "ყოველდღიური",
+   "en": "daily"
+  },
+  {
+   "lemma": "ყოველკვირეული",
+   "en": "weekly"
+  },
+  {
+   "lemma": "არტერიული",
+   "en": "arterial"
+  },
+  {
+   "lemma": "ბიოქიმიური",
+   "en": "biochemical"
+  },
+  {
+   "lemma": "ბაქტერიული",
+   "en": "bacterial"
+  },
+  {
+   "lemma": "კომპიუტერული",
+   "en": "computed"
+  },
+  {
+   "lemma": "სიმსივნური",
+   "en": "tumorous"
+  },
+  {
+   "lemma": "პათოლოგიური",
+   "en": "pathological"
+  },
+  {
+   "lemma": "ჰისტოლოგიური",
+   "en": "histological"
+  },
+  {
+   "lemma": "ავთვისებიანი",
+   "en": "malignant"
+  },
+  {
+   "lemma": "ექსპერიმენტული",
+   "en": "experimental"
+  },
+  {
+   "lemma": "რეგულარული",
+   "en": "regular"
+  },
+  {
+   "lemma": "ვირუსული",
+   "en": "viral"
+  },
+  {
+   "lemma": "ადრეული",
+   "en": "early"
+  },
+  {
+   "lemma": "აუტოიმუნური",
+   "en": "autoimmune"
+  },
+  {
+   "lemma": "იმუნოსუპრესიული",
+   "en": "immunosuppressive"
+  },
+  {
+   "lemma": "მაგნიტურ-რეზონანსული",
+   "en": "magnetic-resonance"
+  },
+  {
+   "lemma": "ელექტრონული",
+   "en": "electronic"
+  },
+  {
+   "lemma": "ავტომატური",
+   "en": "automatic"
+  },
+  {
+   "lemma": "უჯრედული",
+   "en": "cellular"
+  },
+  {
+   "lemma": "აუცილებელი",
+   "en": "necessary",
+   "sync": "აუცილებლ"
+  },
+  {
+   "lemma": "დაუშვებელი",
+   "en": "impermissible",
+   "sync": "დაუშვებლ"
+  },
+  {
+   "lemma": "დასაშვები",
+   "en": "permissible"
+  },
+  {
+   "lemma": "ნებადართული",
+   "en": "permitted"
+  },
+  {
+   "lemma": "აკრძალული",
+   "en": "prohibited"
+  },
+  {
+   "lemma": "ბიოეთიკური",
+   "en": "bioethical"
+  },
+  {
+   "lemma": "ოფიციალური",
+   "en": "official"
+  },
+  {
+   "lemma": "სოციალური",
+   "en": "social"
+  },
+  {
+   "lemma": "იურიდიული",
+   "en": "juridical"
+  },
+  {
+   "lemma": "არარეგისტრირებული",
+   "en": "unregistered"
+  },
+  {
+   "lemma": "სპეციალური",
+   "en": "special"
+  },
+  {
+   "lemma": "განსაზღვრული",
+   "en": "defined"
+  },
+  {
+   "lemma": "ფარმაცევტული",
+   "en": "pharmaceutical"
+  },
+  {
+   "lemma": "სტანდარტული",
+   "en": "standard"
+  },
+  {
+   "lemma": "ობიექტური",
+   "en": "objective"
+  },
+  {
+   "lemma": "დაცული",
+   "en": "protected"
+  },
+  {
+   "lemma": "მიყენებული",
+   "en": "inflicted"
+  },
+  {
+   "lemma": "ქირურგიული",
+   "en": "surgical"
+  },
+  {
+   "lemma": "მედიკამენტური",
+   "en": "medicinal"
+  },
+  {
+   "lemma": "საკონტროლო",
+   "en": "control"
+  },
+  {
+   "lemma": "ძირითადი",
+   "en": "main"
+  },
+  {
+   "lemma": "ჯანმრთელი",
+   "en": "healthy"
+  },
+  {
+   "lemma": "მქონე",
+   "en": "having"
+  },
+  {
+   "lemma": "მემკვიდრეობითი",
+   "en": "hereditary"
+  },
+  {
+   "lemma": "დროებითი",
+   "en": "temporary"
+  },
+  {
+   "lemma": "ანთებითი",
+   "en": "inflammatory"
+  },
+  {
+   "lemma": "ასაკოვანი",
+   "en": "elderly"
+  },
+  {
+   "lemma": "სისხლძარღვოვანი",
+   "en": "vascular"
+  },
+  {
+   "lemma": "ეტაპობრივი",
+   "en": "gradual"
+  },
+  {
+   "lemma": "დამატებითი",
+   "en": "additional"
+  },
+  {
+   "lemma": "საზომი",
+   "en": "measuring"
+  },
+  {
+   "lemma": "გასაგები",
+   "en": "clear"
+  },
+  {
+   "lemma": "საშიში",
+   "en": "dangerous"
+  },
+  {
+   "lemma": "მკაცრი",
+   "en": "strict"
+  },
+  {
+   "lemma": "მოსალოდნელი",
+   "en": "expected"
+  },
+  {
+   "lemma": "განმეორებითი",
+   "en": "repeated"
+  },
+  {
+   "lemma": "უხეში",
+   "en": "gross"
+  },
+  {
+   "lemma": "არასწორი",
+   "en": "incorrect"
+  },
+  {
+   "lemma": "სწორი",
+   "en": "correct"
+  },
+  {
+   "lemma": "მარჯვენა",
+   "en": "right"
+  },
+  {
+   "lemma": "მარცხენა",
+   "en": "left"
+  },
+  {
+   "lemma": "ძლიერი",
+   "en": "strong"
+  },
+  {
+   "lemma": "ხელმოწერილი",
+   "en": "signed"
+  },
+  {
+   "lemma": "სამუშაო",
+   "en": "working"
+  },
+  {
+   "lemma": "დადასტურებული",
+   "en": "confirmed"
+  },
+  {
+   "lemma": "უზრუნველყოფილი",
+   "en": "ensured"
+  },
+  {
+   "lemma": "შესაფასებელი",
+   "en": "evaluable",
+   "sync": "შესაფასებლ"
+  },
+  {
+   "lemma": "შესანახი",
+   "en": "storable"
+  },
+  {
+   "lemma": "მზა",
+   "en": "ready"
+  },
+  {
+   "lemma": "კარგი",
+   "en": "good"
+  },
+  {
+   "lemma": "ცუდი",
+   "en": "bad"
+  },
+  {
+   "lemma": "დიდი",
+   "en": "big"
+  },
+  {
+   "lemma": "პატარა",
+   "en": "small"
+  },
+  {
+   "lemma": "სწრაფი",
+   "en": "fast"
+  },
+  {
+   "lemma": "უწყვეტი",
+   "en": "continuous"
+  },
+  {
+   "lemma": "საჭირო",
+   "en": "needed"
+  },
+  {
+   "lemma": "შესაძლებელი",
+   "en": "possible",
+   "sync": "შესაძლებლ"
+  },
+  {
+   "lemma": "ადგილობრივი",
+   "en": "local"
+  },
+  {
+   "lemma": "საერთაშორისო",
+   "en": "international"
+  },
+  {
+   "lemma": "სახელმწიფო",
+   "en": "state"
+  },
+  {
+   "lemma": "კერძო",
+   "en": "private"
+  },
+  {
+   "lemma": "რთული",
+   "en": "complex"
+  },
+  {
+   "lemma": "მარტივი",
+   "en": "simple"
+  }
+ ],
+ "determiners": {
+  "ყველა": "every",
+  "თითოეული": "each",
+  "არცერთი": "no",
+  "ზოგიერთი": "some",
+  "რომელიმე": "some",
+  "ნებისმიერი": "any",
+  "ორივე": "both",
+  "მთელი": "whole",
+  "სხვა": "other",
+  "ყოველგვარი": "any",
+  "საკუთარი": "own",
+  "ჩემი": "my",
+  "შენი": "your",
+  "მისი": "their",
+  "ჩვენი": "our",
+  "თქვენი": "your",
+  "მათი": "their",
+  "ეს": "this",
+  "ის": "that",
+  "ამ": "this",
+  "იმ": "that"
+ },
+ "numerals": {
+  "ერთი": "one",
+  "ორი": "two",
+  "სამი": "three",
+  "ოთხი": "four",
+  "ხუთი": "five",
+  "ექვსი": "six",
+  "ათი": "ten",
+  "ოცი": "twenty",
+  "ოცდაათი": "thirty",
+  "ოცდაოთხი": "twenty-four",
+  "ასი": "hundred"
+ },
+ "invariant": [
+  {
+   "form": "მე",
+   "lemma": "მე",
+   "pos": "PRON",
+   "en": "I",
+   "tags": {
+    "person": "1",
+    "number": "Sing"
+   }
+  },
+  {
+   "form": "შენ",
+   "lemma": "შენ",
+   "pos": "PRON",
+   "en": "you",
+   "tags": {
+    "person": "2",
+    "number": "Sing"
+   }
+  },
+  {
+   "form": "ჩვენ",
+   "lemma": "ჩვენ",
+   "pos": "PRON",
+   "en": "we",
+   "tags": {
+    "person": "1",
+    "number": "Plur"
+   }
+  },
+  {
+   "form": "თქვენ",
+   "lemma": "თქვენ",
+   "pos": "PRON",
+   "en": "you",
+   "tags": {
+    "person": "2",
+    "number": "Plur"
+   }
+  },
+  {
+   "form": "ის",
+   "lemma": "ის",
+   "pos": "PRON",
+   "en": "that",
+   "tags": {
+    "person": "3",
+    "number": "Sing",
+    "case": "Nom"
+   }
+  },
+  {
+   "form": "მან",
+   "lemma": "ის",
+   "pos": "PRON",
+   "en": "that",
+   "tags": {
+    "person": "3",
+    "number": "Sing",
+    "case": "Erg"
+   }
+  },
+  {
+   "form": "მას",
+   "lemma": "ის",
+   "pos": "PRON",
+   "en": "that",
+   "tags": {
+    "person": "3",
+    "number": "Sing",
+    "case": "Dat"
+   }
+  },
+  {
+   "form": "ისინი",
+   "lemma": "ისინი",
+   "pos": "PRON",
+   "en": "they",
+   "tags": {
+    "person": "3",
+    "number": "Plur",
+    "case": "Nom"
+   }
+  },
+  {
+   "form": "მათ",
+   "lemma": "ისინი",
+   "pos": "PRON",
+   "en": "they",
+   "tags": {
+    "person": "3",
+    "number": "Plur",
+    "case": "Dat"
+   }
+  },
+  {
+   "form": "ეს",
+   "lemma": "ეს",
+   "pos": "PRON",
+   "en": "this",
+   "tags": {
+    "case": "Nom",
+    "number": "Sing"
+   }
+  },
+  {
+   "form": "ამან",
+   "lemma": "ეს",
+   "pos": "PRON",
+   "en": "this",
+   "tags": {
+    "case": "Erg",
+    "number": "Sing"
+   }
+  },
+  {
+   "form": "ამას",
+   "lemma": "ეს",
+   "pos": "PRON",
+   "en": "this",
+   "tags": {
+    "case": "Dat",
+    "number": "Sing"
+   }
+  },
+  {
+   "form": "ამის",
+   "lemma": "ეს",
+   "pos": "PRON",
+   "en": "this",
+   "tags": {
+    "case": "Gen",
+    "number": "Sing"
+   }
+  },
+  {
+   "form": "რომელიც",
+   "lemma": "რომელიც",
+   "pos": "PRON",
+   "en": "which",
+   "tags": {
+    "case": "Nom",
+    "pron_type": "Rel"
+   }
+  },
+  {
+   "form": "რომელმაც",
+   "lemma": "რომელიც",
+   "pos": "PRON",
+   "en": "which",
+   "tags": {
+    "case": "Erg",
+    "pron_type": "Rel"
+   }
+  },
+  {
+   "form": "რომელსაც",
+   "lemma": "რომელიც",
+   "pos": "PRON",
+   "en": "which",
+   "tags": {
+    "case": "Dat",
+    "pron_type": "Rel"
+   }
+  },
+  {
+   "form": "რომლებიც",
+   "lemma": "რომელიც",
+   "pos": "PRON",
+   "en": "which",
+   "tags": {
+    "case": "Nom",
+    "number": "Plur",
+    "pron_type": "Rel"
+   }
+  },
+  {
+   "form": "რომლებმაც",
+   "lemma": "რომელიც",
+   "pos": "PRON",
+   "en": "which",
+   "tags": {
+    "case": "Erg",
+    "number": "Plur",
+    "pron_type": "Rel"
+   }
+  },
+  {
+   "form": "რა",
+   "lemma": "რა",
+   "pos": "PRON",
+   "en": "what",
+   "tags": {
+    "case": "Nom",
+    "pron_type": "Int"
+   }
+  },
+  {
+   "form": "რამ",
+   "lemma": "რა",
+   "pos": "PRON",
+   "en": "what",
+   "tags": {
+    "case": "Erg",
+    "pron_type": "Int"
+   }
+  },
+  {
+   "form": "რას",
+   "lemma": "რა",
+   "pos": "PRON",
+   "en": "what",
+   "tags": {
+    "case": "Dat",
+    "pron_type": "Int"
+   }
+  },
+  {
+   "form": "რის",
+   "lemma": "რა",
+   "pos": "PRON",
+   "en": "what",
+   "tags": {
+    "case": "Gen",
+    "pron_type": "Int"
+   }
+  },
+  {
+   "form": "რით",
+   "lemma": "რა",
+   "pos": "PRON",
+   "en": "what",
+   "tags": {
+    "case": "Ins",
+    "pron_type": "Int"
+   }
+  },
+  {
+   "form": "ვინ",
+   "lemma": "ვინ",
+   "pos": "PRON",
+   "en": "who",
+   "tags": {
+    "pron_type": "Int"
+   }
+  },
+  {
+   "form": "ვის",
+   "lemma": "ვინ",
+   "pos": "PRON",
+   "en": "whom",
+   "tags": {
+    "case": "Dat",
+    "pron_type": "Int"
+   }
+  },
+  {
+   "form": "ვისი",
+   "lemma": "ვინ",
+   "pos": "PRON",
+   "en": "whose",
+   "tags": {
+    "case": "Gen",
+    "pron_type": "Int"
+   }
+  },
+  {
+   "form": "თუ",
+   "lemma": "თუ",
+   "pos": "SCONJ",
+   "en": "if",
+   "tags": {}
+  },
+  {
+   "form": "რომ",
+   "lemma": "რომ",
+   "pos": "SCONJ",
+   "en": "that",
+   "tags": {}
+  },
+  {
+   "form": "როდესაც",
+   "lemma": "როდესაც",
+   "pos": "SCONJ",
+   "en": "when",
+   "tags": {}
+  },
+  {
+   "form": "როცა",
+   "lemma": "როცა",
+   "pos": "SCONJ",
+   "en": "when",
+   "tags": {}
+  },
+  {
+   "form": "რადგან",
+   "lemma": "რადგან",
+   "pos": "SCONJ",
+   "en": "because",
+   "tags": {}
+  },
+  {
+   "form": "სანამ",
+   "lemma": "სანამ",
+   "pos": "SCONJ",
+   "en": "before",
+   "tags": {}
+  },
+  {
+   "form": "თუმცა",
+   "lemma": "თუმცა",
+   "pos": "CCONJ",
+   "en": "however",
+   "tags": {}
+  },
+  {
+   "form": "მაგრამ",
+   "lemma": "მაგრამ",
+   "pos": "CCONJ",
+   "en": "but",
+   "tags": {}
+  },
+  {
+   "form": "ხოლო",
+   "lemma": "ხოლო",
+   "pos": "CCONJ",
+   "en": "while",
+   "tags": {}
+  },
+  {
+   "form": "და",
+   "lemma": "და",
+   "pos": "CCONJ",
+   "en": "and",
+   "tags": {}
+  },
+  {
+   "form": "ან",
+   "lemma": "ან",
+   "pos": "CCONJ",
+   "en": "or",
+   "tags": {}
+  },
+  {
+   "form": "არ",
+   "lemma": "არ",
+   "pos": "PART",
+   "en": "not",
+   "tags": {
+    "polarity": "Neg"
+   }
+  },
+  {
+   "form": "ვერ",
+   "lemma": "ვერ",
+   "pos": "PART",
+   "en": "cannot",
+   "tags": {
+    "polarity": "Neg"
+   }
+  },
+  {
+   "form": "ნუ",
+   "lemma": "ნუ",
+   "pos": "PART",
+   "en": "do not",
+   "tags": {
+    "polarity": "Neg"
+   }
+  },
+  {
+   "form": "არა",
+   "lemma": "არა",
+   "pos": "PART",
+   "en": "no",
+   "tags": {
+    "polarity": "Neg"
+   }
+  },
+  {
+   "form": "დიახ",
+   "lemma": "დიახ",
+   "pos": "PART",
+   "en": "yes",
+   "tags": {}
+  },
+  {
+   "form": "კი",
+   "lemma": "კი",
+   "pos": "PART",
+   "en": "indeed",
+   "tags": {}
+  },
+  {
+   "form": "უნდა",
+   "lemma": "უნდა",
+   "pos": "AUX",
+   "en": "must",
+   "tags": {}
+  },
+  {
+   "form": "გარეშე",
+   "lemma": "გარეშე",
+   "pos": "ADP",
+   "en": "without",
+   "tags": {}
+  },
+  {
+   "form": "შესახებ",
+   "lemma": "შესახებ",
+   "pos": "ADP",
+   "en": "about",
+   "tags": {}
+  },
+  {
+   "form": "მიხედვით",
+   "lemma": "მიხედვით",
+   "pos": "ADP",
+   "en": "according to",
+   "tags": {}
+  },
+  {
+   "form": "შემდეგ",
+   "lemma": "შემდეგ",
+   "pos": "ADP",
+   "en": "after",
+   "tags": {}
+  },
+  {
+   "form": "შემდეგაც",
+   "lemma": "შემდეგ",
+   "pos": "ADP",
+   "en": "even after",
+   "tags": {}
+  },
+  {
+   "form": "წინ",
+   "lemma": "წინ",
+   "pos": "ADP",
+   "en": "before",
+   "tags": {}
+  },
+  {
+   "form": "გამო",
+   "lemma": "გამო",
+   "pos": "ADP",
+   "en": "due to",
+   "tags": {}
+  },
+  {
+   "form": "მიმართ",
+   "lemma": "მიმართ",
+   "pos": "ADP",
+   "en": "toward",
+   "tags": {}
+  },
+  {
+   "form": "შორის",
+   "lemma": "შორის",
+   "pos": "ADP",
+   "en": "between",
+   "tags": {}
+  },
+  {
+   "form": "მეშვეობით",
+   "lemma": "მეშვეობით",
+   "pos": "ADP",
+   "en": "through",
+   "tags": {}
+  },
+  {
+   "form": "წინააღმდეგ",
+   "lemma": "წინააღმდეგ",
+   "pos": "ADP",
+   "en": "against",
+   "tags": {}
+  },
+  {
+   "form": "განმავლობაში",
+   "lemma": "განმავლობაში",
+   "pos": "ADP",
+   "en": "during",
+   "tags": {}
+  },
+  {
+   "form": "საფუძველზე",
+   "lemma": "საფუძველზე",
+   "pos": "ADP",
+   "en": "on the basis of",
+   "tags": {}
+  },
+  {
+   "form": "ნაცვლად",
+   "lemma": "ნაცვლად",
+   "pos": "ADP",
+   "en": "instead of",
+   "tags": {}
+  },
+  {
+   "form": "დროს",
+   "lemma": "დროს",
+   "pos": "ADP",
+   "en": "during",
+   "tags": {}
+  }
+ ],
+ "adverbs": {
+  "მაშინ": "then",
+  "მხოლოდ": "only",
+  "უკვე": "already",
+  "ასევე": "also",
+  "დაუყოვნებლივ": "immediately",
+  "წინასწარ": "in advance",
+  "უფრო": "more",
+  "ძალიან": "very",
+  "დღეს": "today",
+  "ახლა": "now",
+  "როგორ": "how",
+  "რატომ": "why",
+  "სად": "where",
+  "როდის": "when",
+  "მაინც": "still",
+  "წერილობით": "in writing",
+  "ჯერ": "yet",
+  "ხშირად": "often",
+  "ყოველთვის": "always",
+  "მზად": "ready",
+  "გუშინ": "yesterday",
+  "ხვალ": "tomorrow",
+  "მალე": "soon",
+  "აქ": "here",
+  "იქ": "there",
+  "შინ": "home",
+  "კარგად": "well",
+  "ისევ": "again",
+  "მნიშვნელოვნად": "significantly",
+  "თვითონ": "oneself"
+ },
+ "verbs": [
+  {
+   "lemma": "დანიშვნა",
+   "en": "prescribe",
+   "en_past": "prescribed",
+   "en_part": "prescribed",
+   "preverb": "და",
+   "present": "ნიშნავ",
+   "aorist": "ნიშნ",
+   "perfect": "ნიშნავს",
+   "valency": "tr",
+   "appl": [
+    "ნიშნავ",
+    "ნიშნ"
+   ]
+  },
+  {
+   "lemma": "აღნიშვნა",
+   "en": "note",
+   "en_past": "noted",
+   "en_part": "noted",
+   "preverb": "აღ",
+   "present": "ნიშნავ",
+   "aorist": "ნიშნ",
+   "perfect": "ნიშნავს",
+   "valency": "tr",
+   "pres_pv": true
+  },
+  {
+   "lemma": "მკურნალობა",
+   "en": "treat",
+   "en_past": "treated",
+   "en_part": "treated",
+   "preverb": "",
+   "present": "მკურნალობ",
+   "aorist": "",
+   "perfect": "",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დაცვა",
+   "en": "protect",
+   "en_past": "protected",
+   "en_part": "protected",
+   "preverb": "და",
+   "present": "იცავ",
+   "aorist": "იცვ",
+   "perfect": "ცავს",
+   "valency": "tr",
+   "opt": "ა"
+  },
+  {
+   "lemma": "დამტკიცება",
+   "en": "approve",
+   "en_past": "approved",
+   "en_part": "approved",
+   "preverb": "და",
+   "present": "ამტკიცებ",
+   "aorist": "ამტკიც",
+   "perfect": "მტკიცებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დადასტურება",
+   "en": "confirm",
+   "en_past": "confirmed",
+   "en_part": "confirmed",
+   "preverb": "და",
+   "present": "ადასტურებ",
+   "aorist": "ადასტურ",
+   "perfect": "დასტურებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დადასტურება",
+   "en": "be confirmed",
+   "en_past": "was confirmed",
+   "en_part": "been confirmed",
+   "preverb": "და",
+   "present": "დასტურდებ",
+   "aorist": "დასტურდ",
+   "perfect": "",
+   "valency": "unacc"
+  },
+  {
+   "lemma": "მიწოდება",
+   "en": "provide",
+   "en_past": "provided",
+   "en_part": "provided",
+   "preverb": "მი",
+   "present": "აწვდი",
+   "aorist": "აწოდ",
+   "perfect": "წოდებია",
+   "valency": "ditr",
+   "pv12": "მო"
+  },
+  {
+   "lemma": "გამოწვევა",
+   "en": "cause",
+   "en_past": "caused",
+   "en_part": "caused",
+   "preverb": "გამო",
+   "present": "იწვევ",
+   "aorist": "იწვი",
+   "perfect": "წვევია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შემცირება",
+   "en": "reduce",
+   "en_past": "reduced",
+   "en_part": "reduced",
+   "preverb": "შე",
+   "present": "ამცირებ",
+   "aorist": "ამცირ",
+   "perfect": "მცირებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შემცირება",
+   "en": "decrease",
+   "en_past": "decreased",
+   "en_part": "decreased",
+   "preverb": "შე",
+   "present": "მცირდებ",
+   "aorist": "მცირდ",
+   "perfect": "",
+   "valency": "unacc"
+  },
+  {
+   "lemma": "გაზრდა",
+   "en": "increase",
+   "en_past": "increased",
+   "en_part": "increased",
+   "preverb": "გა",
+   "present": "ზრდი",
+   "aorist": "ზარდ",
+   "perfect": "ზრდია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "გაზრდა",
+   "en": "rise",
+   "en_past": "rose",
+   "en_part": "risen",
+   "preverb": "გა",
+   "present": "იზრდებ",
+   "aorist": "იზარდ",
+   "perfect": "",
+   "valency": "unacc",
+   "aorcls": "i"
+  },
+  {
+   "lemma": "დადგენა",
+   "en": "establish",
+   "en_past": "established",
+   "en_part": "established",
+   "preverb": "და",
+   "present": "ადგენ",
+   "aorist": "ადგინ",
+   "perfect": "დგენია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შემოწმება",
+   "en": "verify",
+   "en_past": "verified",
+   "en_part": "verified",
+   "preverb": "შე",
+   "present": "ამოწმებ",
+   "aorist": "ამოწმ",
+   "perfect": "მოწმებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შემოწმება",
+   "en": "be checked",
+   "en_past": "was checked",
+   "en_part": "been checked",
+   "preverb": "შე",
+   "present": "მოწმდებ",
+   "aorist": "მოწმდ",
+   "perfect": "",
+   "valency": "unacc"
+  },
+  {
+   "lemma": "მოთხოვნა",
+   "en": "require",
+   "en_past": "required",
+   "en_part": "required",
+   "preverb": "მო",
+   "present": "ითხოვ",
+   "aorist": "ითხოვ",
+   "perfect": "თხოვია",
+   "valency": "tr",
+   "pres_pv": true
+  },
+  {
+   "lemma": "დარღვევა",
+   "en": "violate",
+   "en_past": "violated",
+   "en_part": "violated",
+   "preverb": "და",
+   "present": "არღვევ",
+   "aorist": "არღვი",
+   "perfect": "რღვევია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "განსაზღვრა",
+   "en": "define",
+   "en_past": "defined",
+   "en_part": "defined",
+   "preverb": "გან",
+   "present": "საზღვრავ",
+   "aorist": "საზღვრ",
+   "perfect": "საზღვრავს",
+   "valency": "tr",
+   "pres_pv": true
+  },
+  {
+   "lemma": "უზრუნველყოფა",
+   "en": "ensure",
+   "en_past": "ensured",
+   "en_part": "ensured",
+   "preverb": "",
+   "present": "უზრუნველყოფ",
+   "aorist": "უზრუნველყ",
+   "perfect": "",
+   "valency": "tr",
+   "aor3": "ო"
+  },
+  {
+   "lemma": "ჩატარება",
+   "en": "conduct",
+   "en_past": "conducted",
+   "en_part": "conducted",
+   "preverb": "ჩა",
+   "present": "ატარებ",
+   "aorist": "ატარ",
+   "perfect": "ტარებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "ჩატარება",
+   "en": "be conducted",
+   "en_past": "was conducted",
+   "en_part": "been conducted",
+   "preverb": "ჩა",
+   "present": "ტარდებ",
+   "aorist": "ტარდ",
+   "perfect": "",
+   "valency": "unacc"
+  },
+  {
+   "lemma": "მიღება",
+   "en": "receive",
+   "en_past": "received",
+   "en_part": "received",
+   "preverb": "მი",
+   "present": "იღებ",
+   "aorist": "იღ",
+   "perfect": "ღია",
+   "valency": "tr",
+   "aor3": "ო"
+  },
+  {
+   "lemma": "ხელმოწერა",
+   "en": "sign",
+   "en_past": "signed",
+   "en_part": "signed",
+   "preverb": "მო",
+   "present": "აწერ",
+   "aorist": "აწერ",
+   "perfect": "წერია",
+   "valency": "ditr"
+  },
+  {
+   "lemma": "მომზადება",
+   "en": "prepare",
+   "en_past": "prepared",
+   "en_part": "prepared",
+   "preverb": "მო",
+   "present": "ამზადებ",
+   "aorist": "ამზად",
+   "perfect": "მზადებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "ჩვენება",
+   "en": "show",
+   "en_past": "showed",
+   "en_part": "shown",
+   "preverb": "",
+   "present": "აჩვენებ",
+   "aorist": "აჩვენ",
+   "perfect": "",
+   "valency": "tr"
+  },
+  {
+   "lemma": "ჩვენება",
+   "en": "show to",
+   "en_past": "showed to",
+   "en_part": "shown to",
+   "preverb": "",
+   "present": "უჩვენებ",
+   "aorist": "უჩვენ",
+   "perfect": "",
+   "valency": "ditr"
+  },
+  {
+   "lemma": "შეფასება",
+   "en": "evaluate",
+   "en_past": "evaluated",
+   "en_part": "evaluated",
+   "preverb": "შე",
+   "present": "აფასებ",
+   "aorist": "აფას",
+   "perfect": "ფასებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "გაგზავნა",
+   "en": "send",
+   "en_past": "sent",
+   "en_part": "sent",
+   "preverb": "გა",
+   "present": "აგზავნი",
+   "aorist": "აგზავნ",
+   "perfect": "გზავნია",
+   "valency": "tr",
+   "appl": [
+    "გზავნი",
+    "გზავნ"
+   ]
+  },
+  {
+   "lemma": "არსებობა",
+   "en": "exist",
+   "en_past": "existed",
+   "en_part": "existed",
+   "preverb": "",
+   "present": "არსებობ",
+   "aorist": "",
+   "perfect": "",
+   "valency": "unacc",
+   "srole": "Theme",
+   "active": true
+  },
+  {
+   "lemma": "აკრძალვა",
+   "en": "prohibit",
+   "en_past": "prohibited",
+   "en_part": "prohibited",
+   "preverb": "ა",
+   "present": "კრძალავ",
+   "aorist": "კრძალ",
+   "perfect": "კრძალავს",
+   "valency": "tr",
+   "appl": [
+    "კრძალავ",
+    "კრძალ"
+   ]
+  },
+  {
+   "lemma": "აკრძალვა",
+   "en": "be prohibited",
+   "en_past": "was prohibited",
+   "en_part": "been prohibited",
+   "preverb": "ა",
+   "present": "ეკრძალებ",
+   "aorist": "ეკრძალ",
+   "perfect": "",
+   "valency": "unacc",
+   "aorcls": "i",
+   "deontic": "forbid",
+   "dat_role": "Agent"
+  },
+  {
+   "lemma": "დავალდებულება",
+   "en": "obligate",
+   "en_past": "obligated",
+   "en_part": "obligated",
+   "preverb": "და",
+   "present": "ავალდებულებ",
+   "aorist": "ავალდებულ",
+   "perfect": "ვალდებულებია",
+   "valency": "tr",
+   "deontic": "oblige"
+  },
+  {
+   "lemma": "დავალება",
+   "en": "be required",
+   "en_past": "was required",
+   "en_part": "been required",
+   "preverb": "და",
+   "present": "ევალებ",
+   "aorist": "ევალ",
+   "perfect": "",
+   "valency": "unacc",
+   "aorcls": "i",
+   "deontic": "oblige",
+   "dat_role": "Agent"
+  },
+  {
+   "lemma": "წარდგენა",
+   "en": "submit",
+   "en_past": "submitted",
+   "en_part": "submitted",
+   "preverb": "წარ",
+   "present": "ადგენ",
+   "aorist": "ადგინ",
+   "perfect": "დგენია",
+   "valency": "tr",
+   "pres_pv": true,
+   "appl": [
+    "დგენ",
+    "დგინ"
+   ]
+  },
+  {
+   "lemma": "რჩევა",
+   "en": "advise",
+   "en_past": "advised",
+   "en_part": "advised",
+   "preverb": "",
+   "present": "ურჩევ",
+   "aorist": "ურჩი",
+   "perfect": "",
+   "valency": "ditr",
+   "v12": "ირჩევ ირჩი"
+  },
+  {
+   "lemma": "ახსნა",
+   "en": "explain",
+   "en_past": "explained",
+   "en_part": "explained",
+   "preverb": "ა",
+   "present": "ხსნი",
+   "aorist": "ხსნ",
+   "perfect": "ხსნია",
+   "valency": "tr",
+   "appl": [
+    "ხსნი",
+    "ხსნ"
+   ],
+   "opt": "ა"
+  },
+  {
+   "lemma": "გამოყენება",
+   "en": "use",
+   "en_past": "used",
+   "en_part": "used",
+   "preverb": "გამო",
+   "present": "იყენებ",
+   "aorist": "იყენ",
+   "perfect": "ყენებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "რეგულირება",
+   "en": "regulate",
+   "en_past": "regulated",
+   "en_part": "regulated",
+   "preverb": "და",
+   "present": "არეგულირებ",
+   "aorist": "არეგულირ",
+   "perfect": "რეგულირებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "გაუმჯობესება",
+   "en": "improve",
+   "en_past": "improved",
+   "en_part": "improved",
+   "preverb": "გა",
+   "present": "აუმჯობესებ",
+   "aorist": "აუმჯობეს",
+   "perfect": "უმჯობესებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "აღმოჩენა",
+   "en": "discover",
+   "en_past": "discovered",
+   "en_part": "discovered",
+   "preverb": "აღმო",
+   "present": "აჩენ",
+   "aorist": "აჩინ",
+   "perfect": "ჩენია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "პროგნოზირება",
+   "en": "predict",
+   "en_past": "predicted",
+   "en_part": "predicted",
+   "preverb": "",
+   "present": "პროგნოზირებ",
+   "aorist": "",
+   "perfect": "",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დათრგუნვა",
+   "en": "suppress",
+   "en_past": "suppressed",
+   "en_part": "suppressed",
+   "preverb": "და",
+   "present": "თრგუნავ",
+   "aorist": "თრგუნ",
+   "perfect": "თრგუნავს",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დაკვირვება",
+   "en": "observe",
+   "en_past": "observed",
+   "en_part": "observed",
+   "preverb": "და",
+   "present": "აკვირდებ",
+   "aorist": "აკვირდ",
+   "perfect": "",
+   "valency": "unacc",
+   "srole": "Agent",
+   "dat_role": "Patient",
+   "active": true
+  },
+  {
+   "lemma": "გაძლიერება",
+   "en": "strengthen",
+   "en_past": "strengthened",
+   "en_part": "strengthened",
+   "preverb": "გა",
+   "present": "აძლიერებ",
+   "aorist": "აძლიერ",
+   "perfect": "ძლიერებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შეჩერება",
+   "en": "halt",
+   "en_past": "halted",
+   "en_part": "halted",
+   "preverb": "შე",
+   "present": "აჩერებ",
+   "aorist": "აჩერ",
+   "perfect": "ჩერებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შეჩერება",
+   "en": "be suspended",
+   "en_past": "was suspended",
+   "en_part": "been suspended",
+   "preverb": "შე",
+   "present": "ჩერდებ",
+   "aorist": "ჩერდ",
+   "perfect": "",
+   "valency": "unacc"
+  },
+  {
+   "lemma": "დაფიქსირება",
+   "en": "record",
+   "en_past": "recorded",
+   "en_part": "recorded",
+   "preverb": "და",
+   "present": "აფიქსირებ",
+   "aorist": "აფიქსირ",
+   "perfect": "ფიქსირებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დაფიქსირება",
+   "en": "be recorded",
+   "en_past": "was recorded",
+   "en_part": "been recorded",
+   "preverb": "და",
+   "present": "ფიქსირდებ",
+   "aorist": "ფიქსირდ",
+   "perfect": "",
+   "valency": "unacc"
+  },
+  {
+   "lemma": "მითითება",
+   "en": "indicate",
+   "en_past": "indicated",
+   "en_part": "indicated",
+   "preverb": "მი",
+   "present": "უთითებ",
+   "aorist": "უთით",
+   "perfect": "",
+   "valency": "unerg",
+   "pres_pv": true,
+   "zobj": true
+  },
+  {
+   "lemma": "გამოვლენა",
+   "en": "reveal",
+   "en_past": "revealed",
+   "en_part": "revealed",
+   "preverb": "გამო",
+   "present": "ავლენ",
+   "aorist": "ავლინ",
+   "perfect": "ვლენია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დახმარება",
+   "en": "help",
+   "en_past": "helped",
+   "en_part": "helped",
+   "preverb": "და",
+   "present": "ეხმარებ",
+   "aorist": "ეხმარ",
+   "perfect": "",
+   "valency": "unacc",
+   "aorcls": "i",
+   "srole": "Agent",
+   "dat_role": "Recipient",
+   "active": true
+  },
+  {
+   "lemma": "მოცვა",
+   "en": "cover",
+   "en_past": "covered",
+   "en_part": "covered",
+   "preverb": "მო",
+   "present": "იცავ",
+   "aorist": "იცვ",
+   "perfect": "",
+   "valency": "tr",
+   "opt": "ა",
+   "pres_pv": true
+  },
+  {
+   "lemma": "შეწოვა",
+   "en": "be absorbed",
+   "en_past": "was absorbed",
+   "en_part": "been absorbed",
+   "preverb": "შე",
+   "present": "იწოვებ",
+   "aorist": "იწოვ",
+   "perfect": "",
+   "valency": "unacc",
+   "aorcls": "i",
+   "pres_pv": true
+  },
+  {
+   "lemma": "მიღწევა",
+   "en": "reach",
+   "en_past": "reached",
+   "en_part": "reached",
+   "preverb": "მი",
+   "present": "აღწევ",
+   "aorist": "აღწი",
+   "perfect": "ღწევია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დანერგვა",
+   "en": "implement",
+   "en_past": "implemented",
+   "en_part": "implemented",
+   "preverb": "და",
+   "present": "ნერგავ",
+   "aorist": "ნერგ",
+   "perfect": "ნერგავს",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შენახვა",
+   "en": "store",
+   "en_past": "stored",
+   "en_part": "stored",
+   "preverb": "შე",
+   "present": "ინახავ",
+   "aorist": "ინახ",
+   "perfect": "ნახავს",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შენახვა",
+   "en": "be stored",
+   "en_past": "was stored",
+   "en_part": "been stored",
+   "preverb": "შე",
+   "present": "ინახებ",
+   "aorist": "ინახ",
+   "perfect": "",
+   "valency": "unacc",
+   "aorcls": "i"
+  },
+  {
+   "lemma": "შენარჩუნება",
+   "en": "retain",
+   "en_past": "retained",
+   "en_part": "retained",
+   "preverb": "შე",
+   "present": "ინარჩუნებ",
+   "aorist": "ინარჩუნ",
+   "perfect": "ნარჩუნებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "ცნობება",
+   "en": "notify",
+   "en_past": "notified",
+   "en_part": "notified",
+   "preverb": "",
+   "present": "აცნობებ",
+   "aorist": "აცნობ",
+   "perfect": "",
+   "valency": "ditr",
+   "io_patient": true
+  },
+  {
+   "lemma": "გამჟღავნება",
+   "en": "disclose",
+   "en_past": "disclosed",
+   "en_part": "disclosed",
+   "preverb": "გა",
+   "present": "ამჟღავნებ",
+   "aorist": "ამჟღავნ",
+   "perfect": "მჟღავნებია",
+   "valency": "tr",
+   "appl": [
+    "მჟღავნებ",
+    "მჟღავნ"
+   ]
+  },
+  {
+   "lemma": "მიდგომა",
+   "en": "befall",
+   "en_past": "befell",
+   "en_part": "befallen",
+   "preverb": "მი",
+   "present": "ადგებ",
+   "aorist": "ადგ",
+   "perfect": "",
+   "valency": "unacc",
+   "srole": "Theme",
+   "dat_role": "Recipient",
+   "pres_pv": true,
+   "active": true
+  },
+  {
+   "lemma": "გადახდა",
+   "en": "pay",
+   "en_past": "paid",
+   "en_part": "paid",
+   "preverb": "გადა",
+   "present": "იხდი",
+   "aorist": "იხად",
+   "perfect": "ხდია",
+   "valency": "tr",
+   "appl": [
+    "ხდი",
+    "ხად"
+   ]
+  },
+  {
+   "lemma": "გაცემა",
+   "en": "issue",
+   "en_past": "issued",
+   "en_part": "issued",
+   "preverb": "გა",
+   "present": "სცემ",
+   "aorist": "სც",
+   "perfect": "ცია",
+   "valency": "tr",
+   "opt": "ე"
+  },
+  {
+   "lemma": "გადაცემა",
+   "en": "give",
+   "en_past": "gave",
+   "en_part": "given",
+   "preverb": "გადა",
+   "present": "სცემ",
+   "aorist": "სც",
+   "perfect": "ცია",
+   "valency": "ditr",
+   "opt": "ე",
+   "v12": "ცემ ც"
+  },
+  {
+   "lemma": "დაკისრება",
+   "en": "impose",
+   "en_past": "imposed",
+   "en_part": "imposed",
+   "preverb": "და",
+   "present": "აკისრებ",
+   "aorist": "აკისრ",
+   "perfect": "კისრებია",
+   "valency": "ditr",
+   "en_prep": "on"
+  },
+  {
+   "lemma": "მიმართვა",
+   "en": "appeal to",
+   "en_past": "appealed to",
+   "en_part": "appealed to",
+   "preverb": "მი",
+   "present": "მართავ",
+   "aorist": "მართ",
+   "perfect": "მართავს",
+   "valency": "unerg",
+   "dat_role": "Recipient"
+  },
+  {
+   "lemma": "დაწყება",
+   "en": "begin",
+   "en_past": "began",
+   "en_part": "begun",
+   "preverb": "და",
+   "present": "იწყებ",
+   "aorist": "იწყ",
+   "perfect": "წყია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დაკმაყოფილება",
+   "en": "satisfy",
+   "en_past": "satisfied",
+   "en_part": "satisfied",
+   "preverb": "და",
+   "present": "აკმაყოფილებ",
+   "aorist": "აკმაყოფილ",
+   "perfect": "კმაყოფილებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "გაგრძელება",
+   "en": "continue",
+   "en_past": "continued",
+   "en_part": "continued",
+   "preverb": "გა",
+   "present": "აგრძელებ",
+   "aorist": "აგრძელ",
+   "perfect": "გრძელებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დადგომა",
+   "en": "arise",
+   "en_past": "arose",
+   "en_part": "arisen",
+   "preverb": "და",
+   "present": "დგებ",
+   "aorist": "დგ",
+   "perfect": "",
+   "valency": "unacc",
+   "srole": "Theme",
+   "active": true
+  },
+  {
+   "lemma": "გაკეთება",
+   "en": "do",
+   "en_past": "did",
+   "en_part": "done",
+   "preverb": "გა",
+   "present": "აკეთებ",
+   "aorist": "აკეთ",
+   "perfect": "კეთებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შეცვლა",
+   "en": "change",
+   "en_past": "changed",
+   "en_part": "changed",
+   "preverb": "შე",
+   "present": "ცვლი",
+   "aorist": "ცვალ",
+   "perfect": "ცვლია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დატოვება",
+   "en": "leave",
+   "en_past": "left",
+   "en_part": "left",
+   "preverb": "და",
+   "present": "ტოვებ",
+   "aorist": "ტოვ",
+   "perfect": "ტოვებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შეწყვეტა",
+   "en": "stop",
+   "en_past": "stopped",
+   "en_part": "stopped",
+   "preverb": "შე",
+   "present": "წყვეტ",
+   "aorist": "წყვიტ",
+   "perfect": "წყვეტია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დამუქრება",
+   "en": "threaten",
+   "en_past": "threatened",
+   "en_part": "threatened",
+   "preverb": "და",
+   "present": "ემუქრებ",
+   "aorist": "ემუქრ",
+   "perfect": "",
+   "valency": "unacc",
+   "aorcls": "i",
+   "srole": "Agent",
+   "dat_role": "Patient",
+   "active": true
+  },
+  {
+   "lemma": "ცდა",
+   "en": "try",
+   "en_past": "tried",
+   "en_part": "tried",
+   "preverb": "",
+   "present": "ცდი",
+   "aorist": "ცად",
+   "perfect": "",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დაკავშირება",
+   "en": "contact",
+   "en_past": "contacted",
+   "en_part": "contacted",
+   "preverb": "და",
+   "present": "უკავშირდებ",
+   "aorist": "უკავშირდ",
+   "perfect": "",
+   "valency": "unacc",
+   "srole": "Agent",
+   "dat_role": "Recipient",
+   "active": true,
+   "v12": "იკავშირდებ იკავშირდ"
+  },
+  {
+   "lemma": "შერჩევა",
+   "en": "select",
+   "en_past": "selected",
+   "en_part": "selected",
+   "preverb": "შე",
+   "present": "არჩევ",
+   "aorist": "არჩი",
+   "perfect": "რჩევია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შიში",
+   "en": "fear",
+   "en_past": "feared",
+   "en_part": "feared",
+   "preverb": "",
+   "present": "შიშობ",
+   "aorist": "",
+   "perfect": "",
+   "valency": "unerg",
+   "dat_role": "Patient"
+  },
+  {
+   "lemma": "გრძნობა",
+   "en": "feel",
+   "en_past": "felt",
+   "en_part": "felt",
+   "preverb": "",
+   "present": "გრძნობ",
+   "aorist": "",
+   "perfect": "",
+   "valency": "tr"
+  },
+  {
+   "lemma": "სწავლა",
+   "en": "study",
+   "en_past": "studied",
+   "en_part": "studied",
+   "preverb": "",
+   "present": "სწავლობ",
+   "aorist": "ისწავლ",
+   "perfect": "სწავლია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "მუშაობა",
+   "en": "work",
+   "en_past": "worked",
+   "en_part": "worked",
+   "preverb": "",
+   "present": "მუშაობ",
+   "aorist": "იმუშავ",
+   "perfect": "მუშავია",
+   "valency": "unerg"
+  },
+  {
+   "lemma": "მონაწილეობა",
+   "en": "participate",
+   "en_past": "participated",
+   "en_part": "participated",
+   "preverb": "",
+   "present": "მონაწილეობ",
+   "aorist": "იმონაწილევ",
+   "perfect": "",
+   "valency": "unerg"
+  },
+  {
+   "lemma": "დასვენება",
+   "en": "rest",
+   "en_past": "rested",
+   "en_part": "rested",
+   "preverb": "და",
+   "present": "ისვენებ",
+   "aorist": "ისვენ",
+   "perfect": "",
+   "valency": "unerg"
+  },
+  {
+   "lemma": "წერა",
+   "en": "write",
+   "en_past": "wrote",
+   "en_part": "written",
+   "preverb": "და",
+   "present": "წერ",
+   "aorist": "წერ",
+   "perfect": "წერია",
+   "valency": "tr",
+   "appl": [
+    "წერ",
+    "წერ"
+   ]
+  },
+  {
+   "lemma": "მიწერა",
+   "en": "write to",
+   "en_past": "wrote to",
+   "en_part": "written to",
+   "preverb": "მი",
+   "present": "წერ",
+   "aorist": "წერ",
+   "perfect": "წერია",
+   "valency": "ditr",
+   "pv12": "მო",
+   "pres_pv": true,
+   "io_v1": ""
+  },
+  {
+   "lemma": "გადაწყვეტა",
+   "en": "decide",
+   "en_past": "decided",
+   "en_part": "decided",
+   "preverb": "გადა",
+   "present": "წყვეტ",
+   "aorist": "წყვიტ",
+   "perfect": "წყვეტია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დასმა",
+   "en": "ask",
+   "en_past": "asked",
+   "en_part": "asked",
+   "preverb": "და",
+   "present": "სვამ",
+   "aorist": "სვ",
+   "perfect": "სვამს",
+   "valency": "tr",
+   "appl": [
+    "სვამ",
+    "სვ"
+   ]
+  },
+  {
+   "lemma": "ყიდვა",
+   "en": "buy",
+   "en_past": "bought",
+   "en_part": "bought",
+   "preverb": "",
+   "present": "ყიდულობ",
+   "aorist": "იყიდ",
+   "perfect": "ყიდია",
+   "valency": "tr",
+   "appl": [
+    "",
+    "ყიდ"
+   ]
+  },
+  {
+   "lemma": "შექმნა",
+   "en": "create",
+   "en_past": "created",
+   "en_part": "created",
+   "preverb": "შე",
+   "present": "ქმნი",
+   "aorist": "ქმნ",
+   "perfect": "ქმნია",
+   "valency": "tr",
+   "opt": "ა"
+  },
+  {
+   "lemma": "დასკვნა",
+   "en": "conclude",
+   "en_past": "concluded",
+   "en_part": "concluded",
+   "preverb": "და",
+   "present": "ასკვნი",
+   "aorist": "ასკვნ",
+   "perfect": "",
+   "valency": "tr",
+   "opt": "ა"
+  },
+  {
+   "lemma": "კითხვა",
+   "en": "read",
+   "en_past": "read",
+   "en_part": "read",
+   "preverb": "წა",
+   "present": "კითხულობ",
+   "aorist": "იკითხ",
+   "perfect": "კითხავს",
+   "valency": "tr"
+  },
+  {
+   "lemma": "დაფინანსება",
+   "en": "fund",
+   "en_past": "funded",
+   "en_part": "funded",
+   "preverb": "და",
+   "present": "აფინანსებ",
+   "aorist": "აფინანს",
+   "perfect": "ფინანსებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შესწავლა",
+   "en": "study",
+   "en_past": "studied",
+   "en_part": "studied",
+   "preverb": "შე",
+   "present": "სწავლობ",
+   "aorist": "ისწავლ",
+   "perfect": "სწავლია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შეთავაზება",
+   "en": "offer",
+   "en_past": "offered",
+   "en_part": "offered",
+   "preverb": "შე",
+   "present": "თავაზობ",
+   "aorist": "თავაზ",
+   "perfect": "თავაზებია",
+   "valency": "tr",
+   "appl": [
+    "თავაზებ",
+    "თავაზ"
+   ]
+  },
+  {
+   "lemma": "განხილვა",
+   "en": "consider",
+   "en_past": "considered",
+   "en_part": "considered",
+   "preverb": "გან",
+   "present": "იხილავ",
+   "aorist": "იხილ",
+   "perfect": "ხილავს",
+   "valency": "tr",
+   "pres_pv": true
+  },
+  {
+   "lemma": "მოპოვება",
+   "en": "obtain",
+   "en_past": "obtained",
+   "en_part": "obtained",
+   "preverb": "მო",
+   "present": "იპოვებ",
+   "aorist": "იპოვ",
+   "perfect": "პოვებია",
+   "valency": "tr"
+  },
+  {
+   "lemma": "შეკითხვა",
+   "en": "ask",
+   "en_past": "asked",
+   "en_part": "asked",
+   "preverb": "შე",
+   "present": "ეკითხებ",
+   "aorist": "ეკითხ",
+   "perfect": "",
+   "valency": "unacc",
+   "aorcls": "i",
+   "srole": "Agent",
+   "dat_role": "Recipient",
+   "active": true
+  },
+  {
+   "lemma": "ცხოვრება",
+   "en": "live",
+   "en_past": "lived",
+   "en_part": "lived",
+   "preverb": "",
+   "present": "ცხოვრობ",
+   "aorist": "იცხოვრ",
+   "perfect": "",
+   "valency": "unerg"
+  }
+ ],
+ "irregular_verbs": [
+  {
+   "lemma": "ყოფნა",
+   "en": "be",
+   "en_past": "was",
+   "en_part": "been",
+   "valency": "cop",
+   "forms": {
+    "Present": "ვარ ხარ არის ვართ ხართ არიან",
+    "Aorist": "ვიყავი იყავი იყო ვიყავით იყავით იყვნენ",
+    "Future": "ვიქნები იქნები იქნება ვიქნებით იქნებით იქნებიან",
+    "Optative": "ვიყო იყო იყოს ვიყოთ იყოთ იყვნენ"
+   }
+  },
+  {
+   "lemma": "ყოფნა",
+   "en": "be",
+   "en_past": "was",
+   "en_part": "been",
+   "valency": "unacc",
+   "srole": "Theme",
+   "active": true,
+   "forms": {
+    "Present": "ვიმყოფები იმყოფები იმყოფება ვიმყოფებით იმყოფებით იმყოფებიან"
+   }
+  },
+  {
+   "lemma": "ქონა",
+   "en": "have",
+   "en_past": "had",
+   "en_part": "had",
+   "valency": "indir",
+   "forms": {
+    "Present": "მაქვს გაქვს აქვს გვაქვს გაქვთ აქვთ",
+    "Imperfect": "მქონდა გქონდა ჰქონდა გვქონდა გქონდათ ჰქონდათ",
+    "Future": "მექნება გექნება ექნება გვექნება გექნებათ ექნებათ"
+   }
+  },
+  {
+   "lemma": "დაჭირვება",
+   "en": "need",
+   "en_past": "needed",
+   "en_part": "needed",
+   "valency": "indir",
+   "forms": {
+    "Present": "მჭირდება გჭირდება სჭირდება გვჭირდება გჭირდებათ სჭირდებათ",
+    "Imperfect": "მჭირდებოდა გჭირდებოდა სჭირდებოდა გვჭირდებოდა გჭირდებოდათ სჭირდებოდათ"
+   }
+  },
+  {
+   "lemma": "შეძლება",
+   "en": "be able to",
+   "en_past": "was able to",
+   "en_part": "been able to",
+   "valency": "indir",
+   "deontic": "permit",
+   "forms": {
+    "Present": "შემიძლია შეგიძლია შეუძლია შეგვიძლია შეგიძლიათ შეუძლიათ",
+    "Imperfect": "შემეძლო შეგეძლო შეეძლო შეგვეძლო შეგეძლოთ შეეძლოთ"
+   }
+  },
+  {
+   "lemma": "შეძლება",
+   "en": "may",
+   "en_past": "might",
+   "en_part": "been possible",
+   "valency": "modal",
+   "forms": {
+    "Present": "- - შეიძლება - - -"
+   }
+  },
+  {
+   "lemma": "აღნიშვნა",
+   "en": "have",
+   "en_past": "had",
+   "en_part": "had",
+   "valency": "indir",
+   "forms": {
+    "Present": "აღმენიშნება აღგენიშნება აღენიშნება - - აღენიშნებათ",
+    "Imperfect": "- - აღენიშნებოდა - - აღენიშნებოდათ"
+   }
+  },
+  {
+   "lemma": "სიყვარული",
+   "en": "love",
+   "en_past": "loved",
+   "en_part": "loved",
+   "valency": "indir",
+   "forms": {
+    "Present": "მიყვარს გიყვარს უყვარს გვიყვარს გიყვართ უყვართ"
+   }
+  },
+  {
+   "lemma": "მოსვლა",
+   "en": "come",
+   "en_past": "came",
+   "en_part": "come",
+   "valency": "unacc",
+   "srole": "Agent",
+   "active": true,
+   "forms": {
+    "Present": "მოვდივარ მოდიხარ მოდის მოვდივართ მოდიხართ მოდიან",
+    "Future": "მოვალ მოხვალ მოვა მოვალთ მოხვალთ მოვლენ",
+    "Aorist": "მოვედი მოხვედი მოვიდა მოვედით მოხვედით მოვიდნენ",
+    "Optative": "მოვიდე მოხვიდე მოვიდეს მოვიდეთ მოხვიდეთ მოვიდნენ"
+   }
+  },
+  {
+   "lemma": "წასვლა",
+   "en": "go",
+   "en_past": "went",
+   "en_part": "gone",
+   "valency": "unacc",
+   "srole": "Agent",
+   "active": true,
+   "forms": {
+    "Present": "მივდივარ მიდიხარ მიდის მივდივართ მიდიხართ მიდიან",
+    "Future": "წავალ წახვალ წავა წავალთ წახვალთ წავლენ",
+    "Aorist": "წავედი წახვედი წავიდა წავედით წახვედით წავიდნენ",
+    "Optative": "წავიდე წახვიდე წავიდეს წავიდეთ წახვიდეთ წავიდნენ"
+   }
+  },
+  {
+   "lemma": "თქმა",
+   "en": "say",
+   "en_past": "said",
+   "en_part": "said",
+   "valency": "tr",
+   "forms": {
+    "Present": "ვამბობ ამბობ ამბობს ვამბობთ ამბობთ ამბობენ",
+    "Aorist": "ვთქვი თქვი თქვა ვთქვით თქვით თქვეს",
+    "Optative": "ვთქვა თქვა თქვას ვთქვათ თქვათ თქვან"
+   }
+  },
+  {
+   "lemma": "ცოდნა",
+   "en": "know",
+   "en_past": "knew",
+   "en_part": "known",
+   "valency": "tr",
+   "forms": {
+    "Present": "ვიცი იცი - ვიცით იცით -"
+   }
+  },
+  {
+   "lemma": "გადახდა",
+   "en": "pay",
+   "en_past": "paid",
+   "en_part": "paid",
+   "valency": "tr",
+   "forms": {
+    "Pluperfect": "- - გადაეხადა - - გადაეხადათ"
+   }
+  },
+  {
+   "lemma": "მკურნალობა",
+   "en": "treat",
+   "en_past": "treated",
+   "en_part": "treated",
+   "valency": "tr",
+   "forms": {
+    "Aorist": "ვუმკურნალე უმკურნალე უმკურნალა ვუმკურნალეთ უმკურნალეთ უმკურნალეს"
+   }
+  },
+  {
+   "lemma": "გრძნობა",
+   "en": "feel",
+   "en_past": "felt",
+   "en_part": "felt",
+   "valency": "tr",
+   "forms": {
+    "Aorist": "ვიგრძენი იგრძენი იგრძნო ვიგრძენით იგრძენით იგრძნეს"
+   }
+  },
+  {
+   "lemma": "მოგება",
+   "en": "win",
+   "en_past": "won",
+   "en_part": "won",
+   "valency": "tr",
+   "forms": {
+    "Aorist": "მოვიგე მოიგე მოიგო მოვიგეთ მოიგეთ მოიგეს"
+   }
+  },
+  {
+   "lemma": "დაწყება",
+   "en": "begin",
+   "en_past": "began",
+   "en_part": "begun",
+   "valency": "unacc",
+   "forms": {
+    "Present": "- - იწყება - - იწყებიან",
+    "Future": "- - დაიწყება - - დაიწყებიან",
+    "Aorist": "- - დაიწყო - - დაიწყნენ"
+   }
+  }
+ ],
+ "antonyms": [
+  [
+   "გაზრდა",
+   "შემცირება"
+  ],
+  [
+   "დარღვევა",
+   "დაცვა"
+  ],
+  [
+   "შეჩერება",
+   "გაგრძელება"
+  ],
+  [
+   "დაწყება",
+   "შეწყვეტა"
+  ],
+  [
+   "აკრძალვა",
+   "დაშვება"
+  ],
+  [
+   "გაუმჯობესება",
+   "გაუარესება"
+  ],
+  [
+   "მაღალი",
+   "დაბალი"
+  ],
+  [
+   "უსაფრთხო",
+   "საშიში"
+  ],
+  [
+   "გაძლიერება",
+   "შემცირება"
+  ]
+ ],
+ "collocations": {
+  "ინფორმირებული თანხმობა": "informed consent",
+  "სამედიცინო საიდუმლოება": "medical confidentiality",
+  "კლინიკური კვლევა": "clinical trial",
+  "გვერდითი მოვლენა": "adverse event",
+  "ეთიკის კომიტეტი": "ethics committee",
+  "პერსონალური მონაცემი": "personal data",
+  "სისხლის ნიმუში": "blood sample",
+  "სისხლის ანალიზი": "blood analysis",
+  "გულის კუნთი": "heart muscle",
+  "საქართველოს კანონი": "law of Georgia",
+  "სიმსივნის უჯრედი": "tumor cell",
+  "თავის ტკივილი": "headache",
+  "მესამე პირი": "third party",
+  "კანონის თავი": "chapter of the law"
+ }
+}
